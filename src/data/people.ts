@@ -9,6 +9,8 @@ export interface ProfileLink {
 
 export interface Leader {
   id: LeaderId;
+  /** Academic title shown before the name, e.g. "Assoc. Prof. Dr." Leave out if none. */
+  title?: Bi;
   name: Bi;
   position: Bi;
   affiliation: Bi;
@@ -32,12 +34,14 @@ const biology: Bi = {
 };
 
 // Names and profile links come from the website brief and the leaders' public
-// Google Scholar profiles. Thai names for NRD and VA, positions and photos are
-// still to be confirmed by the lab.
+// Google Scholar profiles. Titles: NRD from her Department of Biology profile
+// (biology.sc.chula.ac.th/?p=718); VA holds a Chulalongkorn PhD (2003).
+// Thai name for NRD and photos are still to be confirmed by the lab.
 export const leaders: Leader[] = [
   {
     id: 'pd',
-    name: { en: 'Assoc. Prof. Dr. Pongchai Dumrongrojwatthana', th: 'รองศาสตราจารย์ ดร.พงษ์ชัย ดำรงโรจน์วัฒนา' },
+    title: { en: 'Assoc. Prof. Dr.', th: 'รองศาสตราจารย์ ดร.' },
+    name: { en: 'Pongchai Dumrongrojwatthana', th: 'พงษ์ชัย ดำรงโรจน์วัฒนา' },
     position: { en: 'Lab leader', th: 'หัวหน้าห้องปฏิบัติการ' },
     affiliation: biology,
     interests: { en: 'Companion modelling · Participatory research · Agroecology', th: 'การสร้างแบบจำลองแบบมีส่วนร่วม · การวิจัยแบบมีส่วนร่วม · นิเวศเกษตร' },
@@ -45,6 +49,7 @@ export const leaders: Leader[] = [
   },
   {
     id: 'nrd',
+    title: { en: 'Asst. Prof. Dr.', th: 'ผู้ช่วยศาสตราจารย์ ดร.' },
     name: { en: 'Nipada Ruankaew Disyatat', th: 'Nipada Ruankaew Disyatat' },
     position: { en: 'Lab leader', th: 'หัวหน้าห้องปฏิบัติการ' },
     affiliation: biology,
@@ -53,6 +58,7 @@ export const leaders: Leader[] = [
   },
   {
     id: 'va',
+    title: { en: 'Dr.', th: 'ดร.' },
     name: { en: 'Varanya Aranyavalai', th: 'วรัญญา อรัญวาลัย' },
     position: { en: 'Lab leader', th: 'หัวหน้าห้องปฏิบัติการ' },
     affiliation: { en: 'TENRM Lab', th: 'TENRM Lab' },
@@ -60,6 +66,15 @@ export const leaders: Leader[] = [
     profile: { label: 'ResearchGate', url: 'https://www.researchgate.net/profile/Varanya-Aranyavalai' },
   },
 ];
+
+/** Title and name together, e.g. "Assoc. Prof. Dr. Pongchai …" or "รองศาสตราจารย์ ดร.พงษ์ชัย …". */
+export const fullName = (l: Leader, lang: keyof Bi) => {
+  const title = l.title?.[lang];
+  const name = l.name[lang];
+  if (!title) return name;
+  // Thai writes "ดร.พงษ์ชัย" with no space; keep the space before a name in English letters.
+  return title.endsWith('.') && /^[\u0E00-\u0E7F]/.test(name) ? title + name : `${title} ${name}`;
+};
 
 export const leaderShort: Record<LeaderId, string> = { pd: 'Pongchai D.', nrd: 'Nipada R. D.', va: 'Varanya A.' };
 

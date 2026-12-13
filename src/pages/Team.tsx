@@ -21,7 +21,7 @@ export default function Team() {
   const query = norm(q.trim());
   const match = (...fields: (string | undefined)[]) => norm(fields.filter(Boolean).join(' ')).includes(query);
 
-  const shownLeaders = leaders.filter(l => match(l.name.en, l.name.th, l.affiliation.en, l.affiliation.th, l.interests.en, l.interests.th));
+  const shownLeaders = leaders.filter(l => match(l.title?.en, l.title?.th, l.name.en, l.name.th, l.position.en, l.position.th, l.affiliation.en, l.affiliation.th, l.interests.en, l.interests.th));
   const shownStudents = students.filter(s => match(s.name.en, s.name.th, s.topic?.en, s.topic?.th, s.institution?.en, s.institution?.th));
   const total = leaders.length + students.length;
   const shown = shownLeaders.length + shownStudents.length;
@@ -47,7 +47,10 @@ export default function Team() {
               <article key={l.id} className="leader-card">
                 <Avatar name={l.name.en} photo={l.photo} size="lg" />
                 <div>
-                  <h3>{l.name[lang]}</h3>
+                  <h3>
+                    {l.title && <><span className="leader-title">{l.title[lang]}</span>{' '}</>}
+                    {l.name[lang]}
+                  </h3>
                   <p className="leader-affil">{l.affiliation[lang]}</p>
                   <p className="leader-interests">{l.interests[lang]}</p>
                   <div className="leader-links">

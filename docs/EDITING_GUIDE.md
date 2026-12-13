@@ -47,6 +47,9 @@ You'll use these steps for every change.
 | STEAM EDU, Carbon School, Training, Academic service (Social Engagement page) | `engagement.ts` |
 | Partner institutions (Collaborators page) | `collaborators.ts` |
 | Photos on the Home page | `home.ts` |
+| A new game's number and title (Games page links and count) | `games.json` |
+
+The games themselves — their pages, pictures, guides and downloads — live in a separate repository, https://github.com/gamerepocu/gamerepocu. Edit them there; the **Games** tab shows that site automatically. When a game is added there, also add its number and title to `games.json` here.
 
 ---
 

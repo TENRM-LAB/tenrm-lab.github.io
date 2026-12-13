@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useLang, type Lang } from '../../lib/lang';
 import GameMeta from './GameMeta';
+import { adaptSite } from '../../data/adapt';
 import { categoryLabel, documentUrl, gameImage, gameThumb, loadGameContent, type Game, type GameContent, type GuideSection } from '../../data/games';
 
 type SectionKey = 'overview' | 'research' | 'materials' | 'play' | 'learning' | 'debrief' | 'gallery' | 'resources';
@@ -161,9 +162,12 @@ export default function GameDetail({ game }: { game: Game }) {
   return (
     <div className="page games game-detail">
       <div className="container">
-        <nav className="game-crumb" aria-label={tr('Breadcrumb', 'เส้นทาง')}>
-          <Link to="/games">← {tr('Game library', 'คลังเกม')}</Link> <span aria-hidden="true">/</span> <span>{game.id}</span>
-        </nav>
+        <div className="game-topbar">
+          <nav className="game-crumb" aria-label={tr('Breadcrumb', 'เส้นทาง')}>
+            <Link to="/games">← {tr('Game library', 'คลังเกม')}</Link> <span aria-hidden="true">/</span> <span>{game.id}</span>
+          </nav>
+          <a className="btn btn-ghost game-adapt-link" href={adaptSite} target="_blank" rel="noreferrer">{tr('Visit ADAPT-Nan', 'ไปที่เว็บไซต์ ADAPT-Nan')} <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
 
       <header className="container game-hero">

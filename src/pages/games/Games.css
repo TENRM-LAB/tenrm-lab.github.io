@@ -12,6 +12,7 @@
 .games-stats > div + div { padding-left: 1.6rem; border-left: 1px solid var(--line); }
 .games-stats dd { margin: 0; font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 600; color: var(--ink); letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums; }
 .games-stats dt { color: var(--muted); font-size: .84rem; }
+.games-hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
 
 .games-hero-media { position: relative; display: block; min-height: 420px; overflow: hidden; background: var(--tint); }
 .games-hero-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
@@ -65,7 +66,9 @@
 
 /* ---------- Game detail ---------- */
 .game-loading { padding: 5rem 0; color: var(--muted); }
-.game-crumb { padding-top: 2rem; font-size: .88rem; color: var(--muted); }
+.game-topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1.6rem; }
+.game-crumb { font-size: .88rem; color: var(--muted); }
+.game-adapt-link { padding: .55rem 1rem; font-size: .88rem; }
 .game-crumb a { color: var(--green-700); font-weight: 600; }
 .game-crumb a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
@@ -167,7 +170,7 @@
 }
 
 @media print {
-  .navbar, .footer, .game-crumb, .game-actions, .game-toc, .game-callout, .game-viewer, .game-original { display: none !important; }
+  .navbar, .footer, .game-topbar, .game-actions, .game-toc, .game-callout, .game-viewer, .game-original { display: none !important; }
   .game-layout { display: block; border: 0; padding: 0; }
   .game-hero { padding: 0 0 1rem; }
   .game-hero-media { max-width: 50%; }

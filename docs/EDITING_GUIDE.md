@@ -329,15 +329,11 @@ If you're stuck, contact the website maintainer and include the link to the fail
 
 The website counts visits with **GoatCounter**, a free statistics service. It uses no cookies and collects no personal data, so the site does not need a cookie banner.
 
-**See the statistics:** open **https://tenrm-lab.goatcounter.com** and sign in. It shows visits per page, where visitors came from (Google, Facebook, …), their country, and whether they use a phone or computer.
+**See the statistics:** open **https://tenrm.goatcounter.com** and sign in. It shows visits per page, where visitors came from (Google, Facebook, …), their country, and whether they use a phone or computer.
 
-**First-time setup (once):**
-1. Go to **https://www.goatcounter.com/signup**.
-2. In **Code**, type exactly `tenrm-lab`. This must match the website; counting starts as soon as the account exists.
-3. Enter the lab's email address and a password, and create the account.
-4. Optional: in **Settings → Users**, add other lab members so they can see the statistics too.
+**Give other lab members access:** in GoatCounter, open **Settings → Users** and add their email address.
 
-If GoatCounter says `tenrm-lab` is taken, choose another code, then change the line `export const goatcounterCode = 'tenrm-lab';` in `src/lib/analytics.ts` to the new code. To stop counting, make it `''`.
+The account code `tenrm` is set in `src/lib/analytics.ts` (the line `export const goatcounterCode = 'tenrm';`). If you ever move to a new GoatCounter account, change it there. To stop counting, make it `''`.
 
 Visits from your own computer still count. To leave them out, open **https://tenrm-lab.github.io/#toggle-goatcounter** once in each browser you use; a message confirms it. Opening the same address again turns counting back on.
 

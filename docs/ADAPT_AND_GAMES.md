@@ -32,4 +32,4 @@ Missing resources are labelled as unavailable rather than linked to unrelated co
 
 ## Checks
 
-Run `npm run build` and `npm run lint`. Check every ADAPT page, the game catalogue, both guides, search and category filters, and English and Thai navigation at desktop and mobile widths. A build using `BASE_PATH=/TENRM_Lab/` matches production.
+Run `npm run build` and `npm run lint`. Check every ADAPT page, the game catalogue, both guides, search and category filters, and English and Thai navigation at desktop and mobile widths. A plain `npm run build` (base `/`) matches production at https://tenrm-lab.github.io/.

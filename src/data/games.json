@@ -1,0 +1,31 @@
+{
+  "library": "https://gamerepocu.github.io/gamerepocu/",
+  "repository": "https://github.com/gamerepocu/gamerepocu",
+  "games": [
+    { "id": "01", "title": "Khao Chang Hai Cave" },
+    { "id": "02", "title": "Soil Analysis & Fertilizer Use" },
+    { "id": "03", "title": "Thung Tha Ruea–Pak Phli" },
+    { "id": "04", "title": "Herptile ESs" },
+    { "id": "05", "title": "Farmer versus Climate Change" },
+    { "id": "06", "title": "Community Forest no CanCel" },
+    { "id": "07", "title": "Diversity at Lai Nan" },
+    { "id": "08", "title": "Manage-For-Nan" },
+    { "id": "09", "title": "Coco Green Space" },
+    { "id": "10", "title": "Green Roof Bingo" },
+    { "id": "11", "title": "NEST" },
+    { "id": "12", "title": "Toxic Game" },
+    { "id": "13", "title": "ECOSY RICE" },
+    { "id": "14", "title": "Nan-Ricey" }
+  ],
+  "oldAddresses": {
+    "khao-chang-hai": "01",
+    "fertilizer": "02",
+    "pak-phli": "03",
+    "herptiles": "04",
+    "community-forest": "06",
+    "lai-nan-biodiversity": "07",
+    "reforestation": "08",
+    "green-space": "09",
+    "green-roof": "10"
+  }
+}

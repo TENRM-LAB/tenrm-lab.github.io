@@ -9,17 +9,15 @@ Both sections live in this React project and deploy with the lab website to GitH
 
 ADAPT text, partner names, 27 bilingual team entries, logo, partner artwork and curriculum diagram are based on the user-provided `ADAPT-Nan Website Architecture.docx`. Research details preserve the English source, with Thai summaries. The contact directory keeps the supplied names, including differences between the Thai and English versions that require editorial confirmation.
 
-Game titles derive from the 11 game folders in the existing neighbouring collection. Short descriptions identify their topics; they do not invent rules, age ranges or participant counts. The game artwork is decorative and does not depict actual game components.
-
-Two existing gameplay documents are included: `GreenroofGame_HowToPlay.pdf` and `คู่มิอเกม_final.pdf`. Their copies are under `public/games/`. Other theses, draft reports, presentations and internal documents have not been copied into the public website.
+The **Games** tab shows the lab's game library, which lives in its own repository, https://github.com/gamerepocu/gamerepocu, published at https://gamerepocu.github.io/gamerepocu/. The tab embeds that site, so games, guides and downloads are edited there, not in this repository.
 
 ## Updating content
 
 - `src/features/adapt/content.json`: research and bilingual team data.
 - `src/features/adapt/Adapt.tsx`: project copy, curriculum and resource availability.
 - `public/adapt/`: supplied branding and curriculum diagram.
-- `src/features/games/content.json`: game catalogue. Add a PDF filename to `guide` only after placing that file in `public/games/`; use `null` when no public guide is available.
-- `scripts/static-routes.mjs`: creates HTML entry files for ADAPT and game detail URLs. Update the route map when adding new ADAPT pages. Game detail entries are generated from the catalogue automatically.
+- `src/data/games.json`: the game library address, game numbers and titles (used for `/games/01`-style links, page titles and the home-page count), and old `/games/<name>` addresses mapped to game numbers. Add a line here when a game is added to the game library.
+- `scripts/static-routes.mjs`: creates HTML entry files for ADAPT and game URLs. Update the route map when adding new ADAPT pages. Game entries are generated from `src/data/games.json`.
 
 ## Still needed from the project
 

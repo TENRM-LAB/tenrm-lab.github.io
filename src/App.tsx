@@ -10,7 +10,7 @@ import Collaborators from './pages/Collaborators';
 import Team from './pages/Team';
 import Contact from './pages/Contact';
 import Adapt from './features/adapt/Adapt';
-import Games from './features/games/Games';
+import Games from './pages/Games';
 import RouteEffects from './components/RouteEffects';
 
 function App() {

@@ -24,7 +24,22 @@ export interface Output {
   sites?: string[];
   partners?: string[];
   url?: string;
+  /** Files kept on this website, under public/ (e.g. "dissemination/my-paper.pdf"). */
+  files?: OutputFile[];
 }
+
+export interface OutputFile {
+  kind: 'paper' | 'abstract' | 'poster';
+  file: string;
+  /** Optional small picture of the file (a poster), under public/. */
+  preview?: string;
+}
+
+export const fileKinds: Record<OutputFile['kind'], Bi> = {
+  paper: { en: 'Full paper', th: 'บทความฉบับเต็ม' },
+  abstract: { en: 'Abstract', th: 'บทคัดย่อ' },
+  poster: { en: 'Poster', th: 'โปสเตอร์' },
+};
 
 export const outputTypes: { id: OutputType; label: Bi }[] = [
   { id: 'journal', label: { en: 'Journal', th: 'วารสาร' } },
@@ -113,6 +128,10 @@ export const outputs: Output[] = [
   { id: 'j-leiolepis-2004', type: 'journal', title: 'Karyotype and unisexuality of Leiolepis boehmei Darevsky and Kupriyanova, 1993 (Sauria: Agamidae) from southern Thailand', authors: 'V Aranyavalai, K Thirakhupt, et al.', venue: 'Tropical Natural History', year: 2004, leaders: ['va'], tags: ['herp'], url: 'https://li01.tci-thaijo.org/index.php/tnh/article/view/102903' },
 
   // ---------- Conference ----------
+  { id: 'c-stt52-biocredit-2026', type: 'conference', title: 'A role-playing game for learning biodiversity credit project implementation: a pilot with university academics', authors: 'K Nunta, P Dumrongrojwatthana, N Singhoah', venue: 'The 52nd International Congress on Science, Technology and Technology-based Innovation (STT52)', year: 2026, leaders: ['pd'], tags: ['games'], files: [{ kind: 'paper', file: 'dissemination/stt52-biocredit-paper.pdf' }, { kind: 'poster', file: 'dissemination/stt52-biocredit-poster.pdf', preview: 'dissemination/stt52-biocredit-poster.webp' }] },
+  { id: 'c-stt52-cfp-swine-2026', type: 'conference', title: 'Game-based simulation for participatory learning: a case of carbon footprint assessment in swine semen production', authors: 'P Kangkla, P Dumrongrojwatthana', venue: 'The 52nd International Congress on Science, Technology and Technology-based Innovation (STT52)', year: 2026, leaders: ['pd'], tags: ['games', 'agro'], sites: ['nan'], files: [{ kind: 'paper', file: 'dissemination/stt52-cfp-swine-paper.pdf' }] },
+  { id: 'c-stt52-toxic-2026', type: 'conference', title: 'Toxic Landscapes and Livelihoods: a board game for agro-ecosystem in Nan Province, Thailand', authors: 'K Klaewkla, J-C Castella, P Dumrongrojwatthana', venue: 'The 52nd International Congress on Science, Technology and Technology-based Innovation (STT52)', year: 2026, leaders: ['pd'], tags: ['games', 'commod', 'agro'], sites: ['nan'], partners: ['cirad'], files: [{ kind: 'abstract', file: 'dissemination/stt52-toxic-landscapes-abstract.pdf' }] },
+  { id: 'c-stt52-communityforest-2026', type: 'conference', title: 'Community forests in Nan Province: contextual diversity, evidence gaps, and priorities for comparative research', authors: 'N Singhoah, P Dumrongrojwatthana', venue: 'The 52nd International Congress on Science, Technology and Technology-based Innovation (STT52)', year: 2026, leaders: ['pd'], tags: ['forest'], sites: ['nan'], files: [{ kind: 'abstract', file: 'dissemination/stt52-community-forests-abstract.pdf' }] },
   { id: 'c-noise-2018', type: 'conference', title: 'Effect of noise on occurrence of birds in public parks, Bangkok', authors: 'P Aimvijarn, NR Disyatat', venue: 'Proceedings of the 44th Congress on Science and Technology of Thailand, 347–354', year: 2018, leaders: ['nrd'], tags: ['birds', 'urban'], sites: ['bangkok'] },
   { id: 'c-ntfp-game-2018', type: 'conference', title: "Gaming and simulation to explore harvesters' decision-making process of non-timber forest products (NTFPs) in community forests", authors: 'W Wimolsakcharoen, P Dumrongrojwatthana', venue: 'Conference paper', year: 2018, leaders: ['pd'], tags: ['games', 'forest'] },
   { id: 'c-greenroof-birds-2017', type: 'conference', title: 'Species diversity of birds utilizing green roofs in Bangkok', authors: 'P Sananunsakul, P Dumrongrojwatthana, NR Disyatat', venue: 'Proceedings of the 6th Burapha University International Conference, 426–434', year: 2017, leaders: ['pd', 'nrd'], tags: ['birds', 'urban'], sites: ['bangkok'] },

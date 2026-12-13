@@ -33,6 +33,15 @@
 .diss-item h3 a:hover { color: var(--green-500); text-decoration: underline; text-underline-offset: 3px; }
 .diss-authors { font-size: .88rem; color: var(--text); margin-bottom: .1rem; }
 .diss-venue { font-size: .88rem; color: var(--muted); font-style: italic; margin-bottom: .6rem; }
+.diss-files { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .6rem; margin: .2rem 0 .8rem; }
+.diss-file { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .85rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: .85rem; font-weight: 500; color: var(--green-700); transition: border-color .2s, background .2s; }
+.diss-file:hover { border-color: var(--green-500); background: var(--tint); }
+.diss-file small { font-size: .72rem; font-weight: 500; color: var(--muted); }
+.diss-file::before { content: ''; width: .8rem; height: 1rem; border: 1.5px solid currentColor; border-radius: 2px; clip-path: polygon(0 0, 65% 0, 100% 30%, 100% 100%, 0 100%); }
+.diss-file.has-preview { flex-direction: column; align-items: flex-start; gap: .5rem; padding: .5rem; border-radius: calc(var(--radius) * .6); }
+.diss-file.has-preview::before { display: none; }
+.diss-file.has-preview img { width: 132px; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 4px; border: 1px solid var(--line); }
+.diss-file.has-preview span { padding: 0 .3rem .1rem; }
 .diss-meta { display: flex; flex-wrap: wrap; gap: .35rem; }
 .diss-meta .tag { border: 0; cursor: pointer; font-family: inherit; }
 .diss-meta .tag:hover { background: var(--tint-strong); }

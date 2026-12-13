@@ -139,7 +139,18 @@ What each part means:
 | `tags` | Topics. Choose from the list near the top of the file (`commod`, `games`, `forest`, `urban`, `birds`, `agro`, `coastal`, `herp`, `soil`, …). Use `[]` for none. |
 | `sites` | Optional. Map pins, e.g. `['nan']` or `['bangkok']`. Choose from the `sites` list near the top of the file. |
 | `partners` | Optional, e.g. `partners: ['cirad']`. Shown in the entry's details. |
-| `url` | Optional. A link to the paper. Without it, the title links to a Google Scholar search. |
+| `url` | Optional. A link to the paper. Without it, the title links to the first file below, or else to a Google Scholar search. |
+| `files` | Optional. PDFs kept on this website: a full paper, an abstract or a poster. See below. |
+
+**To attach a paper, abstract or poster PDF** (for example from a conference):
+1. Upload the PDF to the `public/dissemination` folder (**Add file → Upload files**). Use a short name with no spaces, e.g. `stt52-birds-poster.pdf`.
+2. Add a `files` part to the entry. `kind` is `'paper'`, `'abstract'` or `'poster'`:
+
+```ts
+files: [{ kind: 'paper', file: 'dissemination/stt52-birds-paper.pdf' }, { kind: 'poster', file: 'dissemination/stt52-birds-poster.pdf' }],
+```
+
+Each file appears as a button under the entry. A poster can also show a small picture: upload a JPG or WebP image of it to the same folder and add `preview: 'dissemination/stt52-birds-poster.jpg'` inside its `{ … }`. Keep each PDF under 25 MB, the most GitHub accepts through the website.
 
 **For a thesis**, also add `thesisLevel:` with one of `'dissertation'`, `'thesis'` or `'senior'`:
 

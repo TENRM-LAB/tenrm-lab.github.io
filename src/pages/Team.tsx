@@ -34,7 +34,7 @@ export default function Team() {
         <p className="lead">{tr('Lab leaders and the PhD, master’s and undergraduate students of TENRM Lab.', 'หัวหน้าห้องปฏิบัติการ และนิสิตปริญญาเอก ปริญญาโท และปริญญาตรีของ TENRM Lab')}</p>
       </header>
 
-      <section className="container team-body">
+      <section className="container team-body section-end">
         <div className="team-search">
           <SearchField id="team-search" value={q} onChange={setQ} label={tr('Search the team', 'ค้นหาสมาชิก')} placeholder={tr('Search a person or institution…', 'ค้นหาชื่อบุคคลหรือสถาบัน…')} />
           <p className="result-count" aria-live="polite">{tr(`${shown} of ${total} team members`, `${shown} จาก ${total} คน`)}</p>

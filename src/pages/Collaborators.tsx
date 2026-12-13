@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import { useLang } from '../lib/lang';
 import SearchField from '../components/SearchField';
+import SmartLink from '../components/SmartLink';
 import { collaborators, collaboratorKinds, type CollaboratorKind } from '../data/collaborators';
 import './Collaborators.css';
 
@@ -23,7 +23,7 @@ export default function Collaborators() {
         <p className="lead">{tr('Universities, research institutes, schools, public agencies and companies we work with in Thailand and abroad.', 'มหาวิทยาลัย สถาบันวิจัย โรงเรียน หน่วยงานภาครัฐ และภาคเอกชน ที่เราร่วมงานด้วยทั้งในประเทศและต่างประเทศ')}</p>
       </header>
 
-      <section className="container">
+      <section className="container section-end">
         <div className="collab-tools">
           <SearchField id="collab-search" value={q} onChange={setQ} label={tr('Search collaborators', 'ค้นหาเครือข่าย')} placeholder={tr('Search an institution or country…', 'ค้นหาสถาบันหรือประเทศ…')} />
           <div className="collab-kinds" role="group" aria-label={tr('Type of organisation', 'ประเภทองค์กร')}>
@@ -47,7 +47,7 @@ export default function Collaborators() {
                       <h3>{c.name[lang]}</h3>
                       {c.unit && <p className="collab-unit">{c.unit[lang]}</p>}
                       <p className="collab-country">{c.country[lang]}</p>
-                      <div className="collab-links">{c.links.map(l => <Link key={l.to} className="tag" to={l.to}>{l.label[lang]} →</Link>)}</div>
+                      <div className="collab-links">{c.links.map(l => <SmartLink key={l.to} className="tag" to={l.to}>{l.label[lang]}</SmartLink>)}</div>
                     </div>
                   </article>
                 ))}

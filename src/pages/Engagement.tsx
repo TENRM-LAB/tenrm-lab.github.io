@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import { useLang } from '../lib/lang';
 import SiteMap, { type MapPoint } from '../components/SiteMap';
+import SmartLink from '../components/SmartLink';
 import { engagementGroups, engagementSites } from '../data/engagement';
 import './Engagement.css';
 
@@ -27,7 +27,7 @@ export default function Engagement() {
         </nav>
       </header>
 
-      <section className="container engage-layout">
+      <section className="container engage-layout section-end">
         <div className="engage-groups">
           {engagementGroups.map((g, i) => (
             <section key={g.id} id={g.id} className="engage-group">
@@ -50,7 +50,7 @@ export default function Engagement() {
                         ? <ol className="engage-lessons">{a.items.map(it => <li key={it.en}>{it[lang]}</li>)}</ol>
                         : <p className="engage-pending">{tr('Lessons will be listed here.', 'รายการบทเรียนจะแสดงที่นี่')}</p>
                     ) : <p className="engage-pending">{pending}</p>}
-                    {a.links && <div className="engage-links">{a.links.map(l => <Link key={l.to} className="text-link" to={l.to}>{l.label[lang]} →</Link>)}</div>}
+                    {a.links && <div className="engage-links">{a.links.map(l => <SmartLink key={l.to} className="text-link" to={l.to}>{l.label[lang]}</SmartLink>)}</div>}
                   </article>
                 ))}
               </div>

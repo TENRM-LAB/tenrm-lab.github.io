@@ -108,7 +108,7 @@ export default function Dissemination() {
         </div>
       </section>
 
-      <section className="container diss-body">
+      <section className="container diss-body section-end">
         <div className="diss-map">
           <SiteMap points={points} activeId={site} onSelect={id => set('site', id)} ariaLabel={tr('Map of project sites', 'แผนที่พื้นที่โครงการ')} />
           <p className="diss-map-note">{tr('Pins show study sites for the outputs listed. Select a pin to filter by place.', 'หมุดแสดงพื้นที่ศึกษาของผลงานในรายการ เลือกหมุดเพื่อกรองตามพื้นที่')}</p>

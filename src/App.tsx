@@ -9,7 +9,7 @@ import Engagement from './pages/Engagement';
 import Collaborators from './pages/Collaborators';
 import Team from './pages/Team';
 import Contact from './pages/Contact';
-import Adapt from './features/adapt/Adapt';
+import AdaptRedirect from './pages/AdaptRedirect';
 import Games from './pages/Games';
 import RouteEffects from './components/RouteEffects';
 
@@ -32,7 +32,7 @@ function App() {
           <Route path="/collaborators" element={<Collaborators />} />
           <Route path="/team" element={<Team />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/adapt/*" element={<Adapt />} />
+          <Route path="/adapt/*" element={<AdaptRedirect />} />
           <Route path="/games" element={<Games />} />
           <Route path="/games/:slug" element={<Games />} />
           {/* Older addresses now covered by Dissemination */}

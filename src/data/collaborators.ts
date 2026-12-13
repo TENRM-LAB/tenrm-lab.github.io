@@ -1,4 +1,5 @@
 import type { Bi } from '../lib/lang';
+import { adaptUrl } from './adapt';
 
 export type CollaboratorKind = 'university' | 'research' | 'school' | 'public' | 'private';
 
@@ -24,7 +25,7 @@ export const collaboratorKinds: { id: CollaboratorKind; label: Bi }[] = [
 
 const thailand: Bi = { en: 'Thailand', th: 'ประเทศไทย' };
 const france: Bi = { en: 'France', th: 'ประเทศฝรั่งเศส' };
-const adapt = { label: { en: 'ADAPT-Nan', th: 'ADAPT-Nan' }, to: '/adapt/contacts' };
+const adapt = { label: { en: 'ADAPT-Nan', th: 'ADAPT-Nan' }, to: adaptUrl('contacts') };
 const service = { label: { en: 'Academic service', th: 'บริการวิชาการ' }, to: '/engagement#service' };
 
 // Built from the ADAPT-Nan partner list, the academic-service partners in the

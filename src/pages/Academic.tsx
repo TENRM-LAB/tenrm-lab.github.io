@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useLang } from '../lib/lang';
 import { courses } from '../data/courses';
+import { adaptUrl } from '../data/adapt';
 import './Academic.css';
 
 export default function Academic() {
@@ -13,7 +14,7 @@ export default function Academic() {
         <p className="lead">{tr('Courses taught by TENRM Lab members at the Department of Biology, Faculty of Science, Chulalongkorn University.', 'รายวิชาที่สอนโดยสมาชิก TENRM Lab ภาควิชาชีววิทยา คณะวิทยาศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย')}</p>
       </header>
 
-      <section className="container">
+      <section className="container section-end">
         <div className="section-head"><div><p className="eyebrow">{tr('Courses', 'รายวิชา')}</p><h2>{tr('Course list', 'รายชื่อรายวิชา')}</h2></div></div>
         {courses.length ? (
           <div className="academic-courses">
@@ -37,7 +38,7 @@ export default function Academic() {
             <p className="eyebrow">{tr('Field curriculum', 'หลักสูตรภาคสนาม')}</p>
             <h2>{tr('Agroecology in the field', 'นิเวศเกษตรในพื้นที่จริง')}</h2>
             <p>{tr('A university curriculum developed with ADAPT-Nan: online preparation followed by an intensive field block in Nan Province.', 'หลักสูตรระดับมหาวิทยาลัยที่พัฒนาร่วมกับโครงการ ADAPT-Nan เตรียมตัวออนไลน์แล้วเรียนรู้ภาคสนามแบบเข้มข้นในจังหวัดน่าน')}</p>
-            <Link className="btn btn-primary" to="/adapt/curriculum">{tr('View the curriculum', 'ดูหลักสูตร')} →</Link>
+            <a className="btn btn-primary" href={adaptUrl('curriculum')} target="_blank" rel="noreferrer">{tr('View the curriculum', 'ดูหลักสูตร')} <span aria-hidden="true">↗</span></a>
           </div>
           <div>
             <p className="eyebrow">{tr('Student research', 'งานวิจัยของนิสิต')}</p>

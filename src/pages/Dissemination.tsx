@@ -1,9 +1,9 @@
 import { useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { useLang } from '../lib/lang';
+import { asset, useLang } from '../lib/lang';
 import SearchField from '../components/SearchField';
 import SiteMap, { type MapPoint } from '../components/SiteMap';
-import { outputs, outputTypes, thesisLevels, tags, sites, partners, scholarSearch, type Output } from '../data/dissemination';
+import { outputs, outputTypes, thesisLevels, tags, sites, partners, fileKinds, scholarSearch, type Output } from '../data/dissemination';
 import { fullName, leaders, type LeaderId } from '../data/people';
 import './Dissemination.css';
 
@@ -14,7 +14,11 @@ const searchable = (o: Output) => norm([
   ...o.tags.flatMap(t => [tags[t].en, tags[t].th]),
   ...(o.sites ?? []).flatMap(s => [sites[s].name.en, sites[s].name.th]),
   ...(o.partners ?? []).flatMap(p => [partners[p].en, partners[p].th]),
+  ...(o.files ?? []).flatMap(f => [fileKinds[f.kind].en, fileKinds[f.kind].th]),
 ].join(' '));
+
+/** The entry's own link, else its first file on this site, else a Google Scholar search. */
+const mainLink = (o: Output) => o.url ?? (o.files?.length ? asset(o.files[0].file) : scholarSearch(o.title));
 
 export default function Dissemination() {
   const { lang, tr } = useLang();
@@ -127,9 +131,19 @@ export default function Dissemination() {
               <div className="diss-year">{o.year ?? ''}</div>
               <div className="diss-main">
                 <p className="diss-kind">{typeLabel(o)}</p>
-                <h3><a href={o.url ?? scholarSearch(o.title)} target="_blank" rel="noreferrer">{o.title}</a></h3>
+                <h3><a href={mainLink(o)} target="_blank" rel="noreferrer">{o.title}</a></h3>
                 <p className="diss-authors">{o.authors}</p>
                 <p className="diss-venue">{o.venue}</p>
+                {o.files?.length ? (
+                  <div className="diss-files">
+                    {o.files.map(f => (
+                      <a key={f.file} className={f.preview ? 'diss-file has-preview' : 'diss-file'} href={asset(f.file)} target="_blank" rel="noreferrer">
+                        {f.preview && <img src={asset(f.preview)} alt="" loading="lazy" />}
+                        <span>{fileKinds[f.kind][lang]} <small>PDF ↗</small></span>
+                      </a>
+                    ))}
+                  </div>
+                ) : null}
                 {(o.tags.length > 0 || o.sites?.length) && (
                   <div className="diss-meta">
                     {o.tags.map(t => <button key={t} type="button" className="tag" onClick={() => set('tag', t)}>#{tags[t][lang]}</button>)}
@@ -145,7 +159,7 @@ export default function Dissemination() {
                     <dd>{o.sites?.length ? o.sites.map(s => sites[s].name[lang]).join(', ') : tr('Not specified', 'ไม่ระบุ')}</dd>
                     {o.partners?.length ? <><dt>{tr('Partners', 'ภาคีความร่วมมือ')}</dt><dd>{o.partners.map(p => partners[p][lang]).join(', ')}</dd></> : null}
                   </dl>
-                  <a className="text-link" href={o.url ?? scholarSearch(o.title)} target="_blank" rel="noreferrer">{o.url ? tr('Open', 'เปิด') : tr('Find on Google Scholar', 'ค้นหาใน Google Scholar')} ↗</a>
+                  <a className="text-link" href={mainLink(o)} target="_blank" rel="noreferrer">{o.url || o.files?.length ? tr('Open', 'เปิด') : tr('Find on Google Scholar', 'ค้นหาใน Google Scholar')} ↗</a>
                 </details>}
               </div>
             </li>

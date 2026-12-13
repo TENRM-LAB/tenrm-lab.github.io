@@ -4,7 +4,7 @@ import { useLang } from '../lib/lang';
 import SearchField from '../components/SearchField';
 import SiteMap, { type MapPoint } from '../components/SiteMap';
 import { outputs, outputTypes, thesisLevels, tags, sites, partners, scholarSearch, type Output } from '../data/dissemination';
-import { leaders, type LeaderId } from '../data/people';
+import { fullName, leaders, type LeaderId } from '../data/people';
 import './Dissemination.css';
 
 const norm = (s: string) => s.normalize('NFC').toLowerCase();
@@ -78,7 +78,7 @@ export default function Dissemination() {
           return (
             <div key={l.id} className={`diss-leader${person === l.id ? ' is-active' : ''}`}>
               <button type="button" onClick={() => set('person', person === l.id ? null : l.id)} aria-pressed={person === l.id}>
-                <strong>{l.name[lang]}</strong>
+                <strong>{fullName(l, lang)}</strong>
                 <span>{n} {tr('outputs', 'รายการ')}</span>
               </button>
               <a href={l.profile.url} target="_blank" rel="noreferrer">{l.profile.label} ↗</a>

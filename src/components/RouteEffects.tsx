@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { countPage } from '../lib/analytics';
 
 export default function RouteEffects() {
   const { pathname, hash } = useLocation();
@@ -22,6 +23,10 @@ export default function RouteEffects() {
     const section = match ? (thai ? match[2] : match[1]) : '';
     document.title = section ? `${section} | TENRM Lab` : 'TENRM Lab — Tropical Ecology and Natural Resource Management Laboratory';
   }, [pathname, i18n.language]);
+  // Runs after the title is set, so the statistics show the right page title.
+  useEffect(() => {
+    countPage(window.location.pathname);
+  }, [pathname]);
   useEffect(() => {
     if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView();
     else window.scrollTo(0, 0);

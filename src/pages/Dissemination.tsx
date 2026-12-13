@@ -137,7 +137,7 @@ export default function Dissemination() {
                 {o.files?.length ? (
                   <div className="diss-files">
                     {o.files.map(f => (
-                      <a key={f.file} className={f.preview ? 'diss-file has-preview' : 'diss-file'} href={asset(f.file)} target="_blank" rel="noreferrer">
+                      <a key={f.file} className={f.preview ? `diss-file has-preview${f.kind === 'slides' ? ' is-wide' : ''}` : 'diss-file'} href={asset(f.file)} target="_blank" rel="noreferrer">
                         {f.preview && <img src={asset(f.preview)} alt="" loading="lazy" />}
                         <span>{fileKinds[f.kind][lang]} <small>PDF ↗</small></span>
                       </a>

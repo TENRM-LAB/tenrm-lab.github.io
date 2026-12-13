@@ -30,8 +30,9 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # Serve the site under the repository subpath on GitHub Pages
-          BASE_PATH: /${{ github.event.repository.name }}/
+          # A repository named <owner>.github.io (e.g. tenrm-lab.github.io) is
+          # served from the domain root; any other repository from /<repo-name>/.
+          BASE_PATH: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
           VITE_EMAILJS_SERVICE_ID: ${{ secrets.VITE_EMAILJS_SERVICE_ID }}
           VITE_EMAILJS_TEMPLATE_ID: ${{ secrets.VITE_EMAILJS_TEMPLATE_ID }}
           VITE_EMAILJS_PUBLIC_KEY: ${{ secrets.VITE_EMAILJS_PUBLIC_KEY }}

@@ -1,5 +1,6 @@
 import type { Bi } from '../lib/lang';
 import type { Site } from './dissemination';
+import { adaptSite } from './adapt';
 
 export interface Activity {
   id: string;
@@ -39,7 +40,7 @@ export const engagementGroups: EngagementGroup[] = [
       {
         id: 'steam-nan', title: { en: 'La-on Nan', th: 'ละอ่อนน่าน' }, site: 'nan',
         links: [
-          { label: { en: 'ADAPT-Nan project', th: 'โครงการ ADAPT-Nan' }, to: '/adapt' },
+          { label: { en: 'ADAPT-Nan project', th: 'โครงการ ADAPT-Nan' }, to: adaptSite },
           { label: { en: 'Learning games', th: 'เกมเพื่อการเรียนรู้' }, to: '/games' },
         ],
       },

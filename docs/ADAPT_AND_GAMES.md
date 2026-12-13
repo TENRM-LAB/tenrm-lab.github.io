@@ -1,33 +1,20 @@
 # ADAPT-Nan and Game library
 
-Both sections live in this React project and deploy with the lab website to GitHub Pages.
+Both have their own websites, published from separate repositories. This site links to them rather than keeping its own copies.
 
-- `/adapt`: overview, about, research, curriculum, resources, people and contact.
-- `/games`: searchable catalogue with topic and guide filters; each game has a detail page.
+| | Website | Shown here as |
+| --- | --- | --- |
+| ADAPT-Nan | https://adapt-nan.github.io/ | Links (open in a new tab) from Social Engagement, Academic, Collaborators and the footer |
+| Game library | https://gamerepocu.github.io/gamerepocu/ (repository: https://github.com/gamerepocu/gamerepocu) | The **Games** tab, which embeds the site |
 
-## Content sources
+Edit ADAPT-Nan content, games, guides and downloads in those repositories, not in this one.
 
-ADAPT text, partner names, 27 bilingual team entries, logo, partner artwork and curriculum diagram are based on the user-provided `ADAPT-Nan Website Architecture.docx`. Research details preserve the English source, with Thai summaries. The contact directory keeps the supplied names, including differences between the Thai and English versions that require editorial confirmation.
+## Files in this repository
 
-The **Games** tab shows the lab's game library, which lives in its own repository, https://github.com/gamerepocu/gamerepocu, published at https://gamerepocu.github.io/gamerepocu/. The tab embeds that site, so games, guides and downloads are edited there, not in this repository.
-
-## Updating content
-
-- `src/features/adapt/content.json`: research and bilingual team data.
-- `src/features/adapt/Adapt.tsx`: project copy, curriculum and resource availability.
-- `public/adapt/`: supplied branding and curriculum diagram.
+- `src/data/adapt.ts`: the ADAPT-Nan address and its page sections (`#about`, `#research`, `#learning`, `#resources`, `#team`). Old `/adapt/<page>` addresses on this site forward to the matching section (`src/pages/AdaptRedirect.tsx`).
 - `src/data/games.json`: the game library address, game numbers and titles (used for `/games/01`-style links, page titles and the home-page count), and old `/games/<name>` addresses mapped to game numbers. Add a line here when a game is added to the game library.
-- `scripts/static-routes.mjs`: creates HTML entry files for ADAPT and game URLs. Update the route map when adding new ADAPT pages. Game entries are generated from `src/data/games.json`.
-
-## Still needed from the project
-
-- Official ADAPT contact email, paper-library link and YouTube channel.
-- Approved full curriculum documents, teaching videos and enrolment information.
-- Field photographs and actual game cover images if desired.
-- Editorial confirmation of names and curriculum details before promotion as an official project resource.
-
-Missing resources are labelled as unavailable rather than linked to unrelated content. The older lab team and publications pages retain their existing sample content and are not used as ADAPT's directory or paper library.
+- `scripts/static-routes.mjs`: creates HTML entry files so shared links, including the old `/adapt/...` ones, return a page on GitHub Pages. Game entries are generated from `src/data/games.json`.
 
 ## Checks
 
-Run `npm run build` and `npm run lint`. Check every ADAPT page, the game catalogue, both guides, search and category filters, and English and Thai navigation at desktop and mobile widths. A plain `npm run build` (base `/`) matches production at https://tenrm-lab.github.io/.
+Run `npm run build`. Check that the ADAPT-Nan links open https://adapt-nan.github.io/ at the right section, that `/adapt/contacts` forwards there, and that the Games tab loads with `/games/01` opening a specific game, in English and Thai at desktop and mobile widths. A plain `npm run build` (base `/`) matches production at https://tenrm-lab.github.io/.

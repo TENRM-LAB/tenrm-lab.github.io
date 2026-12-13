@@ -208,6 +208,9 @@ section {
 
 .tinted { background: var(--tint); }
 
+/* Breathing room under a page's last content, before a tinted band or the footer */
+.section-end { padding-bottom: clamp(3.5rem, 7vw, 5.5rem); }
+
 @media (max-width: 700px) {
   .container { padding: 0 16px; }
   section { padding: 3rem 0; }

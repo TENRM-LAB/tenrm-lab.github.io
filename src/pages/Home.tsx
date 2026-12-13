@@ -4,7 +4,7 @@ import Landscape from '../components/Landscape';
 import { heroPhoto, studentLife } from '../data/home';
 import { outputs, sites } from '../data/dissemination';
 import { leaders } from '../data/people';
-import { games } from '../data/games.json';
+import { games } from '../data/games';
 import './Home.css';
 
 const pillarIcons = {

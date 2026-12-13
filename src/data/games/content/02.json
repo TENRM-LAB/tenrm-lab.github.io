@@ -1,0 +1,49 @@
+{
+  "id": "02",
+  "research": {
+    "en": "Game for Low-Formal Education Farmers to Learn How to Improve Soil Quality.",
+    "th": "เกมการศึกษาเพื่อส่งเสริมการเรียนรู้ด้านการปรับปรุงคุณภาพดิน สำหรับกลุ่มเกษตรกรที่มีข้อจำกัดทางการศึกษาในระบบ (Game for Low-Formal Education Farmers to Learn How to Improve Soil Quality)"
+  },
+  "source": {
+    "en": "Research document supplied in the collection.",
+    "th": "งานวิจัย"
+  },
+  "sourceLang": "th",
+  "en": {
+    "overview": "Repeated cultivation and limited understanding of soil quality can contribute to degraded farmland and pressure on forests. SAAFU is a learning tool for soil sampling, fertilizer selection and discussion of farmers’ soil-management challenges.",
+    "materials": [
+      "Pre/post tests; green, yellow, orange and pink beads; red, yellow and blue 4 × 4 cm foam pieces.",
+      "Paper clips, six-well plastic trays, 1-inch cassava cards and fertilizer bags for each player.",
+      "A sequence sheet, score board, fertilizer price table, fertilizer containers and a calculator."
+    ],
+    "play": [
+      "Arrange 12–16 players in a U shape or small groups. This is a learning activity, not a competition. Begin with a pretest and introduce soil quality, lime and fertilizer formulas.",
+      "Distribute the source guide’s starting soil sets. Beads represent nitrogen, phosphorus, potassium and lime; clips represent organic matter and foam represents soil pH.",
+      "Each six-well tray represents one rai. Players inspect their soil, plant cassava cards and buy fertilizer to meet the game’s crop requirements: N–P–K 22–4–29 and two units of organic matter per rai.",
+      "Check the crop and soil conditions. In the simulation cassava is sold after at least two years, with half-price sales when the specified conditions are not met.",
+      "Discuss nutrient uptake, leaching, fertilizer costs and income. Repeat for two rounds, then debrief and complete the posttest. Consult the source tables for starting sets, prices and soil conditions."
+    ],
+    "debrief": "Compare outcomes across soils. Discuss why copying a neighbour’s fertilizer practice can produce different results, how soil analysis can avoid unnecessary expense, and how drought and other factors also affect soil quality. Keep the game’s learning purpose clear."
+  },
+  "th": {
+    "overview": "<p>เกษตรกรในพื้นที่พบปัญหาดินเสื่อมโทรมจากการปลูกพืชชนิดเดิมอย่างต่อเนื่อง ทั้งนี้เกษตรกรในพื้นที่มีข้อจำกัดในด้านการศึกษา, ขาดความเข้าใจความสำคัญของคุณภาพดิน, และ วิธีการใช้ปุ๋ยเคมีที่เหมาะสม ทำให้มีการบุกรุกพื้นที่ป่าเพื่อหาพื้นที่สามารถเพราะปลูกใหม่ นำไปสู่ปัญหาการบุกรุกป่า ทำให้พัฒนาเครื่องมือเรียนรู้คือ เกมการวิเคราะห์ดิน และ การใช้ปุ๋ยที่เหมาะสม (SAAFU game) โดยมีวัตถุประสงค์เพื่อ การสร้างความเข้าใจ และ เรียนรู้เกี่ยว วิธีการเก็บตัวอย่างดินเพื่อนำไปวิเคราะห์ การเลือกใช้สูตรปุ๋ยการปลูกพืช รวมถึงเป็นเครื่องมือในการพูดคุยถึงปัญหาที่เกี่ยวข้อง</p>",
+    "materials": "<p>แบบทดสอบก่อน และ หลังการเล่น</p><p>ลูกปัดสีเขียว</p><p>ลูกปัดสีเหลือง</p><p>ลูกปัดสีส้ม</p><p>ลูกปัดสีชมพู</p><p>โฟมสีแดง ขนาด 4x4 เซนติเมตร</p><p>โฟมสีเหลือง ขนาด 4x4 เซนติเมตร</p><p>โฟมสีน้ำเงิน ขนาด 4x4 เซนติเมตร</p><p>คลิปหนีบกระดาษ</p><p>ถาดพลาสสติก ชนิด 6 หลุม</p><p>การ์ดรูปมันสำปะหลัง ขนาด 1x1 นิ้ว</p><p>ถุงปุ๋ยสำหรับผู้เล่นแต่ละคน</p><p>ใบอธิบายขั้นตอนเกม</p><p>กระดานบันทึกคะแนน</p><p>ตารางราคาปุ๋ย</p><p>กล่องใส่ปุ๋ยแต่ละสูตร</p><p>เครื่องคิดเลข</p>",
+    "play": "<p>แนะนำและกติกาเกม</p><p>เป็นเกมสำหรับ 12–16 คน ผู้เล่นจะนั่งเป็นรูปตัว U หรือ แบ่งเป็นกลุ่มย่อย โดยมีพื้นที่สำหรับการวางอุปกรณ์เกม และ ให้ผู้นำเกมหรือผู้ช่วยนำเกมสามารถเขาไปช่วยเหลือและสังเกตการณ์ได้ โดยเกมไม่ได้ออกแบบมาให้ผู้เล่นแข่งขัน ก่อนเล่นเกมจะมีการทำแบบทดสอบก่อนเล่น หลังจากทำแบบทดสอบผู้นำเกมอธิบายความหมายของอุปกรณ์ชนิดต่างๆ อธิบายความหมายของคุณภาพดิน การใช้ปูนขาว และสูตรปุ๋ยชนิดต่างๆ</p><p>นำอุปกรณ์ต่างๆจัดเรียงเป็นชุดดังตารางแจกจ่ายให้ผู้เล่นแต่ละคน โดยลูกปัดสีเขียวแทนธาตุไนโตรเจน ลูกปัดสีเหลืองแทนฟอสฟอรัส ลูกปัดสีส้มแทนโพแทสเซียม ลูกปัดสีชมพูแทนปูนขาว คลิปหนีบกระดาษแทนสารอินทรีย์ และโฟมแต่ละสีแทน pH แต่ละช่วง สีเหลืองแทนดินที่เป็นกลาง (pH 6.5–7.5) สีแดงแทนดินที่เป็นกรด (pH &lt; 6.5)  ถ้าหากมีผู้เล่นเกิน 12 คนผู้เล่นคนที่ 13 เป็นคนไปจะวนกลับมาใช้ชุด 1 ใหม่</p><div class=\"table-scroll\"><table><tbody><tr><td><p>ผู้เล่น</p></td><td><p>ลูกปัดสีเขียว</p><p>(ไนโตรเจน: N)</p></td><td><p>ลูกปัดสีเหลือ</p><p>(ฟอสฟอรัส: P)</p></td><td><p>ลูกปัดสีส้ม</p><p>(โพแทสเซียม: K)</p></td><td><p>คลิปหนีบกระดาษ</p><p>(สารอินทรีย์)</p></td><td><p>สีของโฟม</p><p>(คุณภาพดิน)</p></td></tr><tr><td><p>1</p></td><td><p>19</p></td><td><p>1</p></td><td><p>10</p></td><td><p>0</p></td><td><p>แดง</p></td></tr><tr><td><p>2</p></td><td><p>22</p></td><td><p>1</p></td><td><p>12</p></td><td><p>0</p></td><td><p>แดง</p></td></tr><tr><td><p>3</p></td><td><p>24</p></td><td><p>2</p></td><td><p>6</p></td><td><p>1</p></td><td><p>แดง</p></td></tr><tr><td><p>4</p></td><td><p>24</p></td><td><p>0</p></td><td><p>5</p></td><td><p>1</p></td><td><p>แดง</p></td></tr><tr><td><p>5</p></td><td><p>22</p></td><td><p>1</p></td><td><p>8</p></td><td><p>1</p></td><td><p>แดง</p></td></tr><tr><td><p>6</p></td><td><p>22</p></td><td><p>5</p></td><td><p>27</p></td><td><p>1</p></td><td><p>เหลือง</p></td></tr><tr><td><p>7</p></td><td><p>52</p></td><td><p>2</p></td><td><p>68</p></td><td><p>2</p></td><td><p>เหลือง</p></td></tr><tr><td><p>8</p></td><td><p>31</p></td><td><p>0</p></td><td><p>14</p></td><td><p>1</p></td><td><p>แดง</p></td></tr><tr><td><p>9</p></td><td><p>31</p></td><td><p>8</p></td><td><p>16</p></td><td><p>1</p></td><td><p>แดง</p></td></tr><tr><td><p>10</p></td><td><p>29</p></td><td><p>1</p></td><td><p>5</p></td><td><p>0</p></td><td><p>แดง</p></td></tr><tr><td><p>11</p></td><td><p>34</p></td><td><p>1</p></td><td><p>15</p></td><td><p>1</p></td><td><p>แดง</p></td></tr><tr><td><p>12</p></td><td><p>41</p></td><td><p>3</p></td><td><p>51</p></td><td><p>1</p></td><td><p>น้ำเงิน</p></td></tr></tbody></table></div><p>นำอุปกรณ์ต่างจัดตามสูตรปุ๋ยสำหรับจำหน่ายให้ผู้เล่น</p><div class=\"table-scroll\"><table><tbody><tr><td><p>สูตรปุ๋ย</p></td><td><p>ลูกปัดสีเขียว</p><p>(ไนโตรเจน: N)</p></td><td><p>ลูกปัดสีเหลือ</p><p>(ฟอสฟอรัส: P)</p></td><td><p>ลูกปัดสีส้ม</p><p>(โพแทสเซียม: K)</p></td><td><p>คลิปหนีบกระดาษ</p><p>(สารอินทรีย์)</p></td><td><p>สีของโฟม</p><p>(คุณภาพดิน)</p></td></tr><tr><td><p>46-0-0</p></td><td><p>46</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>16-16-8</p></td><td><p>16</p></td><td><p>16</p></td><td><p>8</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>15-15-15</p></td><td><p>15</p></td><td><p>15</p></td><td><p>15</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>15-7-18</p></td><td><p>15</p></td><td><p>7</p></td><td><p>18</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>16-8-8</p></td><td><p>16</p></td><td><p>8</p></td><td><p>8</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>6-3-3</p></td><td><p>6</p></td><td><p>3</p></td><td><p>3</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>16-20-0</p></td><td><p>16</p></td><td><p>20</p></td><td><p>0</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>0-0-60</p></td><td><p>-</p></td><td><p>-</p></td><td><p>60</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>30-0-0</p></td><td><p>30</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>ปุ๋ยอินทรีย์</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>สีเหลือง (1/4 แผ่น)*</p></td></tr><tr><td><p>ปุ๋ยชีวภาพ</p></td><td><p>9</p></td><td><p>3</p></td><td><p>5</p></td><td><p>6</p></td><td><p>สีเหลือง (1/4 แผ่น)*</p></td></tr><tr><td><p>ปูนขาว</p></td><td colspan=\"3\"><p>ลูกปัดสีชมพู 10 ลูก</p></td><td><p>1</p></td><td><p>สีเหลือง</p></td></tr></tbody></table></div><p>*เพื่อแสดงให้เห็นว่าการใส่ปุ๋ยอินทรีย์ไม่ได้ช่วยปรับค่า pH ผู้เล่นสามารถใส่ปุ๋ยเคมีเพิ่มได้</p><p>วิธีการเล่น</p><p>ผู้เล่นตรวจสอบพื้นที่ของต้น (พื้นที่ 1 ไร่ แทนโดยถาดพลาสติก 6 หลุม)</p><p>ผู้เล่นวางการ์ดมันสำปะหลัง และ ซื้อปุ๋ยสำหรับมันสำปะหลัง โดยมันสำปะหลังต้องการสารอาหารเป็น N-P-K คือ 22-4-29 ต่อไร่ และ สารอินทรีย์ 2 หน่วยต่อไร่</p><p>เช็คสารอาหารที่จำเป็นต่อมันสำปะหลัง และ คุณภาพดิน ถ้าหากตรงตามเงื่อนไขสามารถขายมันสำปะหลังได้ โดยมันสำปะหลังจะต้องปลูกอย่างน้อย 2 ปีถึงจะขายได้ แต่ถ้าหากไม่สามารถทำให้ตรงตามเงื่อนไขได้จะขายได้ราคาเพียงครึ่งของราคาเต็ม</p><p>ผู้เล่นนำลูกปัดใส่ถุงและผู้นำเกมให้ความรู้ผู้เล่นเกี่ยวกับการใช้ปุ๋ยของต้นมันสำปะหลัง และ อาจหายไปจากการถูกน้ำฝนชะล้าง</p><p>พูดคุยถึงรายได้ของแต่ละผู้เล่น และ พูดคุยถึงวิธีการใช้ปุ๋ย</p><p>ผู้นำเกมอธิบายถึงข้อดีและข้อเสีย และ เริ่มรอบใหม่</p><p>เมื่อจบ 2 รอบจะมีการสรุปผลและหารือเกี่ยวกับผลลัพธ์การเรียนรู้ และทำแบบทดสอบหลังเล่น</p>",
+    "debrief": "<p>ชี้ให้เห็นถึงการใช้ปุ๋ยแตกต่างกันไปตามสภาพดินให้ผลผลิตที่แตกต่างกัน การใช้ปุ๋ยตามเพื่อนบ้าน หรือ ชาวบ้านคนอื่น ๆ อาจไม่ได้ผลผลิตในระดับที่เท่ากัน ดังนั้นการวิเคราะห์ดินก่อนการเพราะปลูกจึงมีความสำคัญเป็นอย่างมากในการเลือกปุ๋ยชนิดต่าง ๆ อีกทั้งยังลดค่าใช้จ่ายในการซื้อปุ๋ยที่ไม่จำเป็น และ เพิ่มผลผลิตที่ได้อีกด้วย อย่างไรก็ตามยังมีปัจจัยอื่น ๆ ที่ส่งผลต่อคุณภาพดิน เช่น ความแห้งแล้ง หรือ ภัยพิบัติทางการเกษตร และควรย้ำเตือนถึงการเข้าใจวัตถุประสงค์ของเกมผิดพลาดไป</p>"
+  },
+  "photos": [
+    "02-image32",
+    "02-image33"
+  ],
+  "materialsImages": [
+    "02-image26",
+    "02-image27",
+    "02-image28",
+    "02-image29",
+    "02-image30",
+    "02-image25",
+    "02-image31"
+  ],
+  "document": "02.docx",
+  "extraFiles": []
+}

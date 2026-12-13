@@ -1,0 +1,648 @@
+[
+  {
+    "id": "01",
+    "title": {
+      "en": "Khao Chang Hai Cave",
+      "th": "เกมถ้ำเขาช้างหาย"
+    },
+    "category": "biodiversity",
+    "cover": "cover-01",
+    "coverFit": "cover",
+    "players": {
+      "en": "Flexible group",
+      "th": "ปรับตามกลุ่ม"
+    },
+    "time": {
+      "en": "2 game years",
+      "th": "2 ปีในเกม"
+    },
+    "intro": {
+      "en": "Explore the value of a living cave ecosystem, from biodiversity to community livelihoods.",
+      "th": "สำรวจคุณค่าระบบนิเวศถ้ำ ความหลากหลายทางชีวภาพ และวิถีชีวิตของชุมชน"
+    },
+    "tags": [
+      {
+        "th": "บริการของระบบนิเวศ",
+        "en": "Ecosystem Services"
+      },
+      {
+        "th": "ความหลากหลายทางชีวภาพ",
+        "en": "Biodiversity"
+      },
+      {
+        "th": "มูลค่าทางเศรษฐศาสตร์",
+        "en": "Economic Value"
+      },
+      {
+        "th": "คาร์บอนเครดิต",
+        "en": "Carbon Credit"
+      },
+      {
+        "th": "การอนุรักษ์",
+        "en": "Conservation"
+      },
+      {
+        "th": "การกักเก็บคาร์บอน",
+        "en": "Carbon Sequestration"
+      }
+    ],
+    "keywords": "Human activities, including tourism, put limestone and cave ecosystems under pressure. This game helps local communities and stakeholders discuss biodiversity, ecosystem services and their economic value at Khao Chang Hai Cave in Trang. ในปัจจุบันระบบนิเวศเขาหินปูนและถ้ำเขาช้างหายเสียหายจากกิจกรรมต่าง ๆ ของมนุษย์ เช่น การท่องเที่ยว และชุมชนในพื้นที่ยังขาดความรู้เกี่ยวความสำคัญ และ มูลค่าทางเศรษฐศาสตร์ของระบบนิเวศ จึงมีการพัฒนาเครื่องมือที่สามารถส่งเสริมการเรียนรู้ให้กับคนในชุมชนและผู้ที่เกี่ยวข้อง นั้นคือ เกมถ้ำเขาช้างหาย โดยมีวัตถุประสงค์เพื่อใช้เป็นเครื่องมือในการสร้างความรู้ และ ความเข้าใจ พร้อมทั้งยังสามารถแลกเปลี่ยนเรียนรู้เกี่ยวกับบริการระบบนิเวศ มูลค่าบริการระบบนิเวศ และความหลากหลายทางชีวภาพในพื้นที่ถ้ำเขาช้างหาย จังหวัดตรัง เพื่อให้เข้าใจถึงปัญหาที่เกิดมากยิ่งขึ้น"
+  },
+  {
+    "id": "02",
+    "title": {
+      "en": "Soil Analysis & Fertilizer Use",
+      "th": "เกมการวิเคราะห์ดิน และ การใช้ปุ๋ยอย่างเหมาะสม (Soil Analysis and Appropriate Fertilizer Use game: SAAFU game)"
+    },
+    "category": "agriculture",
+    "cover": "cover-02",
+    "coverFit": "cover",
+    "players": {
+      "en": "12–16 players",
+      "th": "12–16 คน"
+    },
+    "time": {
+      "en": "2 rounds",
+      "th": "2 รอบ"
+    },
+    "intro": {
+      "en": "Make soil nutrients visible and learn why different fields need different decisions.",
+      "th": "มองเห็นธาตุอาหารในดิน และเรียนรู้การเลือกปุ๋ยให้เหมาะกับพื้นที่"
+    },
+    "tags": [
+      {
+        "th": "การวิเคราะห์ดิน",
+        "en": "Soil Analysis"
+      },
+      {
+        "th": "การใช้ปุ๋ยอย่างเหมาะสม",
+        "en": "Appropriate Fertilizer Use"
+      },
+      {
+        "th": "ธาตุอาหารในดิน",
+        "en": "Soil Nutrients"
+      },
+      {
+        "th": "การจัดการที่ดินการเกษตร",
+        "en": "Agricultural Land Management"
+      },
+      {
+        "th": "การจัดการพื้นที่อนุรักษ์",
+        "en": "Conservation Area Management"
+      }
+    ],
+    "keywords": "Repeated cultivation and limited understanding of soil quality can contribute to degraded farmland and pressure on forests. SAAFU is a learning tool for soil sampling, fertilizer selection and discussion of farmers’ soil-management challenges. เกษตรกรในพื้นที่พบปัญหาดินเสื่อมโทรมจากการปลูกพืชชนิดเดิมอย่างต่อเนื่อง ทั้งนี้เกษตรกรในพื้นที่มีข้อจำกัดในด้านการศึกษา, ขาดความเข้าใจความสำคัญของคุณภาพดิน, และ วิธีการใช้ปุ๋ยเคมีที่เหมาะสม ทำให้มีการบุกรุกพื้นที่ป่าเพื่อหาพื้นที่สามารถเพราะปลูกใหม่ นำไปสู่ปัญหาการบุกรุกป่า ทำให้พัฒนาเครื่องมือเรียนรู้คือ เกมการวิเคราะห์ดิน และ การใช้ปุ๋ยที่เหมาะสม (SAAFU game) โดยมีวัตถุประสงค์เพื่อ การสร้างความเข้าใจ และ เรียนรู้เกี่ยว วิธีการเก็บตัวอย่างดินเพื่อนำไปวิเคราะห์ การเลือกใช้สูตรปุ๋ยการปลูกพืช รวมถึงเป็นเครื่องมือในการพูดคุยถึงปัญหาที่เกี่ยวข้อง"
+  },
+  {
+    "id": "03",
+    "title": {
+      "en": "Thung Tha Ruea–Pak Phli",
+      "th": "เกมเศรษฐี ทุ่งท่าเรือ-ปากพลี"
+    },
+    "category": "water",
+    "cover": "cover-03",
+    "coverFit": "contain",
+    "players": {
+      "en": "12 players",
+      "th": "12 คน"
+    },
+    "time": {
+      "en": "2 rounds",
+      "th": "2 รอบ"
+    },
+    "intro": {
+      "en": "Balance livelihoods and a shared wetland as water becomes scarce.",
+      "th": "สร้างสมดุลระหว่างรายได้และพื้นที่ชุ่มน้ำ เมื่อทรัพยากรน้ำมีจำกัด"
+    },
+    "tags": [
+      {
+        "th": "บริการของระบบนิเวศ",
+        "en": "Ecosystem Services"
+      },
+      {
+        "th": "การบริหารจัดการน้ำ",
+        "en": "Water Management"
+      },
+      {
+        "th": "ความหลากหลายทางชีวภาพ",
+        "en": "Biodiversity"
+      },
+      {
+        "th": "การเปลี่ยนแปลงสภาพภูมิอากาศ",
+        "en": "Climate Change"
+      },
+      {
+        "th": "พื้นที่ชุ่มน้ำ",
+        "en": "Wetland"
+      }
+    ],
+    "keywords": "This game supports shared learning about wetland ecosystem services and climate adaptation at Thung Tha Ruea–Pak Phli. Players explore how natural pressures and human activities affect the wetland and surrounding communities. พื้นที่ชุ่มน้ำทุ่งท่าเรือ-ปากพลีมีความเสี่ยงต่อการกลายเป็นพื้นที่เสื่อมโครง จากปัจจัยธรรมชาติ หรือจากกิจกรรมต่าง ๆ ของมนุษย์ อีกทั้งชุมชนโดยรอบพื้นที่ยังขาดความเข้าใจในพื้นที่ เกมเศรษฐีทุ่งท่าเรือ-ปากพลี จึงสร้างมาเพื่อใช้เป็นเครื่องมือในการสร้างความเข้าใจเกี่ยวกับพื้นที่ชุ่มน้ำ และแลกเปลี่ยนเรียนรู้เกี่ยวกับ บริการระบบนิเวศของพื้นที่ชุ่มน้ำ และ เพื่อสามารถหาลือเกี่ยวกับการต่อการเปลี่ยนแปลงต่อสภาพภูมิอากาศที่เปลี่ยนไป ในพื้นที่ทุ่งท่าเรือ-ปากพลี จังหวัดนครนายก"
+  },
+  {
+    "id": "04",
+    "title": {
+      "en": "Herptile ESs",
+      "th": "Herptile ESs"
+    },
+    "category": "biodiversity",
+    "cover": "cover-04",
+    "coverFit": "contain",
+    "players": {
+      "en": "4–6 players",
+      "th": "4–6 คน"
+    },
+    "time": {
+      "en": "Facilitator-led",
+      "th": "ผู้นำเกมกำหนด"
+    },
+    "intro": {
+      "en": "Discover the ecological roles of amphibians and reptiles in agricultural landscapes.",
+      "th": "ค้นพบบทบาทของสัตว์สะเทินน้ำสะเทินบกและสัตว์เลื้อยคลานในพื้นที่เกษตร"
+    },
+    "tags": [
+      {
+        "th": "บริการของระบบนิเวศ",
+        "en": "Ecosystem Services"
+      },
+      {
+        "th": "ความหลากหลายทางชีวภาพ",
+        "en": "Biodiversity"
+      },
+      {
+        "th": "สัตว์สะเทินน้ำสะเทินบกและสัตว์เลื้อยคลาน",
+        "en": "Amphibians and Reptiles"
+      },
+      {
+        "th": "สิ่งมีชีวิตเฝ้าระวังทางชีวภาพ",
+        "en": "Bio-Sentinel Species"
+      },
+      {
+        "th": "ผลกระทบจากการเกษตรและสารเคมี",
+        "en": "Agricultural and Chemical Impacts"
+      },
+      {
+        "th": "การอนุรักษ์",
+        "en": "Conservation"
+      }
+    ],
+    "keywords": "Agricultural chemicals, forest burning and other human activities threaten amphibian and reptile diversity. Herptile ESs makes their benefits, relationships and vulnerability visible and creates a space for participants to discuss conservation. ระบบนิเวศเกษตรในปัจจุบันกำลังพบปัญหาการสูญเสียความหลากหลายทางชีวภาพของสัตว์สะเทินน้ำสะเทินบกและสัตว์เลื้อยคลาน ซึ่งได้รับผลกระทบจากกิจกรรมของมนุษย์ เช่น การใช้สารเคมี และการเผาป่า อีกทั้งชุมชนต่าง ๆ ยังไม่เห็นถึงผลกระทบที่เกิดขึ้น จึงมีการพัฒนาเครื่องมือที่สามารถชี้ให้เห็นถึงผลกระทบ และ ประโยชน์ของสัตว์กลุ่มนี้ เกม Herptile ESs ถูกพัฒนาขึ้นเพื่อให้ผู้ใช้งานสามารถเข้าใจความสำคัญ ประโยชน์ที่ได้รับ และ ความสัมพันธ์ของสัตว์กลุ่มนี้ รวมทั้งยังพัฒนาเพื่อเป็นสื่อกลางในการพูดคุยกันของผู้ใช้งานอีกด้วย"
+  },
+  {
+    "id": "05",
+    "title": {
+      "en": "Farmer versus Climate Change",
+      "th": "Farmer versus Climate change"
+    },
+    "category": "agriculture",
+    "cover": "cover-05",
+    "coverFit": "cover",
+    "players": {
+      "en": "4–5 players",
+      "th": "4–5 คน"
+    },
+    "time": {
+      "en": "5 rounds",
+      "th": "5 รอบ"
+    },
+    "intro": {
+      "en": "Adapt a farm through heavy rain, drought and changing agricultural conditions.",
+      "th": "ปรับตัวรับฝนหนัก ภัยแล้ง และความเปลี่ยนแปลงในพื้นที่เกษตร"
+    },
+    "tags": [
+      {
+        "th": "การเปลี่ยนแปลงสภาพภูมิอากาศ",
+        "en": "Climate Change"
+      },
+      {
+        "th": "การปรับตัว",
+        "en": "Adaptation"
+      },
+      {
+        "th": "ระบบนิเวศเกษตร",
+        "en": "Agroecosystem"
+      },
+      {
+        "th": "บริการของระบบนิเวศ",
+        "en": "Ecosystem Services"
+      },
+      {
+        "th": "การจัดการความเสี่ยงภัยแล้งและน้ำท่วม",
+        "en": "Drought and Flood Risk Management"
+      },
+      {
+        "th": "จังหวัดน่าน",
+        "en": "Nan Province"
+      }
+    ],
+    "keywords": "Farmers face drought, heavy rainfall and other climate pressures, while land clearing can contribute to flooding and landslides. This game explores the relationship between agriculture and climate change and helps participants exchange adaptation strategies. ในปัจจุบันเกษตรกรประสบปัญหาทางการเกษตรที่เกิดจากการเปลี่ยนแปลงสภาพภูมิ ไม่ว่าจะเป็น ภัยแล้ง ฝนตกหนัก เป็นต้น ทั้งนี้เกษตรกรยังมีการทำลายพื้นที่ธรรมชาติเพื่อทำการเกษตร นำไปสู่ปัญหาต่าง ๆ ไม่ว่าจะเป็น ปัญหาน้ำท่วม หน้าดินถล่ม และ อื่น ๆ เกษตรกรจึงจำเป็นต้องปรับตัวต่อสถานการณ์ที่เกิดขึ้น เกม Famer versus Climate change เป็นตัวกลางในการเรียนรู้การปรับตัวต่อสภาพภูมิอากาศที่เปลี่ยนไป ช่วยสร้างความเข้าใจความสัมพันธ์ระหว่างการเกษตรกับการเปลี่ยนแปลงสภาพภูมิอากาศ"
+  },
+  {
+    "id": "06",
+    "title": {
+      "en": "Community Forest no CanCel",
+      "th": "Community Forest no CanCel"
+    },
+    "category": "forest",
+    "cover": "cover-06",
+    "coverFit": "cover",
+    "players": {
+      "en": "2+ equal groups",
+      "th": "2 กลุ่มขึ้นไป"
+    },
+    "time": {
+      "en": "Up to 7 rounds",
+      "th": "ไม่เกิน 7 รอบ"
+    },
+    "intro": {
+      "en": "Work together to keep a community forest productive, resilient and valuable.",
+      "th": "ร่วมตัดสินใจเพื่อป่าชุมชนที่ให้ประโยชน์และคงอยู่อย่างยั่งยืน"
+    },
+    "tags": [
+      {
+        "th": "ป่าชุมชน",
+        "en": "Community Forest"
+      },
+      {
+        "th": "บริการของระบบนิเวศ",
+        "en": "Ecosystem Services"
+      },
+      {
+        "th": "การจัดการทรัพยากรอย่างยั่งยืน",
+        "en": "Sustainable Resource Management"
+      },
+      {
+        "th": "การเรียนรู้ของเยาวชน",
+        "en": "Youth Learning"
+      },
+      {
+        "th": "การตัดสินใจร่วม",
+        "en": "Collective Decision-Making"
+      },
+      {
+        "th": "จังหวัดน่าน",
+        "en": "Nan Province"
+      }
+    ],
+    "keywords": "CF no CC was developed particularly for young people in Nan. It explores provisioning, regulating and cultural services while practising collective decisions, planning and sustainable resource management under climate variability. โครงการนี้มุ่งพัฒนาสื่อการเรียนรู้ในรูปแบบเกมและสถานการณ์จำลอง (Gaming and Simulation) เพื่อส่งเสริมความรู้ความเข้าใจเกี่ยวกับบริการของระบบนิเวศป่าชุมชน (Community Forest Ecosystem Services) และแนวทางการจัดการทรัพยากรธรรมชาติอย่างยั่งยืน โดยมุ่งเน้นกลุ่มเป้าหมายเป็นเยาวชนในพื้นที่จังหวัดน่าน ซึ่งเป็นพื้นที่ที่มีทรัพยากรป่าชุมชนสำคัญและเผชิญความท้าทายด้านการอนุรักษ์ทรัพยากร ธรรมชาติโดยชื่อเกมว่าCommunity Forest no CanCel (CF no CC) เกมนี้มีเป้าหมาย เพื่อให้ผู้เล่นได้เรียนรู้เกี่ยวกับบริการของระบบนิเวศป่าชุมชนทั้ง 3 ด้าน ได้แก่ บริการด้านการเป็นแหล่งผลิต (Provisioning Services) บริการด้านการควบค"
+  },
+  {
+    "id": "07",
+    "title": {
+      "en": "Diversity at Lai Nan",
+      "th": "หลากหลาย ณ ไหลน่าน"
+    },
+    "category": "forest",
+    "cover": "cover-07",
+    "coverFit": "contain",
+    "players": {
+      "en": "Not specified",
+      "th": "ไม่ได้ระบุ"
+    },
+    "time": {
+      "en": "Not specified",
+      "th": "ไม่ได้ระบุ"
+    },
+    "intro": {
+      "en": "Meet local trees, birds, insects and fungi—and connect them into a food web.",
+      "th": "รู้จักต้นไม้ นก แมลง และเห็ดในท้องถิ่น แล้วเชื่อมโยงเป็นสายใยอาหาร"
+    },
+    "tags": [
+      {
+        "th": "ความหลากหลายทางชีวภาพ",
+        "en": "Biodiversity"
+      },
+      {
+        "th": "ป่าชุมชน",
+        "en": "Community Forest"
+      },
+      {
+        "th": "ทรัพยากรธรรมชาติท้องถิ่น",
+        "en": "Local Natural Resources"
+      },
+      {
+        "th": "สายใยอาหาร",
+        "en": "Food Web"
+      },
+      {
+        "th": "การเรียนรู้ของชุมชน",
+        "en": "Community Learning"
+      }
+    ],
+    "keywords": "Research in community forests at Lai Nan, Wiang Sa District, Nan, found high biological diversity. This card-based model uses those findings to help local people recognise and learn about their own natural resources. จากการศึกษาวิจัยเกี่ยวกับความหลากหลายทางชีวภาพของสิ่งมีชีวิตในป่าชุมชน ณ ตำบลไหลน่าน อำเภอเวียงสา จังหวัดน่าน พบว่ามีความหลากหลายทางชีวภาพสูง ผู้วิจัยจึงได้นำข้อมูลความหลากหลายทางชีวภาพเหล่านี้ สร้างเป็นแบบจำลอง นั้นคือเกม หลากหลาย ณ ไหลน่าน เพื่อเป็นเครื่องมือในการเรียนรู้ทรัพยากรธรรมชาติที่พบได้ในป่าชุมชน เพื่อให้คนชุมชนได้รู้จักทรัพยากรธรรมชาติในท้องถิ่นของตน"
+  },
+  {
+    "id": "08",
+    "title": {
+      "en": "Manage-For-Nan",
+      "th": "วางแผนปลูกป่า (Management of Planted Forest at Nan Province: Manage-For-Nan game)"
+    },
+    "category": "forest",
+    "cover": "cover-08",
+    "coverFit": "cover",
+    "players": {
+      "en": "6–11 players",
+      "th": "6–11 คน"
+    },
+    "time": {
+      "en": "5 rounds",
+      "th": "5 รอบ"
+    },
+    "intro": {
+      "en": "Bring villagers and forest managers together to plan a thriving planted forest.",
+      "th": "ให้ชาวบ้านและผู้ดูแลป่าร่วมออกแบบอนาคตของป่าปลูก"
+    },
+    "tags": [
+      {
+        "th": "ป่าปลูก",
+        "en": "Planted Forest"
+      },
+      {
+        "th": "บริการของระบบนิเวศ",
+        "en": "Ecosystem Services"
+      },
+      {
+        "th": "การวางแผนการจัดการอย่างมีส่วนร่วม",
+        "en": "Participatory Management Planning"
+      },
+      {
+        "th": "เกมกระดาน 3 มิติ",
+        "en": "3D Board Game"
+      },
+      {
+        "th": "การสวมบทบาท",
+        "en": "Role Playing"
+      },
+      {
+        "th": "จังหวัดน่าน",
+        "en": "Nan Province"
+      }
+    ],
+    "keywords": "Manage-For-Nan is a three-dimensional role-playing board game that makes planted-forest ecosystem services visible. Participants share knowledge and develop forest-management plans suited to their local community. จากงานวิจัยการประเมินบริการของระบบนิเวศป่าปลูกและการทดสอบแบบจำลองเชิงบูรณาการเพื่อการมีส่วนร่วมในจังหวัดน่าน ผู้วิจัยได้สร้างเกม Manage-For-Nan ซึ่งเป็นเกมสวมบทบาท ในรูปแบบเกมกระดาน 3 มิติ เพื่อให้ผู้เล่น เห็นภาพบริการของระบบนิเวศป่าปลูก เกิดการแลกเปลี่ยนเรียนรู้เกี่ยวกับบริการของระบบนิเวศป่าปลูก และร่วมกันออกแบบแผนการจัดการป่าปลูกที่มีประสิทธิภาพในบริบทของชุมชนท้องถิ่นของตนเอง"
+  },
+  {
+    "id": "09",
+    "title": {
+      "en": "Coco Green Space",
+      "th": "เกมพื้นที่สีเขียวร่วมออกแบบเพื่อประโยชน์ร่วม (Coco green space: Co-design for co-benefits)"
+    },
+    "category": "urban",
+    "cover": "cover-09",
+    "coverFit": "cover",
+    "players": {
+      "en": "9 per group",
+      "th": "กลุ่มละ 9 คน"
+    },
+    "time": {
+      "en": "≈2 hours / 3 rounds",
+      "th": "≈2 ชั่วโมง / 3 รอบ"
+    },
+    "intro": {
+      "en": "Co-design urban green spaces that serve people, birds and a shared future.",
+      "th": "ร่วมออกแบบพื้นที่สีเขียวเพื่อคน นก และประโยชน์ร่วมของชุมชน"
+    },
+    "tags": [
+      {
+        "th": "พื้นที่สีเขียว",
+        "en": "Green Space"
+      },
+      {
+        "th": "ประโยชน์ร่วม",
+        "en": "Co-Benefits"
+      },
+      {
+        "th": "บริการของระบบนิเวศ",
+        "en": "Ecosystem Services"
+      },
+      {
+        "th": "คาร์บอนฟุตพริ้นท์",
+        "en": "Carbon Footprint"
+      },
+      {
+        "th": "ความหลากหลายทางชีวภาพ",
+        "en": "Biodiversity"
+      },
+      {
+        "th": "การร่วมออกแบบ",
+        "en": "Co-Design"
+      },
+      {
+        "th": "แบบจำลองเพื่อนคู่คิด",
+        "en": "Companion Modelling"
+      }
+    ],
+    "keywords": "Urban growth can reduce green space and worsen biodiversity loss, heat, air pollution and wellbeing. This game helps community roles explore six green-space types, agree shared benefits and negotiate the trade-offs involved in creating useful, lasting green spaces. การสูญเสียพื้นที่สีเขียวจากการขยายตัวของเมืองและพื้นที่เกษตรส่งผลกระทบต่อทั้งสิ่งมีชีวิตและมนุษย์ ทั้งการสูญเสียความหลากหลายทางชีวภาพ ฝุ่นละออง ปรากฏการณ์เกาะความร้อนในเมือง และสุขภาพจิตของคนเมือง แต่นโยบายเพิ่มพื้นที่สีเขียวที่มีอยู่มักเน้นเป้าหมายเชิงปริมาณมากกว่าคุณภาพ และขาดการมีส่วนร่วมของประชาชน ทำให้พื้นที่สีเขียวที่สร้างขึ้นไม่ยั่งยืนเพราะไม่ตอบโจทย์ความต้องการของคนในพื้นที่ เกมนี้จึงถูกพัฒนาขึ้นเพื่อให้ผู้เล่นซึ่งมีบทบาทต่างกันในชุมชนได้เรียนรู้ประเภทของพื้นที่สีเขียว 6 ประเภท เข้าใจประโยชน์ร่วม ที่ชุมชนจะได้รับ และร่วมกันออกแบบและวางแผนเพิ่มพื้นที่สีเขียวในพื้นที่จริง โดยผู้เล่นต้องต"
+  },
+  {
+    "id": "10",
+    "title": {
+      "en": "Green Roof Bingo",
+      "th": "เกมหลังคาเขียวบิงโก (Green Roof Bingo)"
+    },
+    "category": "urban",
+    "cover": "cover-10",
+    "coverFit": "contain",
+    "players": {
+      "en": "8–12 players",
+      "th": "8–12 คน"
+    },
+    "time": {
+      "en": "≈30 min / round",
+      "th": "≈30 นาที / รอบ"
+    },
+    "intro": {
+      "en": "Design a rooftop landscape and discover the ecosystem services it can provide.",
+      "th": "ออกแบบสวนบนดาดฟ้า แล้วค้นพบบริการของระบบนิเวศผ่านเกมบิงโก"
+    },
+    "tags": [
+      {
+        "th": "หลังคาเขียว",
+        "en": "Green Roof"
+      },
+      {
+        "th": "พื้นที่สีเขียวในเมือง",
+        "en": "Urban Green Space"
+      },
+      {
+        "th": "บริการของระบบนิเวศ",
+        "en": "Ecosystem Services"
+      },
+      {
+        "th": "เกมกระดาน 3 มิติ",
+        "en": "3D Board Game"
+      },
+      {
+        "th": "บิงโก",
+        "en": "Bingo"
+      },
+      {
+        "th": "การแลกเปลี่ยนเรียนรู้",
+        "en": "Collective Learning"
+      }
+    ],
+    "keywords": "Green roofs can add vegetation to existing buildings where ground-level green space is limited. Players act as building owners, designing roofs within a budget and exploring provisioning, habitat, regulating and cultural services through bingo and redesign. พื้นที่สีเขียวในเขตเมืองมีอยู่อย่างจำกัด โดยกรุงเทพมหานครมีสัดส่วนพื้นที่สีเขียวเพียง 6.16 ตารางเมตรต่อคน (พ.ศ. 2560) ซึ่งต่ำกว่าเกณฑ์ขององค์การอนามัยโลกที่กำหนดไว้ 9 ตารางเมตรต่อคน หลังคาเขียว (green roof) จึงเป็นทางเลือกหนึ่งในการเพิ่มพื้นที่สีเขียวบนอาคารที่มีอยู่เดิม แต่คนเมืองส่วนใหญ่ยังไม่ตระหนักถึงประโยชน์ที่ได้รับจากหลังคาเขียว เกมนี้จึงถูกพัฒนาขึ้นเพื่อให้ผู้เล่นสวมบทบาทเป็นเจ้าของอาคารที่ต้องการสร้างหลังคาเขียวบนดาดฟ้าของตนเอง โดยเลือกซื้อและวางชิ้นส่วนองค์ประกอบหลังคาเขียวลงบนกระดานบิงโกให้ครบทุกช่องภายใต้ต้นทุนที่จำกัด แล้วประเมินบริการของระบบนิเวศที่หลังคาเขียวของตนให้ได้ครบทั้ง 4"
+  },
+  {
+    "id": "11",
+    "title": {
+      "en": "NEST",
+      "th": "เกม NEST (Nesting Ecology and the Selection of Trees)"
+    },
+    "category": "urban",
+    "cover": "cover-11",
+    "coverFit": "cover",
+    "players": {
+      "en": "12–14 players",
+      "th": "12–14 คน"
+    },
+    "time": {
+      "en": "90–150 minutes",
+      "th": "90–150 นาที"
+    },
+    "intro": {
+      "en": "See the city through a bird’s eyes and make room for the next generation.",
+      "th": "มองเมืองผ่านสายตาของนก และร่วมดูแลพื้นที่สำหรับการสร้างรัง"
+    },
+    "tags": [
+      {
+        "th": "นิเวศวิทยาการสร้างรัง",
+        "en": "Nesting ecology"
+      },
+      {
+        "th": "พื้นที่สีเขียวในเมือง",
+        "en": "Urban green space"
+      }
+    ],
+    "keywords": "NEST (Nesting Ecology and the Selection of Trees) uses Companion Modelling to explore urban bird conservation. A campus survey from April 2024 to March 2025 recorded 182 nests in four nest categories on 124 trees of twenty species. Players take gardener, bird and birdwatcher roles to negotiate tree management and nesting needs. The source describes three versions used with young people, university students and green-space stakeholders. พื้นที่สีเขียวเขตเมืองเป็นทั้งแหล่งอาศัยและแหล่งสร้างรังที่สำคัญของนกในเมือง แต่ข้อมูลเกี่ยวกับปัจจัยที่ส่งผลต่อการเลือกพื้นที่สร้างรังของนกยังมีอยู่อย่างจำกัด ทำให้การจัดการไม้ยืนต้นและการอนุรักษ์นกทำได้ยาก จากการสำรวจในพื้นที่สีเขียวของจุฬาลงกรณ์มหาวิทยาลัย ระหว่างเดือนเมษายน 2567 – มีนาคม 2568 พบรังนกรวม 182 รัง จาก 4 ประเภท คือ platform, cavity, globular และ cavity adopter บนไม้ยืนต้น 124 ต้น 20 ชนิด โดยพบบนต้นจามจุรีมากที่สุด และไม่พบรังนกบนไม้ยืนต้นที่มีการตัดแต่งกิ่ง เกม NEST จึงพัฒนาขึ้นเป็นเกมกระดานสวมบทบาทสมมติ (role-playing board game) ตามแนวคิดแบบจำลองเพื่อนคู่คิด (Companion Modell"
+  },
+  {
+    "id": "12",
+    "title": {
+      "en": "Toxic Game",
+      "th": "Toxic Game"
+    },
+    "category": "agriculture",
+    "cover": "cover-toxic",
+    "coverFit": "contain",
+    "players": {
+      "en": "6–12 players",
+      "th": "6–12 คน"
+    },
+    "time": {
+      "en": "4–6 rounds",
+      "th": "4–6 รอบ"
+    },
+    "intro": {
+      "en": "Trace how farm chemicals move through land, food and people, and look for a healthier way out together.",
+      "th": "ติดตามสารเคมีจากแปลงเกษตรสู่ดิน น้ำ อาหาร และผู้คน แล้วร่วมกันหาทางออกที่ปลอดภัยกว่า"
+    },
+    "tags": [
+      {
+        "th": "สารเคมีทางการเกษตร",
+        "en": "Agricultural chemicals"
+      },
+      {
+        "th": "สุขภาพ",
+        "en": "Health"
+      },
+      {
+        "th": "ระบบสังคม-นิเวศ",
+        "en": "Socio-ecological system"
+      },
+      {
+        "th": "เกมสวมบทบาท",
+        "en": "Role-play game"
+      }
+    ],
+    "keywords": "Chemical use and misuse in agriculture is a long-standing problem for sustainable farming, with growing concern about contamination of people and other living beings. Some crops are blamed for “toxic landscapes”, and farmers say there is “no way out”. The Toxic Game lets participants collectively explore pathways toward healthier behaviours and landscapes. It simulates the links between farm decisions, chemical use and impacts on ecosystems, health and the economy of farmers and local communities, supporting systems thinking, participation and the co-design of sustainable agricultural management. การใช้สารเคมีทางการเกษตรอย่างไม่เหมาะสมเป็นปัญหาสำคัญของการเกษตรยั่งยืนมาอย่างยาวนาน และมีความกังวลเพิ่มขึ้นถึงผลกระทบจากการปนเปื้อนต่อสิ่งมีชีวิตรวมถึงมนุษย์ พืชบางชนิดถูกมองว่าเป็นต้นเหตุของ “ภูมิทัศน์ที่เป็นพิษ” ขณะที่เกษตรกรรู้สึกว่า “ไม่มีทางออก” Toxic Game ชวนผู้เล่นร่วมกันสำรวจเส้นทางสู่พฤติกรรมและภูมิทัศน์ที่ดีต่อสุขภาพ โดยจำลองความสัมพันธ์ระหว่างการตัดสินใจทางการเกษตร การใช้สารเคมี และผลกระทบต่อระบบนิเวศ สุขภาพ และเศรษฐกิจของเกษตรกรและชุมชน เกมกระดานนี้เป็นเครื่องมือเรียนรู้และสื่อสารที่ส่งเสริมการคิดเชิงระบบ การมีส่วนร่วม และการร่วมออกแบบแนวทางจัดการการเกษตรอย่างยั่งยืน"
+  },
+  {
+    "id": "13",
+    "title": {
+      "en": "ECOSY RICE",
+      "th": "ECOSY RICE"
+    },
+    "category": "biodiversity",
+    "cover": "cover-ecosy",
+    "coverFit": "cover",
+    "players": {
+      "en": "4–6 players",
+      "th": "4–6 คน"
+    },
+    "time": {
+      "en": "45–60 minutes",
+      "th": "45–60 นาที"
+    },
+    "intro": {
+      "en": "Build food chains and food webs through the four growth stages of a Nan rice field.",
+      "th": "ต่อห่วงโซ่และสายใยอาหารในนาข้าวน่าน ผ่านการเติบโตทั้ง 4 ระยะของข้าว"
+    },
+    "tags": [
+      {
+        "th": "ระบบนิเวศนาข้าว",
+        "en": "Rice-field ecosystem"
+      },
+      {
+        "th": "ห่วงโซ่อาหาร",
+        "en": "Food chain"
+      },
+      {
+        "th": "สายใยอาหาร",
+        "en": "Food web"
+      },
+      {
+        "th": "ความหลากหลายทางชีวภาพ",
+        "en": "Biodiversity"
+      },
+      {
+        "th": "เกมการ์ด",
+        "en": "Card game"
+      }
+    ],
+    "keywords": "Rice fields in Nan Province are complex, highly biodiverse ecosystems, with producers, plant-eaters, mid-level predators and apex predators such as the leopard cat, giant owls and the reticulated python all helping to keep nature in balance. Students often misunderstand food chains and food webs when they are taught by memorisation, and cannot see the domino effect when a chain changes. ECOSY RICE is a game-based learning card game, developed for a local school’s native-rice curriculum, in which players act as farmers who must complete the ecosystem of their own rice field at every growth stage. ระบบนิเวศนาข้าว (Agroecosystem) โดยเฉพาะในพื้นที่นาข้าวในจังหวัดน่าน แสดงให้เห็นถึงระบบนิเวศที่มีความซับซ้อนและมีความหลากหลายทางชีวภาพสูง สัตว์หลากหลายชนิดตั้งแต่ผู้ผลิต (Producer) ผู้บริโภคพืช ผู้ล่าระดับกลาง ไปจนถึงผู้ล่าสูงสุด (Apex Predators) เช่น แมวดาว นกเค้าแมวยักษ์ และงูเหลือม ต่างเข้ามามีบทบาทในการรักษาสมดุลทางธรรมชาติ การเรียนรู้เรื่อง \"ระบบนิเวศในนาข้าว ห่วงโซ่และสายใยอาหาร\" นักเรียนบางส่วนมักประสบปัญหาความเข้าใจคลาดเคลื่อน เนื่องจากเนื้อหามีความสลับซับซ้อน เป็นนามธรรม และนำเสนอผ่านการท่องจำ ทำให้ไม่เห็นผลกระทบแบบโดมิโน (Domino Effect) เมื่อโครงสร้างของห่วงโซ่อาหารเปลี่ยนแปลง “ECOSY"
+  },
+  {
+    "id": "14",
+    "title": {
+      "en": "Nan-Ricey",
+      "th": "Nan-Ricey"
+    },
+    "category": "agriculture",
+    "cover": "cover-nanricey",
+    "coverFit": "cover",
+    "players": {
+      "en": "4–6 players",
+      "th": "4–6 คน"
+    },
+    "time": {
+      "en": "3 rounds",
+      "th": "3 รอบ"
+    },
+    "intro": {
+      "en": "Plant Nan’s native rice varieties in the right terrain, and weather floods, drought, pests and disease.",
+      "th": "ปลูกข้าวพื้นเมืองน่านให้เหมาะกับพื้นที่ และรับมือกับน้ำท่วม ภัยแล้ง โรค และแมลงศัตรูข้าว"
+    },
+    "tags": [
+      {
+        "th": "พันธุ์ข้าวพื้นเมือง",
+        "en": "Native rice varieties"
+      },
+      {
+        "th": "การอนุรักษ์พันธุ์ข้าว",
+        "en": "Rice conservation"
+      },
+      {
+        "th": "ภัยพิบัติทางธรรมชาติ",
+        "en": "Natural disasters"
+      },
+      {
+        "th": "โรคและแมลงศัตรูข้าว",
+        "en": "Rice diseases & pests"
+      },
+      {
+        "th": "จังหวัดน่าน",
+        "en": "Nan Province"
+      }
+    ],
+    "keywords": "Nan’s varied terrain, from river plains and terraced paddies to high mountains, has produced many native rice varieties that local farmers have grown and passed down for generations. Many conserved and local varieties are now declining and at risk of being lost, because knowledge and appreciation are not reaching younger people. Rote learning rarely shows how a variety relates to its growing area or to natural risks such as disasters, pests and disease. In Nan-Ricey, players act as farmers who plan, manage resources and conserve Nan’s native rice to get the best harvest. จังหวัดน่านมีภูมิประเทศที่มีความหลากหลายทางกายภาพ ตั้งแต่พื้นที่ลุ่มแม่น้ำ นาขั้นบันได ไปจนถึงพื้นที่เขาสูง ส่งผลให้เกิดความหลากหลายทางชีวภาพของพันธุ์ข้าวพื้นเมืองที่ชาวนาในท้องถิ่นได้เพาะปลูกและสืบทอดกันมาอย่างยาวนาน อย่างไรก็ตาม ในปัจจุบันพันธุ์ข้าวอนุรักษ์และพันธุ์ข้าวท้องถิ่นของน่านเริ่มลดน้อยลงและเสี่ยงต่อการสูญหาย เนื่องจากขาดการส่งต่อความรู้และการตระหนักถึงคุณค่าในกลุ่มคนรุ่นใหม่ การเรียนการสอนแบบท่องจำไม่สามารถทำให้ผู้เรียนเห็นภาพความเชื่อมโยงระหว่างสายพันธุ์ข้าวกับสภาพพื้นที่เพาะปลูก ตลอดจนปัจจัยเสี่ยงทางธรรมชาติ เช่น ภัยพิบัติ แมลงศัตรูพืช และโรคของข้าว “เกมพันธุ์ข้าวน่าน” จำลองกลไกก"
+  }
+]

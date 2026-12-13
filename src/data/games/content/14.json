@@ -1,0 +1,68 @@
+{
+  "id": "14",
+  "research": {
+    "en": "Nan-Ricey: a game and simulation for learning about the diversity of Nan’s native rice.",
+    "th": "Nan-Ricey: เกมและสถานการณ์จําลองเพื่อการเรียนรู้เรื่องความหลากหลายของข้าวพื้นเมืองน่าน"
+  },
+  "source": {
+    "en": "Project report presented by นายปฎิพัทธ์ คำมอญ and นางสาวจิรภิญญา ทองถิ่น.",
+    "th": "รายงานโครงการ นำเสนอโดย นายปฎิพัทธ์ คำมอญ และนางสาวจิรภิญญา ทองถิ่น"
+  },
+  "sourceLang": "th",
+  "en": {
+    "overview": "Nan’s varied terrain, from river plains and terraced paddies to high mountains, has produced many native rice varieties that local farmers have grown and passed down for generations. Many conserved and local varieties are now declining and at risk of being lost, because knowledge and appreciation are not reaching younger people. Rote learning rarely shows how a variety relates to its growing area or to natural risks such as disasters, pests and disease. In Nan-Ricey, players act as farmers who plan, manage resources and conserve Nan’s native rice to get the best harvest.",
+    "materials": [
+      "One set suits 4–6 players.",
+      "Rice-variety cards: 15 native and conserved varieties of Nan, 3 cards each (45 cards). Each card shows the variety and type (glutinous or non-glutinous), a quest symbol, plant characteristics, the suitable growing area, the yield bonus for planting it in the right place, disease risk and tolerance to drought or flooding.",
+      "Disaster cards (3): flooding and drought on the river plain, and flash floods on terraced paddies, upland paddies, foothills and highlands.",
+      "Disease and pest cards (5): rice blast, bacterial leaf blight, sheath blight, brown planthopper and rice gall midge.",
+      "A board with five growing areas: river plain, terraced paddy, upland paddy, foothill and highland.",
+      "36 coloured pins (6 per colour) to claim plots, six numbered sticks (1–6) for turn order and random events, crystals as rice grains (5 grains = 1 point), and score, variety and disease/pest tokens.",
+      "Six player guides with special quests on the back, pre- and post-tests and a satisfaction survey."
+    ],
+    "play": [
+      "Set-up: everyone draws a numbered stick for turn order, then claims six plots across the five growing areas with their pins. Pins stay for the whole game.",
+      "Round 1, first planting: each player gets six random rice cards and plants one variety per plot, placing rice grains according to that variety’s yield in the guide.",
+      "Each player draws a stick to receive an event, such as a disaster card or gaining or losing grains. Score 1 point per 5 grains (remainders are dropped) and record the result.",
+      "Round 2, quests and trading: clear the grains (pins stay) and deal six new random cards. Reveal the round’s special quest on the back of the guide, trade rice cards with other players, then plant, draw events and score, adding any quest bonus.",
+      "Round 3, choose and conclude: clear the grains, and each player picks six cards from the dealer’s hand. Check the round-3 quest, trade, plant, draw events and score, then add up all three rounds.",
+      "In school sessions: about 10–15 minutes to explain, 35–60 minutes of play and up to 10 minutes of summary."
+    ],
+    "learning": "The game focuses on the characteristics of Nan’s native and conserved rice varieties, how each suits a particular growing area (river plain, terraced paddy, upland paddy, foothill or highland), and the effects of natural disasters, rice diseases and pests. Varieties differ in their tolerance to drought or flooding and in their disease risks, so planting the right variety in the right place earns a bonus.",
+    "debrief": "The facilitator explains the history and importance of Nan’s native rice while players sort the rice cards together by growing area and tolerance. Discuss why conserving native and conserved varieties matters and what is lost if they disappear, hand out the quest and growing-area answer sheet to check the round-1 planting and quests, summarise what players learned about varieties, terrain and coping with pests, disease and disasters, and review rice as cultural heritage worth conserving."
+  },
+  "th": {
+    "overview": "<p>จังหวัดน่านมีภูมิประเทศที่มีความหลากหลายทางกายภาพ ตั้งแต่พื้นที่ลุ่มแม่น้ำ นาขั้นบันได ไปจนถึงพื้นที่เขาสูง ส่งผลให้เกิดความหลากหลายทางชีวภาพของพันธุ์ข้าวพื้นเมืองที่ชาวนาในท้องถิ่นได้เพาะปลูกและสืบทอดกันมาอย่างยาวนาน อย่างไรก็ตาม ในปัจจุบันพันธุ์ข้าวอนุรักษ์และพันธุ์ข้าวท้องถิ่นของน่านเริ่มลดน้อยลงและเสี่ยงต่อการสูญหาย เนื่องจากขาดการส่งต่อความรู้และการตระหนักถึงคุณค่าในกลุ่มคนรุ่นใหม่</p><p>การเรียนการสอนแบบท่องจำไม่สามารถทำให้ผู้เรียนเห็นภาพความเชื่อมโยงระหว่างสายพันธุ์ข้าวกับสภาพพื้นที่เพาะปลูก ตลอดจนปัจจัยเสี่ยงทางธรรมชาติ เช่น ภัยพิบัติ แมลงศัตรูพืช และโรคของข้าว</p><p>“เกมพันธุ์ข้าวน่าน” จำลองกลไกการเพาะปลูกข้าวในพื้นที่กายภาพที่แตกต่างกัน ปัจจัยทางธรรมชาติ โรค แมลงศัตรูพืช และภัยพิบัติ ให้ผู้เล่นได้สวมบทบาทเป็นเกษตรกรที่ต้องวางแผน บริหารจัดการทรัพยากร และอนุรักษ์สายพันธุ์ข้าวพื้นเมืองของจังหวัดน่านให้ได้ผลผลิตที่มีประสิทธิภาพสูงสุด</p>",
+    "materials": "<ul><li>เกม 1 ชุด เหมาะกับผู้เล่น 4–6 คน</li><li>การ์ดพันธุ์ข้าว 15 สายพันธุ์ อย่างละ 3 ใบ รวม 45 ใบ แสดงชื่อพันธุ์และประเภท (ข้าวเหนียวหรือข้าวเจ้า) เควสพิเศษ ลักษณะข้าว พื้นที่เพาะปลูกที่เหมาะสม ผลผลิตเมื่อปลูกถูกที่ โรคที่เสี่ยง และความทนทาน (ทนแล้งหรือทนน้ำท่วม)</li><li>การ์ดภัยพิบัติ 3 ใบ: น้ำท่วมนาและภัยแล้ง (พื้นที่ราบลุ่มแม่น้ำ) และน้ำป่าไหลหลาก (นาขั้นบันได นาดอน เชิงเขา และเขาสูง)</li><li>การ์ดโรคและแมลงศัตรูพืช 5 ใบ: โรคใบไหม้ โรคขอบใบแห้ง โรคกาบใบแห้ง เพลี้ยกระโดดสีน้ำตาล และแมลงบั่ว</li><li>กระดานพื้นที่เพาะปลูกข้าวทั้ง 5 รูปแบบ (ลุ่มแม่น้ำ นาขั้นบันได นาดอน เชิงเขา เขาสูง)</li><li>หมุดสี สีละ 6 อัน รวม 36 อัน ไม้จับสถานการณ์ (หมายเลข 1–6) 6 อัน คริสตัลแทนเมล็ดข้าว (ข้าว 5 เมล็ด = 1 คะแนน) และโทเคนคะแนน โทเคนพันธุ์ข้าว โทเคนโรคและแมลงศัตรูพืช</li><li>ใบคู่มือการเล่น 6 ใบ พร้อมเควสพิเศษด้านหลัง แบบทดสอบก่อนและหลังเล่น และแบบประเมินความพึงพอใจ</li></ul>",
+    "play": "<ol><li>การเตรียมการก่อนเริ่มเกม: ผู้เล่นทุกคนจับไม้เลข 1–6 เพื่อจัดลำดับคิว และเลือกจองพื้นที่ทำนาคนละ 6 ช่อง จากพื้นที่ 5 แบบ โดยวางหมุดสีจองไว้</li><li>รอบที่ 1 เริ่มต้นการทำนา: ผู้เล่นได้รับการ์ดข้าวแบบสุ่มคนละ 6 ใบ นำพันธุ์ข้าวไปปลูกในพื้นที่ที่จองไว้ (1 ช่อง ปลูกได้ 1 สายพันธุ์) เช็กคู่มือว่าพันธุ์นั้นให้ผลผลิตกี่เม็ด แล้ววางเมล็ดข้าวแสดงผลผลิต</li><li>สุ่มเหตุการณ์: ผู้เล่นทุกคนจับไม้เลข 1–6 คนละ 1 ครั้ง เพื่อรับผลกระทบ เช่น จั่วการ์ดภัยพิบัติ ได้บวกหรือถูกลบเมล็ดข้าว แล้วคิดคะแนน ทุก 5 เมล็ด = 1 คะแนน (เศษไม่นำมาคิด)</li><li>รอบที่ 2 เควสพิเศษและการแลกเปลี่ยน: เคลียร์เมล็ดข้าวออก (หมุดสียังอยู่) แจกการ์ดข้าวใหม่คนละ 6 ใบ พลิกดูเควสพิเศษหลังคู่มือ พูดคุยแลกเปลี่ยนการ์ดข้าวกันได้ แล้วปลูก สุ่มเหตุการณ์ และคิดคะแนน พร้อมบวกโบนัสหากทำเควสสำเร็จ</li><li>รอบที่ 3 เลือกพันธุ์ข้าวและสรุปผล: เคลียร์เมล็ดข้าวออก ผู้เล่นเลือกสุ่มหยิบการ์ดข้าว 6 ใบจากมือคนแจกด้วยตัวเอง เช็กเควสรอบที่ 3 แลกเปลี่ยน ปลูก สุ่มเหตุการณ์ และรวมคะแนนจากทั้ง 3 รอบ</li><li>ในการใช้งานที่โรงเรียน: อธิบายเกมประมาณ 10–15 นาที เล่นประมาณ 35 นาทีถึง 1 ชั่วโมง และสรุปไม่เกิน 10 นาที</li></ol>",
+    "learning": "<p>เนื้อหามุ่งเน้นลักษณะเฉพาะของพันธุ์ข้าวพื้นเมืองและพันธุ์ข้าวอนุรักษ์ในจังหวัดน่าน ความสัมพันธ์ระหว่างสายพันธุ์ข้าวกับพื้นที่เพาะปลูก (ลุ่มแม่น้ำ นาขั้นบันได นาดอน เชิงเขา เขาสูง) และผลกระทบจากภัยพิบัติธรรมชาติ โรคข้าว และแมลงศัตรูพืช ข้าวแต่ละพันธุ์ทนแล้งหรือทนน้ำท่วมต่างกันและเสี่ยงต่อโรคต่างกัน การปลูกข้าวให้ถูกพื้นที่จึงได้ผลผลิตเพิ่ม</p>",
+    "debrief": "<p>ผู้นำเกมสรุปให้ผู้เล่นฟังถึงเรื่องราว ความสำคัญ และความเป็นมาของพันธุ์ข้าวพื้นเมืองจังหวัดน่าน และผู้เล่นช่วยกันนำการ์ดข้าวแต่ละสายพันธุ์มาจัดหมวดหมู่ตามพื้นที่เพาะปลูกและระดับความทนทานร่วมกันตรงกลาง โดยมีลำดับการสรุป ดังนี้</p><ol><li>อธิบายความสำคัญของการอนุรักษ์พันธุ์ข้าวพื้นเมืองและพันธุ์ข้าวอนุรักษ์ของจังหวัดน่าน และผลกระทบหากพันธุ์ข้าวท้องถิ่นสูญหาย</li><li>แจกใบเฉลยเควสและพื้นที่เพาะปลูก ให้ผู้เล่นช่วยกันตรวจสอบการปลูกข้าวในพื้นที่ที่เหมาะสม (ในรอบแรก) และการทำเควสพิเศษ</li><li>อธิบายประโยชน์ของเกม เช่น การรู้จักชนิดและลักษณะเฉพาะของพันธุ์ข้าวเมืองน่าน ความเข้าใจในสภาพพื้นที่เพาะปลูก และแนวทางรับมือกับโรค แมลงศัตรูพืช และภัยพิบัติ</li><li>ทบทวนความรู้เรื่องการอนุรักษ์มรดกทางวัฒนธรรมข้าว และสร้างการตระหนักรู้เรื่องความหลากหลายของพันธุ์ข้าวท้องถิ่น</li></ol>"
+  },
+  "photos": [
+    "nanricey-play-1",
+    "nanricey-play-2",
+    "nanricey-play-3",
+    "nanricey-play-4",
+    "nanricey-play-5",
+    "nanricey-play-6",
+    "nanricey-play-7"
+  ],
+  "materialsImages": [
+    "nanricey-material-1",
+    "nanricey-material-2",
+    "nanricey-material-3",
+    "nanricey-material-4",
+    "nanricey-material-5",
+    "nanricey-material-6",
+    "nanricey-material-7",
+    "nanricey-material-8",
+    "nanricey-material-9",
+    "nanricey-material-10",
+    "nanricey-material-11",
+    "nanricey-material-12",
+    "nanricey-material-13",
+    "nanricey-material-14"
+  ],
+  "document": "nan-ricey-paper.docx",
+  "extraFiles": []
+}

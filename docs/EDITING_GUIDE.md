@@ -47,9 +47,10 @@ You'll use these steps for every change.
 | STEAM EDU, Carbon School, Training, Academic service (Social Engagement page) | `engagement.ts` |
 | Partner institutions (Collaborators page) | `collaborators.ts` |
 | Photos on the Home page | `home.ts` |
-| A new game's number and title (Games page links and count) | `games.json` |
+| Games: the cards on the Games page (title, topic, players, time, short intro) | `games/index.json` |
+| Games: a game's full guide (sections, photos, document) | `games/content/01.json`, `02.json`, … |
 
-The games themselves — their pages, pictures, guides and downloads — live in a separate repository, https://github.com/gamerepocu/gamerepocu. Edit them there; the **Games** tab shows that site automatically. When a game is added there, also add its number and title to `games.json` here.
+Game pictures are in `public/games/images`. The original Word documents are too large for the website, so they are attached to the **game-documents** release of the repository (see 4.7).
 
 ---
 
@@ -230,6 +231,66 @@ Tips:
   ```
 
 - *Student-life photos:* in `home.ts`, add `photo: 'home/fieldwork.jpg'` to one of the four gallery entries.
+
+---
+
+### 4.7 Edit or add a game (Games page)
+
+Game files are JSON, a slightly stricter format than the other data files: **use double quotes `"like this"`**, and put a comma between entries but **not after the last one**.
+
+**Fix a word or a sentence:** open `src/data/games/index.json` (cards) or `src/data/games/content/<number>.json` (the full guide), find the text and change it. In the content files, Thai text under `"th"` contains HTML such as `<p>…</p>` — change only the words between the tags.
+
+**Add a new game** (example: game 15):
+
+1. **Pictures:** upload the cover and any photos to `public/games/images` (see 4.6, Step A). Use names like `15-cover.jpg`, `15-photo1.jpg`.
+2. **Document:** in the repository, click **Releases** (right-hand side) → **game-documents** → the pencil (**Edit**) → drag the Word file into **Attach binaries** → **Update release**. Name the file `15.docx` first.
+3. **Card:** open `src/data/games/index.json`, go to the end, and before the final `]` add a comma after the last `}` and then:
+
+   ```json
+   {
+     "id": "15",
+     "title": { "en": "Game name", "th": "ชื่อเกม" },
+     "category": "forest",
+     "cover": "15-cover.jpg",
+     "coverFit": "cover",
+     "players": { "en": "6–12 players", "th": "6–12 คน" },
+     "time": { "en": "60 minutes", "th": "60 นาที" },
+     "intro": { "en": "One sentence about the game.", "th": "คำอธิบายเกมหนึ่งประโยค" },
+     "tags": [{ "en": "Forest", "th": "ป่าไม้" }],
+     "keywords": "extra words people might search for"
+   }
+   ```
+
+   `category` is one of `biodiversity`, `agriculture`, `water`, `forest`, `urban`. Use `"coverFit": "contain"` if the cover is a board or diagram that shouldn't be cropped.
+
+4. **Guide:** in `src/data/games/content`, click **Add file → Create new file**, name it `15.json`, and paste:
+
+   ```json
+   {
+     "id": "15",
+     "research": { "en": "Research title", "th": "ชื่องานวิจัย" },
+     "source": { "en": "Where the game comes from", "th": "ที่มา" },
+     "sourceLang": "th",
+     "en": {
+       "overview": "A short summary.",
+       "materials": ["Cards", "Board"],
+       "play": ["Step one", "Step two"],
+       "debrief": "Questions for the discussion."
+     },
+     "th": {
+       "overview": "<p>สรุปเกม</p>",
+       "materials": "<p>อุปกรณ์</p>",
+       "play": "<p>วิธีการเล่น</p>",
+       "debrief": "<p>แนวทางการสรุปผล</p>"
+     },
+     "photos": ["15-photo1.jpg"],
+     "materialsImages": [],
+     "document": "15.docx",
+     "extraFiles": []
+   }
+   ```
+
+5. Open `/games/15` on the website a few minutes later to check it.
 
 ---
 

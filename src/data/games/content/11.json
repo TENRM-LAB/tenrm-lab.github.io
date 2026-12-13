@@ -1,0 +1,59 @@
+{
+  "id": "11",
+  "research": {
+    "en": "Ecological factors on bird nest site selection and integrative model for bird conservation in urban green space. Master’s thesis in Zoology, Faculty of Science, Chulalongkorn University, academic year 2025 (2568 BE), by เอื้อการย์ ทองโชติ.",
+    "th": "ปัจจัยทางนิเวศต่อการเลือกพื้นที่สร้างรังของนกและแบบจำลองเชิงบูรณาการเพื่อการอนุรักษ์นกในพื้นที่สีเขียวเขตเมือง (Ecological factors on bird nest site selection and integrative model for bird conservation in urban green space)"
+  },
+  "source": {
+    "en": "Research document supplied in the collection.",
+    "th": "งานวิจัย (วิทยานิพนธ์ระดับปริญญาโท สาขาวิชาสัตววิทยา คณะวิทยาศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย ปีการศึกษา 2568 โดย นางสาวเอื้อการย์ ทองโชติ)"
+  },
+  "sourceLang": "th",
+  "en": {
+    "overview": "NEST (Nesting Ecology and the Selection of Trees) uses Companion Modelling to explore urban bird conservation. A campus survey from April 2024 to March 2025 recorded 182 nests in four nest categories on 124 trees of twenty species. Players take gardener, bird and birdwatcher roles to negotiate tree management and nesting needs. The source describes three versions used with young people, university students and green-space stakeholders.",
+    "materials": [
+      "A 54 × 54 cm, 43-cell board: twelve rain-tree, nine pradu, six pink trumpet-tree, four copperpod, five building and seven empty cells.",
+      "Tree models with a trunk, two main branches and two small branches; bird and egg pieces for five bird species.",
+      "Six situation cards and six building-activity cards; role, goal and placement-condition sheets.",
+      "Gardener and birdwatcher records, scoring criteria, a ten-question pre/post test, an eleven-item model assessment, clay, bottle caps and fruit picks."
+    ],
+    "play": [
+      "Assign 12–14 participants to gardeners/facilities staff, five bird species and birdwatchers, with 1–2 people per role. Provide one facilitator per seven players and allow 90–150 minutes.",
+      "Complete the pretest and explain role goals and placement conditions. Play six rounds, each representing two months.",
+      "Draw a situation card and place activity cards on buildings. Gardeners can take up to ten pruning/planting actions, with pruning restricted to trees around active buildings.",
+      "Birds place themselves and eggs according to species-specific rounds, tree/branch conditions and distance from buildings. Near-building nests earn one egg and farther nests earn two under the game rules.",
+      "Birdwatchers count eggs and occupied trees and score the site. A total below five reduces the gardener’s next-round actions by one. Before round four, add small branches to trees that retain main branches.",
+      "After six rounds, check each role’s goals. Gardeners aim to prune at least sixty branches and plant at least as many replacement trees as the first-round tree count; birds have species-specific egg goals. Debrief and complete the posttest and assessment."
+    ],
+    "debrief": "Let each role explain successes and obstacles. Discuss tree species, branches, canopy, building distance, nest types, pruning and disturbance. Explore negotiation and possible local actions such as protecting occupied branches, nesting boxes, diverse green spaces and quieter conservation areas."
+  },
+  "th": {
+    "overview": "<p>พื้นที่สีเขียวเขตเมืองเป็นทั้งแหล่งอาศัยและแหล่งสร้างรังที่สำคัญของนกในเมือง แต่ข้อมูลเกี่ยวกับปัจจัยที่ส่งผลต่อการเลือกพื้นที่สร้างรังของนกยังมีอยู่อย่างจำกัด ทำให้การจัดการไม้ยืนต้นและการอนุรักษ์นกทำได้ยาก จากการสำรวจในพื้นที่สีเขียวของจุฬาลงกรณ์มหาวิทยาลัย ระหว่างเดือนเมษายน 2567 – มีนาคม 2568 พบรังนกรวม 182 รัง จาก 4 ประเภท คือ platform, cavity, globular และ cavity adopter บนไม้ยืนต้น 124 ต้น 20 ชนิด โดยพบบนต้นจามจุรีมากที่สุด และไม่พบรังนกบนไม้ยืนต้นที่มีการตัดแต่งกิ่ง เกม NEST จึงพัฒนาขึ้นเป็นเกมกระดานสวมบทบาทสมมติ (role-playing board game) ตามแนวคิดแบบจำลองเพื่อนคู่คิด (Companion Modelling) ให้ผู้เล่นรับบทเป็นคนสวนหรือเจ้าหน้าที่ฝ่ายกายภาพ นก 5 ชนิด (อีกา นกเค้าจุด นกตีทอง นกเอี้ยงด่าง และนกยางเขียว) และคนดูนก เพื่อแลกเปลี่ยนเรียนรู้เรื่องปัจจัยการเลือกพื้นที่สร้างรังของนก ผลของการตัดแต่งกิ่งและการรบกวนจากกิจกรรมของมนุษย์ และร่วมกันตัดสินใจวางแผนจัดการพื้นที่สีเขียวเพื่อการอนุรักษ์นกในเมือง โดยเกมนี้มีการพัฒนาทั้งหมด 3 เวอร์ชัน และนำไปใช้กับเยาวชน นิสิต และผู้มีส่วนเกี่ยวข้องกับการจัดการพื้นที่สีเขียว</p>",
+    "materials": "<p>กระดานจำลองพื้นที่สีเขียวของจุฬาลงกรณ์มหาวิทยาลัย ขนาด 54 x 54 เซนติเมตร จำนวน 43 ช่อง (1 ช่อง = ต้นไม้ 1 ต้น) ประกอบด้วยช่องจามจุรี 12 ช่อง ประดู่ 9 ช่อง ชมพูพันธุ์ทิพย์ 6 ช่อง นนทรี 4 ช่อง ช่องอาคาร 5 ช่อง และพื้นที่ว่าง 7 ช่อง</p><p>ต้นไม้จำลอง 4 ชนิด (จามจุรี 12 ต้น ประดู่ 9 ต้น ชมพูพันธุ์ทิพย์ 6 ต้น นนทรี 4 ต้น) แต่ละต้นมีลำต้น 1 ต้น กิ่งหลัก 2 กิ่ง และกิ่งย่อย 2 กิ่ง</p><p>ตัวนกและไข่นก 5 ชนิด ได้แก่ อีกา 24 ตัว นกตีทอง 14 ตัว นกเอี้ยงด่าง 14 ตัว นกยางเขียว 8 ตัว และนกเค้าจุด 4 ตัว</p><p>การ์ดเหตุการณ์ 2 ประเภท คือ (1) การ์ดสถานการณ์ 6 สถานการณ์ (สถานการณ์ปกติ งบประมาณเพิ่มขึ้น ฝนตกหนักทำให้กิ่งไม้หัก ฝนตกหนักทำให้ต้นไม้ล้ม ฝุ่น PM 2.5 และการเปลี่ยนแปลงสภาพภูมิอากาศ) และ (2) การ์ดกิจกรรมของอาคาร 6 กิจกรรม (ก่อสร้าง ซ้อมหนีไฟ การเรียน-การสอน รับน้อง รับปริญญา และ Open house)</p><p>ใบแสดงหน้าที่ เป้าหมาย และเงื่อนไขการวางของผู้เล่นแต่ละบทบาท (คนสวน นก 5 ชนิด และคนดูนก)</p><p>ใบบันทึกข้อมูลของผู้เล่นคนสวน และใบบันทึกจำนวนไข่นก/จำนวนต้นไม้ที่พบรังของผู้เล่นคนดูนก พร้อมใบเกณฑ์ให้คะแนน</p><p>แบบทดสอบก่อนและหลังการใช้แบบจำลอง จำนวน 10 ข้อ (ปรนัย 6 ข้อ อัตนัย 4 ข้อ) และแบบประเมินคุณภาพแบบจำลอง 11 ข้อ</p><p>วัสดุประกอบอุปกรณ์ต้นทุนต่ำ เช่น ดินน้ำมัน ฝาขวดน้ำ และไม้จิ้มผลไม้</p>",
+    "play": "<p>ผู้เล่น 12–14 คนต่อกลุ่ม แบ่งเป็นคนสวน/เจ้าหน้าที่ฝ่ายกายภาพ 1–2 คน ผู้เล่นบทบาทนก 5 ชนิด ชนิดละ 1–2 คน และคนดูนก 1–2 คน โดยมีผู้นำเกม 1 คนต่อผู้เล่น 7 คน ใช้เวลาประมาณ 1 ชั่วโมง 30 นาที ถึง 2 ชั่วโมง 30 นาที</p><p>ผู้นำเกมให้ผู้เล่นทำแบบทดสอบก่อนเล่น (pretest) แล้วอธิบายกติกา บทบาท เป้าหมาย และเงื่อนไขของแต่ละบทบาท</p><p>เกม 1 ครั้ง (game session) เล่นทั้งหมด 6 รอบ โดย 1 รอบเทียบเท่า 2 เดือนในความเป็นจริง</p><p>เริ่มรอบการเล่น: ผู้นำเกมสุ่มการ์ดสถานการณ์ และวางการ์ดกิจกรรมบนช่องอาคาร เพื่อบอกตำแหน่งที่มีกิจกรรมในรอบนั้น</p><p>ผู้เล่นคนสวนเลือกตัดแต่งกิ่งและปลูกต้นไม้ ได้ไม่เกินรอบละ 10 กิจกรรม และตัดแต่งกิ่งได้เฉพาะต้นไม้รอบอาคารที่มีกิจกรรมในรอบนั้น</p><p>ผู้เล่นบทบาทนกเลือกต้นไม้และวางนกพร้อมไข่ตามเงื่อนไข 3 ข้อของชนิดตนเอง คือ (1) รอบที่ลงได้และจำนวนตัวที่วางได้ (2) ชนิดต้นไม้และตำแหน่งกิ่ง (กิ่งหลัก/กิ่งย่อย) (3) ระยะห่างจากอาคาร ซึ่งกำหนดจำนวนไข่ที่ได้ (ใกล้อาคารได้ 1 ฟอง ห่างอาคารได้ 2 ฟอง)</p><p>ผู้เล่นคนดูนกสำรวจและบันทึกจำนวนไข่ของนกแต่ละชนิดและจำนวนต้นไม้ที่พบรัง แล้วให้คะแนนพื้นที่สีเขียวในรอบนั้น หากคะแนนรวมน้อยกว่า 5 คะแนน ผู้เล่นคนสวนจะถูกลดจำนวนกิจกรรมลง 1 กิจกรรมในรอบถัดไป</p><p>ก่อนเริ่มรอบที่ 4 เพิ่มกิ่งย่อยบนต้นไม้ที่ยังมีกิ่งหลักเหลืออยู่ เปรียบเสมือนการเติบโตของไม้ยืนต้นในระยะ 1 ปี</p><p>เล่นซ้ำตามขั้นตอนเดิมจนครบ 6 รอบ ระหว่างเล่นเปิดโอกาสให้ผู้เล่นทุกบทบาทปรึกษาและแลกเปลี่ยนความคิดเห็นกัน</p><p>เมื่อจบเกม ตรวจสอบว่าแต่ละบทบาทบรรลุเป้าหมายหรือไม่ (คนสวนต้องตัดแต่งกิ่งอย่างน้อย 60 กิ่ง และปลูกต้นไม้ทดแทนไม่น้อยกว่าจำนวนต้นไม้ในรอบที่ 1; นกแต่ละชนิดต้องวางไข่ให้ได้ตามเป้าหมายของตน)</p><p>ผู้นำเกมสรุปผลการใช้งาน (debriefing) และให้ผู้เล่นทำแบบทดสอบหลังเล่น (posttest) พร้อมแบบประเมินคุณภาพแบบจำลอง</p>",
+    "debrief": "<p>ผู้นำเกมเปิดโอกาสให้ผู้เล่นแต่ละบทบาทเล่าว่าตนเองบรรลุเป้าหมายหรือไม่ และอะไรเป็นอุปสรรค จากนั้นชวนคุยเชื่อมโยงกับสถานการณ์จริง ในประเด็นต่อไปนี้ (1) ปัจจัยที่นกใช้ในการเลือกพื้นที่สร้างรัง ทั้งชนิดไม้ยืนต้น ตำแหน่งกิ่ง ขนาดเรือนยอด และระยะห่างจากอาคาร (2) ประเภทรังนกทั้ง 4 ประเภท (platform, cavity, cavity adopter และ globular) และความหลากหลายของชนิดนกที่พบในพื้นที่สีเขียวเขตเมือง (3) ผลของการตัดแต่งกิ่งและกิจกรรมของมนุษย์ต่อความสำเร็จในการสร้างรังและวางไข่ของนก (4) การแลกเปลี่ยนและต่อรองระหว่างบทบาทต่าง ๆ ที่เกิดขึ้นระหว่างเล่น ซึ่งสะท้อนการทำงานร่วมกันของผู้มีส่วนเกี่ยวข้องในความเป็นจริง</p><p>จากนั้นให้ผู้เล่นร่วมกันเสนอแนวทางการจัดการพื้นที่สีเขียวเพื่อการอนุรักษ์นก เช่น ลดความถี่ของการตัดแต่งกิ่งในช่วงฤดูผสมพันธุ์ (มกราคม–มิถุนายน และธันวาคม) และเลือกตัดแต่งกิ่งในช่วงเดือนสิงหาคม–พฤศจิกายน การหลีกเลี่ยงการตัดกิ่งที่พบรังนก การเพิ่มพื้นที่สีเขียวและปรับภูมิทัศน์ให้หลากหลาย การจัดทำกล่องรังนก (nest box) การกันพื้นที่บางส่วนไว้เพื่อการอนุรักษ์ และการลดกิจกรรมที่ส่งเสียงดังรบกวนนก ปิดท้ายด้วยการให้ผู้เล่นทำแบบทดสอบหลังเล่นและแบบประเมินคุณภาพแบบจำลอง</p>"
+  },
+  "photos": [
+    "11-image15",
+    "11-image16",
+    "11-image17"
+  ],
+  "materialsImages": [
+    "11-image11",
+    "11-image14",
+    "11-image1",
+    "11-image2",
+    "11-image3",
+    "11-image4",
+    "11-image5",
+    "11-image6",
+    "11-image7",
+    "11-image8",
+    "11-image9",
+    "11-image13",
+    "11-image12",
+    "11-image10"
+  ],
+  "document": "11.docx",
+  "extraFiles": []
+}

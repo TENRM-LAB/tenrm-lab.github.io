@@ -2,6 +2,7 @@ import { useSearchParams, Link } from 'react-router-dom';
 import { useLang } from '../../lib/lang';
 import SearchField from '../../components/SearchField';
 import GameMeta from './GameMeta';
+import { adaptSite } from '../../data/adapt';
 import { games, gameCategories, categoryLabel, gameImage, gameThumb, documentUrl, appendixDocument, type Game, type GameCategory } from '../../data/games';
 
 const norm = (s: string) => s.normalize('NFC').toLocaleLowerCase();
@@ -69,6 +70,10 @@ export default function GameLibrary() {
             <div><dt>{tr('Environmental themes', 'ประเด็นสิ่งแวดล้อม')}</dt><dd>{String(gameCategories.length).padStart(2, '0')}</dd></div>
             <div><dt>{tr('Languages · Thai & English', 'ภาษา · ไทยและอังกฤษ')}</dt><dd>02</dd></div>
           </dl>
+          <div className="games-hero-actions">
+            <a className="btn btn-primary" href="#collection">{tr('Explore the games', 'สำรวจคลังเกม')} <span aria-hidden="true">↓</span></a>
+            <a className="btn btn-ghost" href={adaptSite} target="_blank" rel="noreferrer">{tr('Visit ADAPT-Nan', 'ไปที่เว็บไซต์ ADAPT-Nan')} <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
         <Link className="games-hero-media" to={`/games/${spotlight.id}`}>
           <img src={gameImage(featured.image)} alt="" />

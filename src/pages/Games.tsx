@@ -1,54 +1,25 @@
-import { useState } from 'react';
-import { Navigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useParams } from 'react-router-dom';
 import { useLang } from '../lib/lang';
-import data from '../data/games.json';
-import './Games.css';
+import { games, oldGameAddresses } from '../data/games';
+import GameLibrary from './games/GameLibrary';
+import GameDetail from './games/GameDetail';
+import './games/Games.css';
 
-const oldAddresses: Record<string, string> = data.oldAddresses;
-
-// The game library lives in its own repository (gamerepocu/gamerepocu) and is
-// published separately on GitHub Pages; this tab shows it inside the lab site.
 export default function Games() {
   const { tr } = useLang();
   const { slug } = useParams();
-  const [loaded, setLoaded] = useState(false);
+  if (!slug) return <GameLibrary />;
 
-  const id = slug && (data.games.some(g => g.id === slug) ? slug : oldAddresses[slug]);
-  if (slug && !id) return <Navigate to="/games" replace />;
-  const src = id ? `${data.library}#game/${id}` : data.library;
+  const game = games.find(g => g.id === slug);
+  if (game) return <GameDetail key={game.id} game={game} />;
+  if (oldGameAddresses[slug]) return <Navigate to={`/games/${oldGameAddresses[slug]}`} replace />;
 
   return (
-    <div className="page games-page">
-      <header className="games-head">
-        <div className="container games-head-inner">
-          <div>
-            <p className="eyebrow">{tr('Game library', 'คลังเกม')}</p>
-            <h1>{tr('Learning games', 'เกมเพื่อการเรียนรู้')}</h1>
-            <p className="lead">
-              {tr(
-                `${data.games.length} facilitated games on biodiversity, forests, water, agriculture and urban nature — with guides, rules and materials.`,
-                `${data.games.length} เกมเพื่อการเรียนรู้เรื่องความหลากหลายทางชีวภาพ ป่าไม้ น้ำ เกษตรกรรม และธรรมชาติในเมือง พร้อมคู่มือ กติกา และสื่อประกอบ`,
-              )}
-            </p>
-          </div>
-          <div className="games-head-links">
-            <a className="btn btn-ghost" href={src} target="_blank" rel="noreferrer">
-              {tr('Open full screen', 'เปิดเต็มหน้าจอ')} <span aria-hidden="true">↗</span>
-            </a>
-            <a className="text-link" href={data.repository} target="_blank" rel="noreferrer">
-              {tr('Source on GitHub', 'ซอร์สโค้ดบน GitHub')} ↗
-            </a>
-          </div>
-        </div>
-      </header>
-      <div className="games-frame" aria-busy={!loaded}>
-        {!loaded && <p className="games-loading">{tr('Loading the game library…', 'กำลังโหลดคลังเกม…')}</p>}
-        <iframe
-          src={src}
-          title={tr('TENRM Lab game library', 'คลังเกม TENRM Lab')}
-          onLoad={() => setLoaded(true)}
-        />
-      </div>
+    <div className="page container game-missing section-end">
+      <p className="eyebrow">{tr('Game library', 'คลังเกม')}</p>
+      <h1>{tr('Game not found', 'ไม่พบเกมนี้')}</h1>
+      <p className="lead">{tr('This link may be incorrect. Choose a game from the library to continue.', 'ลิงก์อาจไม่ถูกต้อง เลือกเกมจากคลังเพื่อดำเนินการต่อ')}</p>
+      <Link className="btn btn-primary" to="/games">{tr('Back to the library', 'กลับไปคลังเกม')} →</Link>
     </div>
   );
 }

@@ -1,0 +1,53 @@
+{
+  "id": "08",
+  "research": {
+    "en": "Assessing ecosystem services and testing a participatory integrated model for planted-forest management in Nan Province.",
+    "th": "การประเมินบริการของระบบนิเวศและการทดสอบแบบจำลองเชิงบูรณาการอย่างมีส่วนร่วมสำหรับการจัดการป่าปลูกในจังหวัดน่าน"
+  },
+  "source": {
+    "en": "Research document supplied in the collection.",
+    "th": "งานวิจัย"
+  },
+  "sourceLang": "th",
+  "en": {
+    "overview": "Manage-For-Nan is a three-dimensional role-playing board game that makes planted-forest ecosystem services visible. Participants share knowledge and develop forest-management plans suited to their local community.",
+    "materials": [
+      "A 420-cell landscape board (20 × 21), with each cell representing one rai; land-cover pieces and pins.",
+      "Forest-product, bird, pavilion and six event cards covering normal conditions, recession, drought and unseasonal rainfall.",
+      "Role and income records, planting and crop cost/price sheets, play money, labour tokens and wildfire beads.",
+      "An Excel recording/results file and pre/post learning assessments are listed in the source; no separate spreadsheet was supplied."
+    ],
+    "play": [
+      "Assign one university regional learning-centre officer and 5–10 villagers. The officer aims for 80 rai of planted forest, including 20 rai at level three, over five rounds with an annual budget of 200,000 baht.",
+      "Villagers seek the highest cumulative income from farming and forest products. Each has ten rai and starting capital of 30,000 or 50,000 baht; they can also plant and maintain forest.",
+      "Explain the roles and scenario. In scenario two, negotiate joint agreements before selecting activities.",
+      "Choose farming, collection, planting and maintenance activities; allocate labour and record costs. Resolve special activities such as birdwatching, school projects, research and pavilion placement.",
+      "Draw wildfire and event outcomes, calculate income and ecosystem-service benefits, update records and the board, and continue for five rounds."
+    ],
+    "debrief": "Compare villagers’ and officers’ experiences. Discuss provisioning, regulating and cultural services, shared project planning, planting and ongoing care. Consider wildfire, drought and economic risks when designing a management plan for the community."
+  },
+  "th": {
+    "overview": "<p>จากงานวิจัยการประเมินบริการของระบบนิเวศป่าปลูกและการทดสอบแบบจำลองเชิงบูรณาการเพื่อการมีส่วนร่วมในจังหวัดน่าน ผู้วิจัยได้สร้างเกม Manage-For-Nan ซึ่งเป็นเกมสวมบทบาท ในรูปแบบเกมกระดาน 3 มิติ เพื่อให้ผู้เล่น เห็นภาพบริการของระบบนิเวศป่าปลูก เกิดการแลกเปลี่ยนเรียนรู้เกี่ยวกับบริการของระบบนิเวศป่าปลูก และร่วมกันออกแบบแผนการจัดการป่าปลูกที่มีประสิทธิภาพในบริบทของชุมชนท้องถิ่นของตนเอง</p>",
+    "materials": "<p>กระดานพื้นที่ชุมชน ภูมิทัศน์จำลองขนาด 420 ช่อง (20 x 21 ช่อง) โดย 1 ช่องแทนพื้นที่จริง 1 ไร่ พร้อมฟีเจอร์บอร์ดและกระดาษแสดงสิ่งปกคลุมดิน (ป่าธรรมชาติ ป่าปลูกระดับที่ 1-3 และพื้นที่เกษตรกรรม) และเข็มหมุดสำหรับตรึงอุปกรณ์</p><p>การ์ด</p><p>การ์ดของป่า เช่น เห็ดเผาะ เห็ดแดง เห็ดระโงก ไม้ยางนา หน่อไม้ และไก่ป่า</p><p>การ์ดนก แทนนกที่เข้ามาใช้ประโยชน์ในป่าปลูกตามระดับความอุดมสมบูรณ์ของป่า</p><p>การ์ดศาลา สำหรับกิจกรรมพิเศษที่ได้รับการสนับสนุนจาก อบต.</p><p>การ์ดเหตุการณ์ 6 ใบ ได้แก่ เหตุการณ์สภาพอากาศและสภาวะทางเศรษฐกิจปกติ 3 ใบ เศรษฐกิจตกต่ำ ภัยแล้ง และฝนไม่ตกตามฤดูกาล อย่างละ 1 ใบ</p><p>ใบบันทึกข้อมูลสำหรับเจ้าหน้าที่ ศคภ. และชาวบ้าน ใบบันทึกรายได้อื่น ๆ และกิจกรรมปลูกป่า พร้อมใบข้อมูลต้นทุนการปลูกป่าและต้นทุน-ราคาผลผลิตทางการเกษตร</p><p>เงินปลอมสำหรับใช้เป็นสื่อกลางในการซื้อขาย</p><p>หมากตัวแทนแรงงาน และลูกปัดตัวแทนไฟป่า</p><p>ไฟล์บันทึกข้อมูลและแสดงผลลัพธ์ในโปรแกรม Microsoft Excel</p><p>แบบประเมินการเรียนรู้ก่อนและหลังเล่นเกม</p>",
+    "play": "<p>คำอธิบายเกม</p><p>ฝ่ายเจ้าหน้าที่ ศคภ. (ศูนย์เครือข่ายการเรียนรู้เพื่อภูมิภาค จุฬาลงกรณ์มหาวิทยาลัย) จำนวน 1 คน มีเป้าหมายขยายพื้นที่ป่าปลูกให้ครบ 80 ไร่ ภายใน 5 รอบการเล่น โดยต้องมีป่าที่อุดมสมบูรณ์ระดับสูงสุด (LV.3) จำนวน 20 ไร่ ด้วยงบประมาณปีละ 200,000 บาท</p><p>ฝ่ายชาวบ้าน จำนวน 5-10 คน มีเป้าหมายสร้างรายได้สะสมสูงสุดจากการทำเกษตรกรรมบนที่ดินของตนเอง (คนละ 10 ไร่ ด้วยต้นทุนเริ่มต้น 30,000 หรือ 50,000 บาท) และการหาของป่า โดยสามารถเลือกปลูกป่าหรือดูแลป่าปลูกได้เช่นเดียวกับเจ้าหน้าที่ ศคภ.</p><p>ขั้นตอนการเล่น (ในแต่ละรอบการเล่น)</p><p>ผู้นำเกมแจกและอธิบายอุปกรณ์ ชี้แจงเป้าหมาย วิธีการเล่น และสถานการณ์จำลอง</p><p>ผู้เล่นทั้งสองฝ่ายพูดคุยสร้างข้อตกลงในการดำเนินกิจกรรมร่วมกัน (เฉพาะสถานการณ์จำลองที่ 2)</p><p>ชาวบ้านเลือกพื้นที่และประเภทของเกษตรกรรม พื้นที่เก็บของป่า และกิจกรรมปลูกป่า พร้อมวางหมากตัวแทนแรงงานบนกระดาน ส่วนเจ้าหน้าที่ ศคภ. เลือกกิจกรรมปลูกป่าและดูแลป่าปลูก และคำนวณค่าใช้จ่ายลงในใบบันทึกข้อมูล</p><p>ผู้เล่นร่วมกันดำเนินกิจกรรมพิเศษประจำรอบ เช่น เยาวชนขอเข้าพื้นที่เพื่อทำโครงงานวิทยาศาสตร์ นักท่องเที่ยวเข้ามาดูนก นักวิจัยขอใช้พื้นที่วิจัย และการวางศาลาที่ได้รับการสนับสนุนจาก อบต.</p><p>ผู้นำเกมสุ่มไฟป่าและการ์ดเหตุการณ์ประจำรอบการเล่น ผู้เล่นปรับผลลัพธ์ตามเหตุการณ์ที่เกิดขึ้น</p><p>ผู้นำเกมแจงรายได้ แจกเงิน และการ์ดบริการของระบบนิเวศให้ชาวบ้านแต่ละคน</p><p>ผู้ช่วยนำเกมกรอกข้อมูลของผู้เล่นลงไฟล์บันทึกข้อมูล Microsoft Excel เพื่อคำนวณและแสดงผลลัพธ์ พร้อมปรับผลลัพธ์บนกระดาน จากนั้นเริ่มรอบการเล่นถัดไปจนครบ 5 รอบ</p>",
+    "debrief": "<p>ผู้นำเกมให้ผู้เล่นทำแบบประเมินการเรียนรู้ก่อนและหลังเล่นเกม เพื่อประเมินความรู้ความเข้าใจเรื่องบริการของระบบนิเวศและการจัดการป่าปลูก จากนั้นชวนผู้เล่นพูดคุยแลกเปลี่ยนสิ่งที่ได้เรียนรู้ระหว่างฝ่ายชาวบ้านและเจ้าหน้าที่ ศคภ. โดยชี้ให้เห็นถึงบริการของระบบนิเวศที่ได้รับจากป่าปลูกทั้ง 3 ด้าน ได้แก่ ด้านการให้ผลผลิต เช่น เห็ดและของป่า ด้านการควบคุมและรักษาสมดุล เช่น การเข้ามาใช้ประโยชน์ของนกตามระดับความอุดมสมบูรณ์ของป่า และด้านวัฒนธรรม เช่น การท่องเที่ยวดูนก การเป็นแหล่งศึกษาเรียนรู้และพักผ่อนหย่อนใจ รวมถึงการจัดการป่าปลูกทั้ง 3 ระยะ คือ การร่วมกันวางแผนโครงการ การมีส่วนร่วมในกิจกรรมปลูกป่า และการดูแลป่าหลังการปลูก ตลอดจนการวางแผนรับมือความเสี่ยงจากเหตุการณ์ที่ไม่สามารถควบคุมได้ เช่น ไฟป่า ภัยแล้ง และสภาวะเศรษฐกิจตกต่ำ เพื่อนำไปสู่การร่วมกันออกแบบแผนการจัดการป่าปลูกที่เหมาะสมกับบริบทของชุมชนต่อไป</p>"
+  },
+  "photos": [
+    "08-image153"
+  ],
+  "materialsImages": [
+    "08-image150",
+    "08-image151",
+    "08-image152",
+    "08-image142",
+    "08-image143",
+    "08-image144",
+    "08-image149",
+    "08-image145",
+    "08-image146",
+    "08-image147",
+    "08-image148"
+  ],
+  "document": "08.docx",
+  "extraFiles": []
+}

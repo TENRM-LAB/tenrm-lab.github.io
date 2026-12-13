@@ -1,6 +1,6 @@
 # TENRM Lab website — content guide
 
-The site structure follows the "TENRM lab web" brief (Google Doc): Home, Academic, Dissemination, Social Engagement, Collaborators and Team, plus Contact. ADAPT-Nan has its own website (https://adapt-nan.github.io/), linked from Social Engagement, Academic, Collaborators and the footer; old `/adapt` addresses forward there. The Games tab (`/games`) embeds the game library from https://github.com/gamerepocu/gamerepocu. The old `/research` and `/publications` addresses redirect to `/dissemination`.
+The site structure follows the "TENRM lab web" brief (Google Doc): Home, Academic, Dissemination, Social Engagement, Collaborators and Team, plus Contact. ADAPT-Nan has its own website (https://adapt-nan.github.io/), linked from Social Engagement, Academic, Collaborators and the footer; old `/adapt` addresses forward there. The Games tab (`/games`) is the game library migrated from https://github.com/gamerepocu/gamerepocu (14 games with guides, photos and documents). The old `/research` and `/publications` addresses redirect to `/dissemination`.
 
 ## Where content lives
 

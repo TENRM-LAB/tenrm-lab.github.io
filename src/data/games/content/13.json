@@ -1,0 +1,76 @@
+{
+  "id": "13",
+  "research": {
+    "en": "ECOSY RICE: a game and simulation for learning about rice-field ecosystems.",
+    "th": "ECOSY RICE: เกมและสถานการณ์จําลองเพื่อการเรียนรู้เรื่องระบบนิเวศนาข้าว"
+  },
+  "source": {
+    "en": "Project report presented by นายปฎิพัทธ์ คำมอญ and นางสาวจิรภิญญา ทองถิ่น.",
+    "th": "รายงานโครงการ นำเสนอโดย นายปฎิพัทธ์ คำมอญ และนางสาวจิรภิญญา ทองถิ่น"
+  },
+  "sourceLang": "th",
+  "en": {
+    "overview": "Rice fields in Nan Province are complex, highly biodiverse ecosystems, with producers, plant-eaters, mid-level predators and apex predators such as the leopard cat, giant owls and the reticulated python all helping to keep nature in balance. Students often misunderstand food chains and food webs when they are taught by memorisation, and cannot see the domino effect when a chain changes. ECOSY RICE is a game-based learning card game, developed for a local school’s native-rice curriculum, in which players act as farmers who must complete the ecosystem of their own rice field at every growth stage.",
+    "materials": [
+      "One set suits 4–6 players. Cards measure 6.3 × 8.9 cm.",
+      "Rice-stage cards: 4 growth stages, 8 cards each (32 cards).",
+      "Green-border cards: 40 producer cards (10 per stage, 7 producer types) and 120 animal cards (30 species, 4 cards each), each with a fact to read during play.",
+      "Yellow-border cards: duck flock, weaver-bird flock, scarecrow and field-crab army (2 of each), used to attack or defend, plus 8 human cards.",
+      "Red-border event cards: El Niño, La Niña and insecticide, which affect every player.",
+      "Two harvest-season cards that end the game.",
+      "A 20 × 40 cm central board for discarded cards (cleared when it holds more than 10), a food-web answer sheet, a player guide, pre- and post-tests and a satisfaction survey."
+    ],
+    "play": [
+      "Set-up: groups of 4–6 sit around a table with the central board in the middle. Deal one rice-stage card to each player at random, then six cards each.",
+      "On your turn, choose one action: play up to two cards and discard the same number from your hand onto the central board, or draw two cards (hand limit 10).",
+      "Build a chain: lay a rice-stage card first, then a producer whose stage symbol matches, then consumers in order of who eats whom until the chain ends. The apex predator is marked with a crown.",
+      "After completing a chain, start a new one or extend it into a food web.",
+      "Special cards: weaver birds attack one insect or one stage-4 producer; ducks block the crab army and attack one stage-1 producer; the crab army attacks one stage-1 producer; the scarecrow blocks weaver birds. A human card at the end of a chain protects it and can replace an apex predator. El Niño affects one aquatic animal and one producer, La Niña one land animal and one reptile, and insecticide one insect and one worm card.",
+      "Play passes to the next player. The game ends when the two harvest-season cards are drawn.",
+      "In school sessions: about 15 minutes to explain, 45–60 minutes of play and 10 minutes of summary."
+    ],
+    "learning": "The game is built on ecological ideas: biodiversity across the rice growth stages, the producers and animals found at each stage, food chains and food webs, and the 10% energy-transfer rule. Climate change can increase pest numbers and disrupt the web, and farming choices such as insecticide use or using animals to control pests affect the rice-field ecosystem. The design draws on companion modelling (ComMod) and play-and-learn approaches, and uses symbols rather than text on the cards.",
+    "debrief": "The facilitator tells the story behind the game while players combine their cards into one shared food web for all four rice stages. Explain why complete food chains and webs matter and what happens when they break, hand out the food-web answer sheet so players can complete it together, discuss how the game helps players know rice-field species and conserve biodiversity, and review the biodiversity and ecosystem services in the game."
+  },
+  "th": {
+    "overview": "<p>ระบบนิเวศนาข้าว (Agroecosystem) โดยเฉพาะในพื้นที่นาข้าวในจังหวัดน่าน แสดงให้เห็นถึงระบบนิเวศที่มีความซับซ้อนและมีความหลากหลายทางชีวภาพสูง สัตว์หลากหลายชนิดตั้งแต่ผู้ผลิต (Producer) ผู้บริโภคพืช ผู้ล่าระดับกลาง ไปจนถึงผู้ล่าสูงสุด (Apex Predators) เช่น แมวดาว นกเค้าแมวยักษ์ และงูเหลือม ต่างเข้ามามีบทบาทในการรักษาสมดุลทางธรรมชาติ</p><p>การเรียนรู้เรื่อง \"ระบบนิเวศในนาข้าว ห่วงโซ่และสายใยอาหาร\" นักเรียนบางส่วนมักประสบปัญหาความเข้าใจคลาดเคลื่อน เนื่องจากเนื้อหามีความสลับซับซ้อน เป็นนามธรรม และนำเสนอผ่านการท่องจำ ทำให้ไม่เห็นผลกระทบแบบโดมิโน (Domino Effect) เมื่อโครงสร้างของห่วงโซ่อาหารเปลี่ยนแปลง</p><p>“ECOSY RICE” เป็นเกมการ์ดระบบนิเวศนาข้าวที่พัฒนาขึ้นสำหรับหลักสูตรข้าวพื้นเมืองของโรงเรียนศรัทธาศิลาเพชรรังสรรค์ โดยจำลองกลไกห่วงโซ่อาหารและสายใยอาหาร ให้ผู้เล่นได้สวมบทบาทเป็นเกษตรกรและต้องสร้างระบบนิเวศนาข้าวของตัวเองให้สมบูรณ์ในทุกระยะข้าว</p>",
+    "materials": "<ul><li>เกม 1 ชุด เหมาะกับผู้เล่น 4–6 คน การ์ดเกมขนาดกว้าง 6.3 ซม. ยาว 8.9 ซม.</li><li>การ์ดระยะข้าว ทั้ง 4 ระยะ อย่างละ 8 ใบ รวม 32 ใบ</li><li>การ์ดขอบเขียว: การ์ดผู้ผลิตในทุกระยะ ระยะละ 10 ใบ รวม 40 ใบ (7 ประเภท) และการ์ดสัตว์ 30 ชนิด ชนิดละ 4 ใบ รวม 120 ใบ พร้อมเกร็ดความรู้</li><li>การ์ดขอบเหลือง: เป็ดไล่ทุ่ง ฝูงนกกระจาบ หุ่นไล่กา กางแขน และกองพลปูนา ชนิดละ 2 ใบ รวม 8 ใบ ใช้โจมตีหรือป้องกัน และการ์ดมนุษย์ 8 ใบ</li><li>การ์ดขอบแดง: เอลนีโญ ลานีญา และยาฆ่าแมลง อย่างละ 1 ใบ เป็นการ์ดเหตุการณ์ที่ส่งผลกระทบต่อผู้เล่นทุกคน</li><li>การ์ดฤดูเก็บเกี่ยว 2 ใบ เป็นการ์ดจบเกม</li><li>บอร์ดกลางขนาด 20×40 ซม. สำหรับทิ้งการ์ด (มีได้ไม่เกิน 10 ใบ ถ้าเกินให้เคลียร์ออกทั้งหมด) ใบเฉลยสายใยอาหาร คู่มือการเล่นเกม แบบทดสอบก่อนและหลังเล่น และแบบประเมินความพึงพอใจ</li></ul>",
+    "play": "<ol><li>เตรียมเกม: ผู้เล่นจับกลุ่ม 4–6 คน วางกระดานกลางไว้ตรงกลาง แจกการ์ดระยะข้าวให้คนละ 1 ใบโดยการสุ่ม และสุ่มหยิบการ์ดเริ่มต้นคนละ 6 ใบ</li><li>ผู้เล่นเลือกทำ 1 จาก 2 action ต่อ 1 รอบ: เล่นการ์ดได้มากที่สุด 2 ใบ และต้องทิ้งการ์ดจากในมือตามจำนวนที่เล่นไว้ที่บอร์ดกลาง หรือจั่วการ์ดจากกอง 2 ใบ โดยการ์ดบนมือห้ามเกิน 10 ใบ</li><li>วิธีเล่นการ์ด: วางการ์ดระยะข้าวเป็นอันดับแรก วางการ์ดผู้ผลิตของระยะนั้นต่อ โดยสัญลักษณ์ระยะข้าวต้องตรงกัน แล้ววางการ์ดผู้บริโภคต่อไปจนจบห่วงโซ่หรือสายใย ผู้ล่าสูงสุดของห่วงโซ่จะมีมงกุฎที่ชื่อ</li><li>เมื่อสร้างห่วงโซ่สำเร็จ เลือกสร้างห่วงโซ่ใหม่หรือต่อให้เป็นสายใยอาหาร</li><li>การ์ดพิเศษ: ฝูงนกกระจาบโจมตีการ์ดแมลง 1 ใบ หรือผู้ผลิตระยะที่ 4 (ระยะสุกแก่) 1 ใบ; ฝูงเป็ดไล่ทุ่งป้องกันกองพลปูนา และโจมตีผู้ผลิตระยะที่ 1 (ระยะต้นกล้า) 1 ใบ; กองพลปูนาโจมตีผู้ผลิตระยะที่ 1 ได้ 1 ใบ; หุ่นไล่กาป้องกันฝูงนกกระจาบ; การ์ดมนุษย์วางท้ายห่วงโซ่เพื่อป้องกันการโจมตี และใช้แทนผู้ล่าสูงสุดได้; เอลนีโญส่งผลต่อสัตว์น้ำและผู้ผลิต ลานีญาส่งผลต่อสัตว์บกและสัตว์เลื้อยคลาน ยาฆ่าแมลงส่งผลต่อแมลงและหนอน อย่างละ 1 ใบ</li><li>เมื่อทำแอ็คชั่นเสร็จ วนไปเทิร์นผู้เล่นคนถัดไป เกมจบเมื่อจั่วได้การ์ดฤดูเก็บเกี่ยวครบ 2 ใบ</li><li>ในการใช้งานที่โรงเรียน: อธิบายเกมประมาณ 15 นาที เล่นประมาณ 45 นาทีถึง 1 ชั่วโมง และสรุปประมาณ 10 นาที</li></ol>",
+    "learning": "<p>แนวคิดด้านนิเวศ: ความหลากหลายทางชีวภาพ โดยเน้นที่ระยะข้าว ผู้ผลิตในแต่ละระยะ สัตว์ต่าง ๆ ที่พึ่งพาอาศัยระบบนิเวศในนาข้าว ห่วงโซ่อาหารและสายใยอาหารที่กินกันเป็นทอด ๆ และกฎการถ่ายทอดพลังงาน 10% ปัจจัยด้านการเปลี่ยนแปลงสภาพภูมิอากาศส่งผลให้จํานวนสัตว์ศัตรูพืชเพิ่มขึ้น และส่งผลต่อห่วงโซ่อาหารและสายใยอาหาร</p><p>แนวคิดด้านเศรษฐกิจ-สังคม: แบบจําลองเพื่อนคู่คิด (Companion Modeling; ComMod) และผลกระทบจากกิจกรรมมนุษย์ต่อสิ่งแวดล้อม เช่น การใช้ยาฆ่าแมลง หรือการใช้สัตว์เพื่อกำจัดศัตรูพืช รวมถึงการเรียนรู้แบบเล่นปนเรียน (play and learn) และการใช้สัญลักษณ์สื่อความหมายแทนตัวอักษร</p>",
+    "debrief": "<p>ผู้นําเกมสรุปให้ผู้เล่นฟังถึงเรื่องราวและความเป็นมาของเกม และผู้เล่นช่วยกันนำการ์ดแต่ละใบมาต่อเป็นสายใยอาหารรวมตรงกลาง ทั้ง 4 ระยะข้าว โดยมีลําดับการสรุป ดังนี้</p><ol><li>อธิบายความสําคัญของการเล่นเกม และผลกระทบหากสายใยอาหารหรือห่วงโซ่อาหารไม่ครบ</li><li>แจกใบเฉลยสายใยอาหาร ให้ผู้เล่นช่วยกันต่อสายใยอาหาร</li><li>อธิบายประโยชน์ของเกม ได้แก่ การรู้จักชนิดพันธุ์ที่อยู่ในระบบนิเวศนาข้าว และวิธีการอนุรักษ์ความหลากหลายทางชีวภาพ</li><li>ทบทวนความรู้เรื่องความหลากหลายและบริการทางระบบนิเวศที่อยู่ในเกม</li></ol>"
+  },
+  "photos": [
+    "ecosy-play-1",
+    "ecosy-play-2",
+    "ecosy-play-3",
+    "ecosy-play-4",
+    "ecosy-play-5",
+    "ecosy-play-6",
+    "ecosy-play-7"
+  ],
+  "materialsImages": [
+    "ecosy-material-1",
+    "ecosy-material-2",
+    "ecosy-material-3",
+    "ecosy-material-4",
+    "ecosy-material-5",
+    "ecosy-material-6",
+    "ecosy-material-7",
+    "ecosy-material-8",
+    "ecosy-material-9",
+    "ecosy-material-10",
+    "ecosy-material-11",
+    "ecosy-material-12",
+    "ecosy-material-13"
+  ],
+  "document": "ecosy-rice-paper.docx",
+  "extraFiles": [
+    {
+      "file": "ecosy-rice-guide.pdf",
+      "label": {
+        "en": "Player guide (PDF)",
+        "th": "คู่มือ ECOSY RICE (PDF)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "12",
+  "research": {
+    "en": "Toxic Landscapes and Livelihoods: Chemical Use in Agriculture.",
+    "th": "Toxic Landscapes and Livelihoods: Chemical Use in Agriculture (ภูมิทัศน์ที่เป็นพิษกับวิถีชีวิต: การใช้สารเคมีในการเกษตร)"
+  },
+  "source": {
+    "en": "Chulalongkorn University, Faculty of Science, as part of the ROBOPUSA and ADAPT projects.",
+    "th": "คณะวิทยาศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย ภายใต้โครงการ ROBOPUSA และ ADAPT"
+  },
+  "sourceLang": "en",
+  "en": {
+    "overview": "Chemical use and misuse in agriculture is a long-standing problem for sustainable farming, with growing concern about contamination of people and other living beings. Some crops are blamed for “toxic landscapes”, and farmers say there is “no way out”. The Toxic Game lets participants collectively explore pathways toward healthier behaviours and landscapes. It simulates the links between farm decisions, chemical use and impacts on ecosystems, health and the economy of farmers and local communities, supporting systems thinking, participation and the co-design of sustainable agricultural management.",
+    "materials": [
+      "Game board: a village territory with a river through the middle, community forest, roads, houses, a temple and a hospital. Plots of equal size (7 × 7 or 10 × 12 cm) each represent 1 rai.",
+      "Crops for each plot: rice, vegetables, corn, rubber or longan, as archetypes of food vs commercial and annual vs perennial crops. Species can be adapted to the local situation.",
+      "Pieces: natural products (frogs, mice, fish, forest products), bagged harvests, coloured land-allocation pins for each player, labour tokens, and coloured crystals for chemical residues (herbicide, fertilizer, insecticide).",
+      "Cards: farmer profiles (family, labour force, needs), crop cards, and event cards such as pest outbreaks and weather events.",
+      "Play money in notes of 1, 5, 10, 20, 50 and 100 units, an Excel application to record decisions and calculate income, and a public display board of crop needs, chemical effects, economic performance and establishment costs.",
+      "A room for about twenty people: the board and recording desk in the centre, a public meeting space for players, and the bank set apart from the village."
+    ],
+    "play": [
+      "Roles: 6–12 players are farmers with 2, 3 or 4 plots and different starting cash (20 units per plot). Researchers monitor contamination, and the temple, hospital and bank act as village institutions.",
+      "Set-up: players draw numbers that set their arrival and play order. Players 1–2 get 4 plots and 80 units, players 3–6 get 3 plots and 60 units, and players 7–12 get 2 plots and 40 units. They place their plots in turn and introduce their family, labour force and needs.",
+      "Crop choice: assign a crop to each plot and pay the bank for inputs. The bank offers crop loans at 10% interest per year.",
+      "Labour allocation: assign family or hired labour to each plot so that the food and cash needs on the family card are covered.",
+      "Foraging: collect forest and river products (mushrooms, frogs, mice, snails, fish) to eat, give to monks or sell.",
+      "Natural events: the facilitator announces the year’s rainfall (dry, moderate or humid) and any pest or disease outbreaks.",
+      "Market prices: a high, medium or low price level is drawn. Rubber prices move by 33% and longan by 67%; rice and vegetable prices change little.",
+      "Resource allocation: harvests are calculated in Excel. Players decide what to eat, donate to the temple, or sell to the hospital, school or middlemen, then collect their income from the bank.",
+      "Chemical contamination: after round 1, researchers reveal that chemical residues have spread through water, soil, animals and people. Players receive stickers for one of four levels: clean, safe, at risk or critical. From round 2 the crystals are visible, and players can choose whether to use chemicals.",
+      "Village meeting: players have ten minutes to discuss the season and agree on a collective strategy for the next year.",
+      "Recording: while players meet, observers enter decisions in Excel and calculate income. A session runs 4–6 rounds, each one cropping year; the first 1–2 rounds are usually needed to learn the rules."
+    ],
+    "learning": "Yields depend on the year’s rainfall, the number of plots and market prices, which the facilitator can draw at random or set to create a particular sequence. Gross product of perennial plantations rises by 40% in year 3, 80% in year 4 and 100% from year 5. Chemicals save labour but raise costs, and contamination makes people more vulnerable to illness, bringing hospital costs and lost family labour. Players can change their practices, negotiate higher prices for chemical-free products, or agree on rules such as price premiums, certification or chemical bans. The game’s conceptual model uses the PARDI method (Problem, Actors, Resources, Dynamics, Interactions), framed by the question: what are the effects of agricultural chemical use on contamination of the socio-ecological system and on health?"
+  },
+  "th": {
+    "overview": "<p>การใช้สารเคมีทางการเกษตรอย่างไม่เหมาะสมเป็นปัญหาสำคัญของการเกษตรยั่งยืนมาอย่างยาวนาน และมีความกังวลเพิ่มขึ้นถึงผลกระทบจากการปนเปื้อนต่อสิ่งมีชีวิตรวมถึงมนุษย์ พืชบางชนิดถูกมองว่าเป็นต้นเหตุของ “ภูมิทัศน์ที่เป็นพิษ” ขณะที่เกษตรกรรู้สึกว่า “ไม่มีทางออก”</p><p>Toxic Game ชวนผู้เล่นร่วมกันสำรวจเส้นทางสู่พฤติกรรมและภูมิทัศน์ที่ดีต่อสุขภาพ โดยจำลองความสัมพันธ์ระหว่างการตัดสินใจทางการเกษตร การใช้สารเคมี และผลกระทบต่อระบบนิเวศ สุขภาพ และเศรษฐกิจของเกษตรกรและชุมชน เกมกระดานนี้เป็นเครื่องมือเรียนรู้และสื่อสารที่ส่งเสริมการคิดเชิงระบบ การมีส่วนร่วม และการร่วมออกแบบแนวทางจัดการการเกษตรอย่างยั่งยืน</p>",
+    "materials": "<ul><li>กระดานเกมจำลองพื้นที่หมู่บ้านที่มีแม่น้ำไหลผ่านกลาง มีป่าชุมชน ถนน บ้าน วัด และโรงพยาบาล แปลงเพาะปลูกขนาดเท่ากัน (7 × 7 หรือ 10 × 12 ซม.) แทนพื้นที่แปลงละ 1 ไร่</li><li>พืชที่ปลูกได้ในแต่ละแปลง ได้แก่ ข้าว ผัก ข้าวโพด ยางพารา หรือลำไย เป็นตัวแทนของพืชอาหารกับพืชเศรษฐกิจ และพืชล้มลุกกับพืชยืนต้น ปรับชนิดพืชตามบริบทของพื้นที่ได้</li><li>ชิ้นส่วนเกม: ผลผลิตจากธรรมชาติ (กบ หนู ปลา ของป่า) ถุงผลผลิตทางการเกษตร หมุดสีระบุแปลงของผู้เล่น ตัวแทนแรงงาน และคริสตัลสีแทนสารเคมีตกค้าง (สารกำจัดวัชพืช ปุ๋ย และยาฆ่าแมลง)</li><li>การ์ด: การ์ดโปรไฟล์เกษตรกร (สมาชิกครอบครัว แรงงาน ความต้องการ) การ์ดพืช และการ์ดเหตุการณ์ เช่น การระบาดของศัตรูพืชและสภาพอากาศ</li><li>ธนบัตรจำลองมูลค่า 1, 5, 10, 20, 50 และ 100 หน่วย โปรแกรม Excel สำหรับบันทึกการตัดสินใจและคำนวณรายได้ และป้ายข้อมูลสาธารณะเรื่องความต้องการของพืช ผลของสารเคมี ผลตอบแทน และต้นทุนการปลูก</li><li>ห้องที่รองรับผู้คนราว 20 คน วางกระดานและโต๊ะบันทึกข้อมูลไว้กลางห้อง มีพื้นที่ประชุมหมู่บ้าน และตั้งธนาคารแยกจากหมู่บ้าน</li></ul>",
+    "play": "<ol><li>บทบาท: ผู้เล่น 6–12 คนรับบทเกษตรกรที่มีแปลง 2, 3 หรือ 4 แปลง และเงินตั้งต้นต่างกัน (แปลงละ 20 หน่วย) นักวิจัยติดตามการปนเปื้อน ส่วนวัด โรงพยาบาล และธนาคารทำหน้าที่เป็นสถาบันในหมู่บ้าน</li><li>เริ่มเกม: ผู้เล่นจับหมายเลขเพื่อกำหนดลำดับการเข้ามาในหมู่บ้านและลำดับการเล่น หมายเลข 1–2 ได้ 4 แปลงและ 80 หน่วย หมายเลข 3–6 ได้ 3 แปลงและ 60 หน่วย หมายเลข 7–12 ได้ 2 แปลงและ 40 หน่วย จากนั้นเลือกตำแหน่งแปลงตามลำดับ และแนะนำครอบครัว แรงงาน และความต้องการของตน</li><li>เลือกพืช: กำหนดพืชให้แต่ละแปลงและจ่ายค่าปัจจัยการผลิตให้ธนาคาร ธนาคารให้สินเชื่อเพาะปลูกดอกเบี้ย 10% ต่อปี</li><li>จัดสรรแรงงาน: ใช้แรงงานในครอบครัวหรือจ้างแรงงานให้แต่ละแปลง เพื่อให้พอกับความต้องการอาหารและเงินตามการ์ดครอบครัว</li><li>หาของป่า: เก็บผลผลิตจากป่าชุมชนและแม่น้ำ (เห็ด กบ หนู หอย ปลา) เพื่อบริโภค ถวายพระ หรือขาย</li><li>เหตุการณ์ธรรมชาติ: ผู้นำเกมประกาศปริมาณฝนของปี (แล้ง ปานกลาง หรือชื้น) และการระบาดของศัตรูพืชหรือโรค</li><li>ราคาตลาด: สุ่มระดับราคา (สูง กลาง หรือต่ำ) ราคายางพาราขึ้นลง 33% ลำไยขึ้นลง 67% ส่วนข้าวและผักเปลี่ยนแปลงไม่มาก</li><li>จัดสรรผลผลิต: คำนวณผลผลิตด้วย Excel ผู้เล่นตัดสินใจว่าจะเก็บไว้กิน ถวายวัด หรือขายให้โรงพยาบาล โรงเรียน หรือพ่อค้าคนกลาง แล้วรับรายได้จากธนาคาร</li><li>การปนเปื้อนสารเคมี: หลังรอบแรก นักวิจัยแจ้งว่าสารเคมีได้แพร่กระจายสู่น้ำ ดิน สัตว์ และคน ผู้เล่นได้รับสติกเกอร์ตามระดับการปนเปื้อน 4 ระดับ คือ สะอาด ปลอดภัย เสี่ยง และวิกฤต ตั้งแต่รอบที่ 2 คริสตัลจะมองเห็นได้ และผู้เล่นเลือกได้ว่าจะใช้สารเคมีหรือไม่</li><li>ประชุมหมู่บ้าน: ผู้เล่นมีเวลา 10 นาทีพูดคุยเหตุการณ์ในฤดูที่ผ่านมาและวางกลยุทธ์ร่วมสำหรับปีถัดไป</li><li>บันทึกข้อมูล: ระหว่างประชุม ผู้สังเกตการณ์บันทึกการตัดสินใจลง Excel และคำนวณรายได้ เกมหนึ่งครั้งมี 4–6 รอบ (รอบละหนึ่งปีการเพาะปลูก) โดยทั่วไปใช้ 1–2 รอบแรกเพื่อเรียนรู้กติกา</li></ol>",
+    "learning": "<p>ผลผลิตแต่ละปีขึ้นกับปริมาณฝน จำนวนแปลง และราคาตลาด ซึ่งผู้นำเกมสุ่มหรือกำหนดเองเพื่อสร้างสถานการณ์ให้ผู้เล่นปรับตัว ผลผลิตรวมของพืชยืนต้นเพิ่มขึ้น 40% ในปีที่ 3, 80% ในปีที่ 4 และ 100% ตั้งแต่ปีที่ 5</p><p>สารเคมีช่วยลดแรงงานแต่เพิ่มต้นทุน และการปนเปื้อนทำให้คนป่วยง่ายขึ้น ต้องเสียค่ารักษาและสูญเสียแรงงานในครอบครัว ผู้เล่นอาจเปลี่ยนวิธีปฏิบัติ ต่อรองราคาสินค้าปลอดสารเคมี หรือร่วมกันตั้งกติกา เช่น การให้ราคาพิเศษ การรับรองมาตรฐาน หรือการห้ามใช้สารเคมี</p><p>แบบจำลองแนวคิดของเกมใช้วิธี PARDI (Problem – Actors – Resources – Dynamics – Interactions) โดยตั้งคำถามว่า การใช้สารเคมีทางการเกษตรส่งผลต่อการปนเปื้อนในระบบสังคม-นิเวศและปัญหาสุขภาพอย่างไร</p>"
+  },
+  "photos": [],
+  "materialsImages": [
+    "toxic-pardi",
+    "toxic-design-notes"
+  ],
+  "document": "toxic-game-guidelines.docx",
+  "extraFiles": []
+}

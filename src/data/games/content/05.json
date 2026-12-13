@@ -1,0 +1,60 @@
+{
+  "id": "05",
+  "research": {
+    "en": "Gaming and simulation for learning about climate adaptation in agricultural ecosystems in Nan Province.",
+    "th": "เกมและสถานการณ์จำลองเพื่อการเรียนรู้เรื่องการปรับตัวต่อการเปลี่ยนแปลงสภาพภูมิอากาศในระบบนิเวศเกษตร จังหวัดน่าน"
+  },
+  "source": {
+    "en": "Research document supplied in the collection.",
+    "th": "งานวิจัย"
+  },
+  "sourceLang": "th",
+  "en": {
+    "overview": "Farmers face drought, heavy rainfall and other climate pressures, while land clearing can contribute to flooding and landslides. This game explores the relationship between agriculture and climate change and helps participants exchange adaptation strategies.",
+    "materials": [
+      "Agricultural activity, fertilizer/pesticide, profit-focused and adaptation cards; reservoir and firebreak pieces.",
+      "A 61.5 × 76 cm board with 5.1 × 5 cm spaces, play money, tokens, coloured labels, buttons and containers.",
+      "Price sheets, recording forms, pre/post tests, evaluation forms and a manual."
+    ],
+    "play": [
+      "Form groups of 4–5 players, complete a pretest, distribute starting resources and explain the rules.",
+      "Place tokens on farmland. Choose agricultural activities, fertilizers, pesticides and adaptation options, following the source’s purchase limits. Place the cards and record decisions.",
+      "The facilitator tracks collective greenhouse-gas emissions. In this simulation, totals of 250 and 500 units reduce crop sale prices by 1,000 and 2,000 baht per rai respectively; wildfire reduces affected crop prices to zero.",
+      "Resolve five rounds: normal conditions, heavy rain, drought, increased pests and weeds, then drought. Calculate crop income at the end of each round.",
+      "Before the next round, choose whether to incorporate crop residues into the soil or burn them. Complete five rounds, or adjust to the session, then debrief and take the posttest."
+    ],
+    "debrief": "Use questions and shared responses to discuss climate causes and impacts, adaptation, agriculture–climate interactions, market shortages and surpluses, chemical contamination and bio-sentinel species."
+  },
+  "th": {
+    "overview": "<p>ในปัจจุบันเกษตรกรประสบปัญหาทางการเกษตรที่เกิดจากการเปลี่ยนแปลงสภาพภูมิ ไม่ว่าจะเป็น ภัยแล้ง ฝนตกหนัก เป็นต้น ทั้งนี้เกษตรกรยังมีการทำลายพื้นที่ธรรมชาติเพื่อทำการเกษตร นำไปสู่ปัญหาต่าง ๆ ไม่ว่าจะเป็น ปัญหาน้ำท่วม หน้าดินถล่ม และ อื่น ๆ เกษตรกรจึงจำเป็นต้องปรับตัวต่อสถานการณ์ที่เกิดขึ้น เกม Famer versus Climate change เป็นตัวกลางในการเรียนรู้การปรับตัวต่อสภาพภูมิอากาศที่เปลี่ยนไป ช่วยสร้างความเข้าใจความสัมพันธ์ระหว่างการเกษตรกับการเปลี่ยนแปลงสภาพภูมิอากาศ</p>",
+    "materials": "<p>การ์ด</p><p>การ์ดกิจกรรมทางการเกษตร ขนาด 5.2 x 5.2 เซนติเมตร</p><p>การ์ดปุ๋ยและยากำจัด ขนาด 5.2 x 7.5 เซนติเมคร</p><p>การ์ดรวยไม่สนโลก ขนาด 5.2 x 7.5 เซนติเมตร</p><p>การ์ดปรับตัว ขนาด 5.2 x 7.5 เซนติเมตร</p><p>บ่อกักเก็บน้ำและแนวกันไฟ ขนาด 5.2 x 5.2 เซนติเมตร</p><p>เงินปลอม 4.2 x 9.2 เซนติเมตร</p><p>บอร์ด ขนาด 61.5 x 76.0 เซนติเมตร มีช่องย่อยขนาด 5.1 x 5.0 เซนติเมตร</p><p>ตัวหมาก</p><p>ป้ายสีขนาด 1.5 x 1.5 เซนติเมตร</p><p>กระดุม</p><p>กล่องพลาสติก</p><p>ใบเสนอราคา</p><p>แบบบันทึกข้อมูล</p><p>แบบทดสอบความรู้ก่อนและหลังเล่น</p><p>แบบประเมิน</p><p>คู่มือการเล่น</p>",
+    "play": "<p>บรรยาย + สรุปขั้นตอน</p><p>เกม Famer versus Climate change เป็นเกมที่ออกแบบสำหรับผู้เล่น 5 คน โดยจะนั่งล้อมรอบบอร์ด โดยเว้นที่สำหรับผู้ส่วยคุมเกมในกรณีที่มีหลายกลุ่ม</p><p>องค์ประกอบของบอร์ด แบ่งออกเป็น ช่องสีเขียว แทน พื้นที่ป่า, ช่องสีเหลือ แทน พื้นที่ชุมชนสำหรับการเกษตร, ช่องสีน้ำเงิน แทน พื้นที่แม่น้ำ, ลูกศรสีขาว แทน ลูกศรแสดงต้นน้ำเพื่อแสดงการไหลของน้ำ</p><p>องค์ประกอบการ์ดกิจกรรมทางการเกษตร</p><p>องค์ประกอบการ์ดปุ๋ยและยากำจัด</p><p>องค์ประกอบการ์ดรวยไม่สนโลก</p><p>องค์ประกอบการ์ดปรับตัว</p><p>การจัดอุปกรณ์เริ่มต้นให้ผู้เล่น</p><div class=\"table-scroll\"><table><tbody><tr><td><p>ผู้เลนคนที่</p></td><td><p>จำนวนเงิน (บาท)</p></td><td><p>สีของตัวหมาก</p></td><td><p>จำนวนหมาก (ตัว)</p></td></tr><tr><td><p>1</p></td><td><p>5,000</p></td><td><p>ส้ม</p></td><td><p>5</p></td></tr><tr><td><p>2</p></td><td><p>5,000</p></td><td><p>ขาว</p></td><td><p>5</p></td></tr><tr><td><p>3</p></td><td><p>4,000</p></td><td><p>ฟ้า</p></td><td><p>4</p></td></tr><tr><td><p>4</p></td><td><p>3,000</p></td><td><p>ชมพู</p></td><td><p>3</p></td></tr><tr><td><p>5</p></td><td><p>3,000</p></td><td><p>เขียว</p></td><td><p>3</p></td></tr></tbody></table></div><p>สัญลักษณ์ป้ายสี</p><div class=\"table-scroll\"><table><tbody><tr><td><p>ป้ายสี</p></td><td><p>การ์ด</p></td></tr><tr><td><p>สีเทา</p></td><td><p>การ์ดปุ๋ยอินทรีย์</p></td></tr><tr><td><p>สีดำ</p></td><td><p>การ์ดปุ๋ยเคมี</p></td></tr><tr><td><p>สีส้ม</p></td><td><p>การ์ดยาฆ่าหญ้า</p></td></tr><tr><td><p>สีน้ำเงิน</p></td><td><p>การ์ดยาฆ่าแมลง</p></td></tr><tr><td><p>สีเหลือง</p></td><td><p>การ์ดการเผาเศษวัสดุทางการเกษตร</p></td></tr><tr><td><p>สีฟ้า</p></td><td><p>การ์ดบุกรุกพื้นที่ป่า</p></td></tr><tr><td><p>สีเขียว</p></td><td><p>การ์ดปรับปรุงพันธ์พืช</p></td></tr><tr><td><p>สีแดง</p></td><td><p>การ์ดการคลุมดิน</p></td></tr><tr><td><p>สีชมพู</p></td><td><p>การ์ดการขยายพื้นที่เพาะปลูก</p></td></tr><tr><td><p>สีม่วง</p></td><td><p>การ์ดการทะนุบำรุงฟาร์มปศุสัตว์</p></td></tr><tr><td><p>สีไข่</p></td><td><p>การ์ดการไถกลบ</p></td></tr></tbody></table></div><p>ขั้นตอนการใช้เกม</p><p>ผู้เล่นแบ่งกลุ่มกลุ่มละ 4–5 คน</p><p>ผู้เล่นทำแบบทดสอบก่อนเล่น</p><p>ผู้ช่วยคุมเกมนำอุปกรณ์เริ่มต้นแจกให้ผู้เล่นแต่ละคน</p><p>ผู้นำเกมแนะนำและอธิบายกติกาเกม</p><p>ผู้เล่นนำหมากวางไว้บนพื้นที่ทางการเกษตรในบอร์ด และ บันทึกข้อมูลลงในใบบันทึกข้อมูล</p><p>ผู้เล่นตัดสินใจเลือกซื้อกิจกรรมทางการเกษตร การ์ดปุ๋ยและยากำจัด การรวยไม่สนโลก และ การ์ดการปรับตัว โดยจะซื้อแต่ละชนิดได้มากที่สุดตามจำ</p><p>ผู้เล่นวางการ์ดลงบนพื้นที่ของตนเอง และ จดข้อมูล</p><p>ผู้นำเกมคำนวณปริมาณก๊าซเรือนกระจกทีปล่อยออกมา หากก๊าซเรือนกระจกที่ทุกกลุ่มปล่อยสะสมรวมกันได้ 250 หน่วย และ 500 หน่วยจะส่งผลให้ราคาขายผลิตภัณฑ์ทางการเกษตรลดลง 1,000 และ 2,000 บาทต่อไร่ ตามลำดับ หากเกิดเหตุไฟป่าราคาผลผลิตจะเท่ากับ 0 บาท โดยแต่ละรอบผู้นำเกมจะประกาศเหตุการณ์ดังตาราง</p><div class=\"table-scroll\"><table><tbody><tr><td><p>รอบการเล่น</p></td><td><p>เหตุการณ์</p></td></tr><tr><td><p>1</p></td><td><p>เหตุการณ์ปกติ</p></td></tr><tr><td><p>2</p></td><td><p>ฝนตกหนัก</p></td></tr><tr><td><p>3</p></td><td><p>ภัยแล้ง</p></td></tr><tr><td><p>4</p></td><td><p>แมลงระบาดและวัชพืชเพิ่มขึ้น</p></td></tr><tr><td><p>5</p></td><td><p>ภัยแล้ง</p></td></tr></tbody></table></div><p>ผู้เล่นคำนวณเงินจากการขายผลผลิตและสิ้นสุดรอบนั้น ๆ</p><p>ในการเริ่มรอบใหม่ผู้เล่นแต่ละคนจะต้องเตรียมพื้นที่ทางการเกษตรของตน โดยเลือกระหว่า การไถกลบ หรือ การเผา และทำซ้ำขั้นตอนดั่งกล่าว</p><p>เล่นจนครบ 5 รอบ หรือตามความเหมาะสม</p><p>ผู้นำเกมสรุปหลังเล่นเกม และ ผู้เล่นทำแบบทดสอบหลังเล่นเกม</p>",
+    "debrief": "<p>ผู้นำเกมกล่าวสรุปความรู้ในประเด็นต่าง ๆ ได้แก่ ความหมาย สาเหตุ และ ผลกระทบของการเปลี่ยนแปลงสภาพภูมิอากาศ วิธีการปรับตัวต่อการเปลี่ยนแปลง สภาพภูมิอากาศ ปฏิสัมพันธ์ระหว่างเกษตรกรรมและการเปลี่ยนแปลงสภาพ ภูมิอากาศ สินค้าขาดตลาด สินค้าล้นตลาด การปนเปื้อนสารเคมีในดินและแหล่งน้ำ และสปีชีส์เฝ้าระวัง (Bio-sentinel species) โดยใช้ลักษณะการถามคำถามแล้วให้ผู้ เล่นช่วยตอบ นอกจากนี้ยังได้พูดคุยแลกเปลี่ยนความคิดเห็นเกี่ยวกับวิธีการปรับตัว ต่อการเปลี่ยนแปลงสภาพภูมิอากาศ</p>"
+  },
+  "photos": [
+    "05-image84"
+  ],
+  "materialsImages": [
+    "05-image64",
+    "05-image75",
+    "05-image65",
+    "05-image76",
+    "05-image66",
+    "05-image77",
+    "05-image67",
+    "05-image80",
+    "05-image78",
+    "05-image68",
+    "05-image74",
+    "05-image79",
+    "05-image81",
+    "05-image69",
+    "05-image82",
+    "05-image70",
+    "05-image83",
+    "05-image72",
+    "05-image73"
+  ],
+  "document": "05.docx",
+  "extraFiles": []
+}

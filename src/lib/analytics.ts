@@ -1,7 +1,7 @@
 // Visitor statistics with GoatCounter (https://www.goatcounter.com).
 // GoatCounter uses no cookies and stores no personal data, so the site needs no cookie banner.
 // The dashboard is at https://<code>.goatcounter.com. To turn counting off, set the code to ''.
-export const goatcounterCode = 'tenrm-lab';
+export const goatcounterCode = 'tenrm';
 
 type GoatCounter = { count?: (vars: { path: string; referrer?: string }) => void };
 declare global {

@@ -1,8 +1,10 @@
-import { useMemo } from 'react';
+import { useMemo, type MouseEvent } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { asset, useLang } from '../lib/lang';
 import SearchField from '../components/SearchField';
 import SiteMap, { type MapPoint } from '../components/SiteMap';
+import { useDownloadForm } from '../components/DownloadForm';
+import { downloadCount, useCounts } from '../lib/analytics';
 import { outputs, outputTypes, thesisLevels, tags, sites, partners, fileKinds, scholarSearch, type Output } from '../data/dissemination';
 import { fullName, leaders, type LeaderId } from '../data/people';
 import './Dissemination.css';
@@ -19,10 +21,22 @@ const searchable = (o: Output) => norm([
 
 /** The entry's own link, else its first file on this site, else a Google Scholar search. */
 const mainLink = (o: Output) => o.url ?? (o.files?.length ? asset(o.files[0].file) : scholarSearch(o.title));
+/** The file the entry's own link opens, when it has no other link. */
+const mainFile = (o: Output) => (o.url ? undefined : o.files?.[0]);
+const countNames = outputs.flatMap(o => o.files ?? []).map(f => downloadCount(f.file));
 
 export default function Dissemination() {
   const { lang, tr } = useLang();
   const [params, setParams] = useSearchParams();
+  const download = useDownloadForm();
+  const counts = useCounts(countNames);
+  const known = countNames.map(n => counts[n]);
+  const totalDownloads = known.length && known.every(n => typeof n === 'number') ? (known as number[]).reduce((a, b) => a + b, 0) : null;
+  const number = (n: number) => n.toLocaleString(lang === 'th' ? 'th-TH' : 'en-GB');
+  const openMain = (e: MouseEvent<HTMLAnchorElement>, o: Output) => {
+    const f = mainFile(o);
+    if (f) download.onDownload(e, f.file, o.title);
+  };
   const q = params.get('q') ?? '';
   const type = params.get('type') ?? 'all';
   const person = params.get('person') as LeaderId | null;
@@ -74,6 +88,16 @@ export default function Dissemination() {
         <p className="eyebrow">{tr('Dissemination', 'การเผยแพร่ผลงาน')}</p>
         <h1>{tr('Research, shared', 'งานวิจัยที่')} <span className="serif-accent">{tr('widely', 'ส่งต่อ')}</span></h1>
         <p className="lead">{tr('Journal articles, conference papers, books and theses from the lab — searchable by topic, person and place.', 'บทความวารสาร การประชุมวิชาการ หนังสือ และวิทยานิพนธ์ของห้องปฏิบัติการ ค้นหาได้ตามหัวข้อ บุคคล และพื้นที่')}</p>
+        {(totalDownloads !== null || download.active) && (
+          <p className="diss-stats">
+            {totalDownloads !== null && (lang === 'th'
+              ? <span>ดาวน์โหลดบทความ โปสเตอร์ และสไลด์จากหน้านี้แล้ว <strong>{number(totalDownloads)}</strong> ครั้ง</span>
+              : <span><strong>{number(totalDownloads)}</strong> downloads of papers, posters and slides from this page</span>)}
+            {download.active && (download.who
+              ? <span>{tr(`Downloading as ${download.who.name}.`, `ดาวน์โหลดในชื่อ ${download.who.name}`)} <button type="button" className="diss-stats-link" onClick={download.forget}>{tr('Not you?', 'ไม่ใช่ท่าน?')}</button></span>
+              : <span>{tr('Downloads ask for your name, email and organisation once.', 'การดาวน์โหลดจะขอชื่อ อีเมล และหน่วยงานของท่านเพียงครั้งเดียว')}</span>)}
+          </p>
+        )}
       </header>
 
       <section className="container diss-leaders" aria-label={tr('Profiles of lab leaders', 'โปรไฟล์หัวหน้าห้องปฏิบัติการ')}>
@@ -131,15 +155,17 @@ export default function Dissemination() {
               <div className="diss-year">{o.year ?? ''}</div>
               <div className="diss-main">
                 <p className="diss-kind">{typeLabel(o)}</p>
-                <h3><a href={mainLink(o)} target="_blank" rel="noreferrer">{o.title}</a></h3>
+                <h3><a href={mainLink(o)} target="_blank" rel="noreferrer" onClick={e => openMain(e, o)}>{o.title}</a></h3>
                 <p className="diss-authors">{o.authors}</p>
                 <p className="diss-venue">{o.venue}</p>
                 {o.files?.length ? (
                   <div className="diss-files">
                     {o.files.map(f => (
-                      <a key={f.file} className={f.preview ? `diss-file has-preview${f.kind === 'slides' ? ' is-wide' : ''}` : 'diss-file'} href={asset(f.file)} target="_blank" rel="noreferrer">
+                      <a key={f.file} className={f.preview ? `diss-file has-preview${f.kind === 'slides' ? ' is-wide' : ''}` : 'diss-file'} href={asset(f.file)} target="_blank" rel="noreferrer" onClick={e => download.onDownload(e, f.file, `${o.title} (${fileKinds[f.kind].en})`)}>
                         {f.preview && <img src={asset(f.preview)} alt="" loading="lazy" />}
-                        <span>{fileKinds[f.kind][lang]} <small>PDF ↗</small></span>
+                        <span>{fileKinds[f.kind][lang]} <small>PDF ↗</small>
+                          {typeof counts[downloadCount(f.file)] === 'number' && <small className="diss-file-count">{tr(`${number(counts[downloadCount(f.file)] as number)} downloads`, `ดาวน์โหลด ${number(counts[downloadCount(f.file)] as number)} ครั้ง`)}</small>}
+                        </span>
                       </a>
                     ))}
                   </div>
@@ -159,13 +185,14 @@ export default function Dissemination() {
                     <dd>{o.sites?.length ? o.sites.map(s => sites[s].name[lang]).join(', ') : tr('Not specified', 'ไม่ระบุ')}</dd>
                     {o.partners?.length ? <><dt>{tr('Partners', 'ภาคีความร่วมมือ')}</dt><dd>{o.partners.map(p => partners[p][lang]).join(', ')}</dd></> : null}
                   </dl>
-                  <a className="text-link" href={mainLink(o)} target="_blank" rel="noreferrer">{o.url || o.files?.length ? tr('Open', 'เปิด') : tr('Find on Google Scholar', 'ค้นหาใน Google Scholar')} ↗</a>
+                  <a className="text-link" href={mainLink(o)} target="_blank" rel="noreferrer" onClick={e => openMain(e, o)}>{o.url || o.files?.length ? tr('Open', 'เปิด') : tr('Find on Google Scholar', 'ค้นหาใน Google Scholar')} ↗</a>
                 </details>}
               </div>
             </li>
           ))}
         </ol>
       </section>
+      {download.form}
     </div>
   );
 }

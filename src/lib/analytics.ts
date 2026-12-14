@@ -1,9 +1,12 @@
+import { useEffect, useState } from 'react';
+
 // Visitor statistics with GoatCounter (https://www.goatcounter.com).
 // GoatCounter uses no cookies and stores no personal data, so the site needs no cookie banner.
 // The dashboard is at https://<code>.goatcounter.com. To turn counting off, set the code to ''.
-export const goatcounterCode = 'tenrm-lab';
+export const goatcounterCode = 'tenrm';
 
-type GoatCounter = { count?: (vars: { path: string; referrer?: string }) => void };
+type CountVars = { path: string; referrer?: string; title?: string; event?: boolean; no_session?: boolean };
+type GoatCounter = { count?: (vars: CountVars) => void };
 declare global {
   interface Window { goatcounter?: GoatCounter }
 }
@@ -34,4 +37,66 @@ export function countPage(path: string) {
   const referrer = previousPage;
   previousPage = window.location.href;
   void loadScript().then(() => window.goatcounter?.count?.(referrer ? { path, referrer } : { path }));
+}
+
+/** Count one download. Each file has its own count, and "downloads" counts all of them. */
+export function countDownload(file: string, title?: string) {
+  if (!goatcounterCode || import.meta.env.DEV) return;
+  const name = file.split('/').pop() ?? file;
+  void loadScript().then(() => {
+    window.goatcounter?.count?.({ path: `download-${name}`, title, event: true, no_session: true });
+    window.goatcounter?.count?.({ path: 'downloads', title: 'All downloads', event: true, no_session: true });
+  });
+}
+
+/** The name of a file's download count, for useCounts. */
+export const downloadCount = (file: string) => `download-${file.split('/').pop() ?? file}`;
+
+// Counts are read from GoatCounter's public counter, which must be switched on in its settings
+// ("Allow adding visitor counts on your website"). GoatCounter refreshes them every few hours.
+const counts = new Map<string, Promise<number | null>>();
+const counterOff = 'tenrm-counter-off';
+
+function readCount(name: string): Promise<number | null> {
+  return fetch(`https://${goatcounterCode}.goatcounter.com/counter/${name}.json`)
+    .then(async (res) => {
+      if (res.status === 404) return 0; // Nothing counted yet.
+      if (!res.ok) return null;
+      const data = (await res.json()) as { count?: string };
+      const n = Number((data.count ?? '').replace(/\D/g, ''));
+      return Number.isFinite(n) ? n : null;
+    })
+    .catch(() => null);
+}
+
+function fetchCount(name: string): Promise<number | null> {
+  let found = counts.get(name);
+  if (!found) {
+    // Check the site total first. If the counter is switched off (or GoatCounter is down),
+    // skip the other counts for the rest of the visit instead of asking for each one.
+    found = name === 'TOTAL'
+      ? (sessionStorage.getItem(counterOff) ? Promise.resolve(null) : readCount(name).then((n) => {
+        if (n === null) sessionStorage.setItem(counterOff, '1');
+        return n;
+      }))
+      : fetchCount('TOTAL').then((total: number | null) => (total === null ? null : readCount(name)));
+    counts.set(name, found);
+  }
+  return found;
+}
+
+/** Counts by name: "TOTAL" for all visits and downloads, or a download count name. null = unavailable. */
+export function useCounts(names: string[]) {
+  const key = names.join('|');
+  const [values, setValues] = useState<Record<string, number | null>>({});
+  useEffect(() => {
+    if (!goatcounterCode) return;
+    let live = true;
+    const list = key ? key.split('|') : [];
+    void Promise.all(list.map(fetchCount)).then((found) => {
+      if (live) setValues(Object.fromEntries(list.map((n, i) => [n, found[i]])));
+    });
+    return () => { live = false; };
+  }, [key]);
+  return values;
 }

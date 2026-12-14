@@ -3,7 +3,22 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { navItems, navPath } from '../lib/nav';
 import { adaptSite } from '../data/adapt';
+import { useCounts } from '../lib/analytics';
+import { useLang } from '../lib/lang';
 import './Footer.css';
+
+/** Visits and downloads for the whole site, from GoatCounter. Hidden when the counter is off. */
+function SiteStats() {
+  const { lang, tr } = useLang();
+  const counts = useCounts(['TOTAL', 'downloads']);
+  const total = counts.TOTAL;
+  const downloads = counts.downloads;
+  if (typeof total !== 'number' || typeof downloads !== 'number') return null;
+  // GoatCounter's total also holds the two download counts sent for each download.
+  const visits = Math.max(total - 2 * downloads, 0);
+  const n = (x: number) => x.toLocaleString(lang === 'th' ? 'th-TH' : 'en-GB');
+  return <p className="footer-stats">{tr(`${n(visits)} visits · ${n(downloads)} downloads`, `เข้าชม ${n(visits)} ครั้ง · ดาวน์โหลด ${n(downloads)} ครั้ง`)}</p>;
+}
 
 const Footer: React.FC = () => {
   const { t } = useTranslation();
@@ -30,6 +45,7 @@ const Footer: React.FC = () => {
       </div>
       <div className="container footer-copy">
         <p>&copy; {new Date().getFullYear()} TENRM Lab · {t('footer.university')}</p>
+        <SiteStats />
       </div>
     </footer>
   );

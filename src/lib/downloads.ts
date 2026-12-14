@@ -66,7 +66,13 @@ export function forgetDownloader() {
 export function logDownload(d: Downloader, file: string, title: string, lang: string) {
   if (!downloadFormUrl) return;
   const body = JSON.stringify({ ...d, consent: true, file, title, page: window.location.href, lang });
-  // Plain text keeps this a simple request that Google accepts from another website.
-  const sent = navigator.sendBeacon?.(downloadFormUrl, new Blob([body], { type: 'text/plain;charset=utf-8' }));
-  if (!sent) void fetch(downloadFormUrl, { method: 'POST', mode: 'no-cors', body, keepalive: true }).catch(() => {});
+  // A text body keeps this a simple request that Google accepts from another website, and
+  // keepalive lets it finish even if the page changes. Some ad blockers and privacy settings block
+  // "beacon" requests, so a normal request goes first and a beacon is only the fallback.
+  const beacon = () => { navigator.sendBeacon?.(downloadFormUrl, new Blob([body], { type: 'text/plain;charset=utf-8' })); };
+  try {
+    void fetch(downloadFormUrl, { method: 'POST', mode: 'no-cors', body, keepalive: true }).catch(beacon);
+  } catch {
+    beacon();
+  }
 }

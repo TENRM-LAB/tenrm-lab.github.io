@@ -339,13 +339,13 @@ Visits from your own computer still count. To leave them out, open **https://ten
 
 **Counts shown on the website.** The footer shows the site's visits and downloads, and the Dissemination page shows the downloads for each file. They only appear after one setting is switched on: in GoatCounter open **Settings**, tick **Allow adding visitor counts on your website**, and click **Save**. GoatCounter refreshes the numbers every few hours. Visitors who use an ad blocker are not counted, so the real numbers are a little higher.
 
-Downloads also appear in the GoatCounter dashboard under **Events**: `downloads` is all of them, and `download-…` is each file (game documents start with `download-game-`).
+Downloads also appear in the GoatCounter dashboard under **Events**: `downloads` is all of them, and `download-…` is each file (game documents start with `download-game-`). Clicks on paper links to other websites are `opens` in total and `open-…` for each entry.
 
 ---
 
 ## Part 7 — Download form (who downloads the lab's work)
 
-Before someone's first download on the Dissemination page, the site can ask for their name, email, organisation and type of organisation. Each download then adds a row to a **private Google Sheet** that only the lab can open. The form stays switched off until the steps below are done.
+Before someone first downloads or opens a paper on the Dissemination page (a PDF on this site, a journal page or a Google Scholar search), the site can ask for their name, email, organisation and type of organisation. Each click then adds a row to a **private Google Sheet** that only the lab can open. The form stays switched off until the steps below are done.
 
 > ⚠️ The form asks for details but does not lock the files: someone with a direct link to a PDF can still open it.
 
@@ -357,7 +357,7 @@ Before someone's first download on the Dissemination page, the site can ask for 
 5. Copy the **Web app URL** (it ends in `/exec`). In this repository, open `src/lib/downloads.ts` and paste it between the quotes of `export const downloadFormUrl = '';`. Commit. After the site rebuilds, the form appears.
 6. Optional, to delete rows after 2 years automatically: in Apps Script, click ⏰ **Triggers → Add trigger**, choose `deleteOldRows`, **Time-driven**, **Month timer**, and save.
 
-**See who downloaded:** open the Sheet. The **Downloads** tab has one row per download, with the time, name, email, organisation, organisation type, purpose, whether they may be emailed, and the file. Use **Data → Create a filter** to sort, or **Insert → Pivot table** to count downloads by organisation type.
+**See who downloaded:** open the Sheet. The **Downloads** tab has one row per download or paper opened, with the time, name, email, organisation, organisation type, purpose, whether they may be emailed, and the file. For a paper on another website, the File column holds its web address. Use **Data → Create a filter** to sort, or **Insert → Pivot table** to count downloads by organisation type.
 
 **Privacy (PDPA).** The form tells visitors why the lab keeps their details, that only lab staff can see them, that they are deleted after 2 years, and who to email to see or delete them. That address is `privacyContact` in `src/lib/downloads.ts`. If someone asks to be deleted, find their rows in the Sheet and delete them. Share the Sheet only with lab staff.
 

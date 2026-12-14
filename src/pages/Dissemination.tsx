@@ -23,19 +23,21 @@ const searchable = (o: Output) => norm([
 const mainLink = (o: Output) => o.url ?? (o.files?.length ? asset(o.files[0].file) : scholarSearch(o.title));
 /** The file the entry's own link opens, when it has no other link. */
 const mainFile = (o: Output) => (o.url ? undefined : o.files?.[0]);
-const countNames = outputs.flatMap(o => o.files ?? []).map(f => downloadCount(f.file));
+const countNames = [...outputs.flatMap(o => o.files ?? []).map(f => downloadCount(f.file)), 'opens'];
 
 export default function Dissemination() {
   const { lang, tr } = useLang();
   const [params, setParams] = useSearchParams();
   const download = useDownloadForm();
   const counts = useCounts(countNames);
-  const known = countNames.map(n => counts[n]);
+  const known = countNames.filter(n => n !== 'opens').map(n => counts[n]);
   const totalDownloads = known.length && known.every(n => typeof n === 'number') ? (known as number[]).reduce((a, b) => a + b, 0) : null;
+  const opens = typeof counts.opens === 'number' ? counts.opens : null;
   const number = (n: number) => n.toLocaleString(lang === 'th' ? 'th-TH' : 'en-GB');
+  // Every paper link on the page goes through the form: files on this site and links elsewhere.
   const openMain = (e: MouseEvent<HTMLAnchorElement>, o: Output) => {
     const f = mainFile(o);
-    if (f) download.onDownload(e, f.file, o.title);
+    download.onDownload(e, f ? { kind: 'file', key: f.file, title: o.title } : { kind: 'link', key: o.id, title: o.title });
   };
   const q = params.get('q') ?? '';
   const type = params.get('type') ?? 'all';
@@ -88,14 +90,17 @@ export default function Dissemination() {
         <p className="eyebrow">{tr('Dissemination', 'การเผยแพร่ผลงาน')}</p>
         <h1>{tr('Research, shared', 'งานวิจัยที่')} <span className="serif-accent">{tr('widely', 'ส่งต่อ')}</span></h1>
         <p className="lead">{tr('Journal articles, conference papers, books and theses from the lab — searchable by topic, person and place.', 'บทความวารสาร การประชุมวิชาการ หนังสือ และวิทยานิพนธ์ของห้องปฏิบัติการ ค้นหาได้ตามหัวข้อ บุคคล และพื้นที่')}</p>
-        {(totalDownloads !== null || download.active) && (
+        {(totalDownloads !== null || opens !== null || download.active) && (
           <p className="diss-stats">
             {totalDownloads !== null && (lang === 'th'
               ? <span>ดาวน์โหลดบทความ โปสเตอร์ และสไลด์จากหน้านี้แล้ว <strong>{number(totalDownloads)}</strong> ครั้ง</span>
               : <span><strong>{number(totalDownloads)}</strong> downloads of papers, posters and slides from this page</span>)}
+            {opens !== null && (lang === 'th'
+              ? <span>เปิดลิงก์ผลงาน <strong>{number(opens)}</strong> ครั้ง</span>
+              : <span><strong>{number(opens)}</strong> paper links opened</span>)}
             {download.active && (download.who
               ? <span>{tr(`Downloading as ${download.who.name}.`, `ดาวน์โหลดในชื่อ ${download.who.name}`)} <button type="button" className="diss-stats-link" onClick={download.forget}>{tr('Not you?', 'ไม่ใช่ท่าน?')}</button></span>
-              : <span>{tr('Downloads ask for your name, email and organisation once.', 'การดาวน์โหลดจะขอชื่อ อีเมล และหน่วยงานของท่านเพียงครั้งเดียว')}</span>)}
+              : <span>{tr('Opening or downloading a paper asks for your name, email and organisation once.', 'การเปิดหรือดาวน์โหลดผลงานจะขอชื่อ อีเมล และหน่วยงานของท่านเพียงครั้งเดียว')}</span>)}
           </p>
         )}
       </header>
@@ -161,7 +166,7 @@ export default function Dissemination() {
                 {o.files?.length ? (
                   <div className="diss-files">
                     {o.files.map(f => (
-                      <a key={f.file} className={f.preview ? `diss-file has-preview${f.kind === 'slides' ? ' is-wide' : ''}` : 'diss-file'} href={asset(f.file)} target="_blank" rel="noreferrer" onClick={e => download.onDownload(e, f.file, `${o.title} (${fileKinds[f.kind].en})`)}>
+                      <a key={f.file} className={f.preview ? `diss-file has-preview${f.kind === 'slides' ? ' is-wide' : ''}` : 'diss-file'} href={asset(f.file)} target="_blank" rel="noreferrer" onClick={e => download.onDownload(e, { kind: 'file', key: f.file, title: `${o.title} (${fileKinds[f.kind].en})` })}>
                         {f.preview && <img src={asset(f.preview)} alt="" loading="lazy" />}
                         <span>{fileKinds[f.kind][lang]} <small>PDF ↗</small>
                           {typeof counts[downloadCount(f.file)] === 'number' && <small className="diss-file-count">{tr(`${number(counts[downloadCount(f.file)] as number)} downloads`, `ดาวน์โหลด ${number(counts[downloadCount(f.file)] as number)} ครั้ง`)}</small>}

@@ -56,9 +56,20 @@ export const downloadCount = (file: string) => `download-${file.split('/').pop()
 // ("Allow adding visitor counts on your website"). GoatCounter refreshes them every few hours.
 const counts = new Map<string, Promise<number | null>>();
 const counterOff = 'tenrm-counter-off';
+const offFor = 10 * 60 * 1000; // After the counter was off, try again 10 minutes later.
+
+const isOff = () => {
+  try { return Date.now() - Number(sessionStorage.getItem(counterOff) ?? 0) < offFor; } catch { return false; }
+};
+const markOff = () => {
+  try { sessionStorage.setItem(counterOff, String(Date.now())); } catch { /* Not saved: try again next page. */ }
+};
 
 function readCount(name: string): Promise<number | null> {
-  return fetch(`https://${goatcounterCode}.goatcounter.com/counter/${name}.json`)
+  // GoatCounter lets browsers reuse an answer for 4 hours, even an error from before the counter
+  // was switched on. The hour number makes the browser ask again at least every hour.
+  const hour = Math.floor(Date.now() / 3_600_000);
+  return fetch(`https://${goatcounterCode}.goatcounter.com/counter/${name}.json?h=${hour}`)
     .then(async (res) => {
       if (res.status === 404) return 0; // Nothing counted yet.
       if (!res.ok) return null;
@@ -75,8 +86,8 @@ function fetchCount(name: string): Promise<number | null> {
     // Check the site total first. If the counter is switched off (or GoatCounter is down),
     // skip the other counts for the rest of the visit instead of asking for each one.
     found = name === 'TOTAL'
-      ? (sessionStorage.getItem(counterOff) ? Promise.resolve(null) : readCount(name).then((n) => {
-        if (n === null) sessionStorage.setItem(counterOff, '1');
+      ? (isOff() ? Promise.resolve(null) : readCount(name).then((n) => {
+        if (n === null) markOff();
         return n;
       }))
       : fetchCount('TOTAL').then((total: number | null) => (total === null ? null : readCount(name)));

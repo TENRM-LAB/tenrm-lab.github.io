@@ -337,8 +337,36 @@ The account code `tenrm` is set in `src/lib/analytics.ts` (the line `export cons
 
 Visits from your own computer still count. To leave them out, open **https://tenrm-lab.github.io/#toggle-goatcounter** once in each browser you use; a message confirms it. Opening the same address again turns counting back on.
 
+**Counts shown on the website.** The footer shows the site's visits and downloads, and the Dissemination page shows the downloads for each file. They only appear after one setting is switched on: in GoatCounter open **Settings**, tick **Allow adding visitor counts on your website**, and click **Save**. GoatCounter refreshes the numbers every few hours. Visitors who use an ad blocker are not counted, so the real numbers are a little higher.
+
+Downloads also appear in the GoatCounter dashboard under **Events**: `downloads` is all of them, and `download-…` is each file (game documents start with `download-game-`).
+
 ---
 
-## Part 7 — Optional: ask for a review before publishing
+## Part 7 — Download form (who downloads the lab's work)
+
+Before someone's first download on the Dissemination page, the site can ask for their name, email, organisation and type of organisation. Each download then adds a row to a **private Google Sheet** that only the lab can open. The form stays switched off until the steps below are done.
+
+> ⚠️ The form asks for details but does not lock the files: someone with a direct link to a PDF can still open it.
+
+**Set it up (once, about 10 minutes):**
+1. Sign in to the lab's Google account and create a new Google Sheet, for example **TENRM website downloads**.
+2. In the Sheet, click **Extensions → Apps Script**. Delete the code that is there.
+3. Open [`docs/download-form/Code.gs`](download-form/Code.gs) in this repository, copy all of it, paste it into Apps Script, and click 💾 **Save**.
+4. Click **Deploy → New deployment**. Click the ⚙️ next to **Select type** and choose **Web app**. Set **Execute as: Me** and **Who has access: Anyone**, then click **Deploy**. Google asks you to allow access to your Sheets; allow it. (Google may show "Google hasn't verified this app": click **Advanced → Go to … (unsafe)**. It is your own script.)
+5. Copy the **Web app URL** (it ends in `/exec`). In this repository, open `src/lib/downloads.ts` and paste it between the quotes of `export const downloadFormUrl = '';`. Commit. After the site rebuilds, the form appears.
+6. Optional, to delete rows after 2 years automatically: in Apps Script, click ⏰ **Triggers → Add trigger**, choose `deleteOldRows`, **Time-driven**, **Month timer**, and save.
+
+**See who downloaded:** open the Sheet. The **Downloads** tab has one row per download, with the time, name, email, organisation, organisation type, purpose, whether they may be emailed, and the file. Use **Data → Create a filter** to sort, or **Insert → Pivot table** to count downloads by organisation type.
+
+**Privacy (PDPA).** The form tells visitors why the lab keeps their details, that only lab staff can see them, that they are deleted after 2 years, and who to email to see or delete them. That address is `privacyContact` in `src/lib/downloads.ts`. If someone asks to be deleted, find their rows in the Sheet and delete them. Share the Sheet only with lab staff.
+
+**Change the questions.** The organisation types and purposes are listed in `src/lib/downloads.ts`. If you edit Code.gs later, click **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**; the URL stays the same.
+
+**Turn the form off:** make the URL empty again: `export const downloadFormUrl = '';`.
+
+---
+
+## Part 8 — Optional: ask for a review before publishing
 
 To have someone check a change before it goes live, at step 7 of Part 2 choose **"Create a new branch for this commit and start a pull request"**, then click **Propose changes → Create pull request**. The site only updates after the maintainer clicks **Merge**.

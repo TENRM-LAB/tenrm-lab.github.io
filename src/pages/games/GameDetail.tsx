@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { useLang, type Lang } from '../../lib/lang';
 import GameMeta from './GameMeta';
 import { adaptSite } from '../../data/adapt';
+import { countDownload } from '../../lib/analytics';
 import { categoryLabel, documentUrl, gameImage, gameThumb, loadGameContent, type Game, type GameContent, type GuideSection } from '../../data/games';
 
 type SectionKey = 'overview' | 'research' | 'materials' | 'play' | 'learning' | 'debrief' | 'gallery' | 'resources';
@@ -141,12 +142,12 @@ export default function GameDetail({ game }: { game: Game }) {
                   ? tr('Original English Word document, with the full rules and the game’s conceptual model.', 'เอกสาร Word ต้นฉบับภาษาอังกฤษ รวมกติกาทั้งหมดและแผนภาพแบบจำลองเกม')
                   : tr('Original Thai Word document, with detailed rules, tables and source images.', 'เอกสาร Word ภาษาไทย รวมรายละเอียดกติกา ตาราง และภาพต้นฉบับ')}</p>
               </div>
-              <a className="btn btn-primary" href={documentUrl(content.document)}>{tr('Download', 'ดาวน์โหลด')} <span aria-hidden="true">↓</span></a>
+              <a className="btn btn-primary" href={documentUrl(content.document)} onClick={() => countDownload(`game-${content.document}`, shortTitle(title))}>{tr('Download', 'ดาวน์โหลด')} <span aria-hidden="true">↓</span></a>
             </div>
             {content.extraFiles.map(x => (
               <div className="game-resource" key={x.file}>
                 <div><strong>{x.label[lang]}</strong></div>
-                <a className="btn btn-ghost" href={documentUrl(x.file)} target="_blank" rel="noreferrer">{tr('Open', 'เปิด')} <span aria-hidden="true">↗</span></a>
+                <a className="btn btn-ghost" href={documentUrl(x.file)} target="_blank" rel="noreferrer" onClick={() => countDownload(`game-${x.file}`, x.label.en)}>{tr('Open', 'เปิด')} <span aria-hidden="true">↗</span></a>
               </div>
             ))}
             <p className="game-note">{tr('Some guides refer to separate Excel workbooks and print kits that were not supplied. The download is the available Word document.', 'เอกสารบางเกมอ้างถึงไฟล์ Excel และชุดพิมพ์แยก ซึ่งไม่ได้อยู่ในชุดเอกสารที่ได้รับ ไฟล์ที่ดาวน์โหลดได้เป็นเอกสาร Word ที่มีอยู่จริง')}</p>
@@ -177,7 +178,7 @@ export default function GameDetail({ game }: { game: Game }) {
           <p className="lead">{game.intro[lang]}</p>
           <GameMeta game={game} />
           <div className="game-actions">
-            <a className="btn btn-primary" href={documentUrl(content.document)}>{tr('Download document', 'ดาวน์โหลดเอกสาร')} <span aria-hidden="true">↓</span></a>
+            <a className="btn btn-primary" href={documentUrl(content.document)} onClick={() => countDownload(`game-${content.document}`, shortTitle(title))}>{tr('Download document', 'ดาวน์โหลดเอกสาร')} <span aria-hidden="true">↓</span></a>
             <button type="button" className="btn btn-ghost" onClick={() => window.print()}>{tr('Print this guide', 'พิมพ์หน้านี้')}</button>
           </div>
         </div>

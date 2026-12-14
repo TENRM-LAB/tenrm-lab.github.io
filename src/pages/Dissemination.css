@@ -36,6 +36,7 @@
 .diss-files { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .6rem; margin: .2rem 0 .8rem; }
 .diss-file { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .85rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: .85rem; font-weight: 500; color: var(--green-700); transition: border-color .2s, background .2s; }
 .diss-file:hover { border-color: var(--green-500); background: var(--tint); }
+.diss-file-count { display: block; margin-top: .1rem; font-weight: 400; }
 .diss-file small { font-size: .72rem; font-weight: 500; color: var(--muted); }
 .diss-file::before { content: ''; width: .8rem; height: 1rem; border: 1.5px solid currentColor; border-radius: 2px; clip-path: polygon(0 0, 65% 0, 100% 30%, 100% 100%, 0 100%); }
 .diss-file.has-preview { flex-direction: column; align-items: flex-start; gap: .5rem; padding: .5rem; border-radius: calc(var(--radius) * .6); }
@@ -65,3 +66,7 @@
   .diss-item { grid-template-columns: 1fr; gap: .2rem; }
   .diss-detail dl { grid-template-columns: 1fr; }
 }
+
+.diss-stats { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: 1.1rem 0 0; font-size: .92rem; color: var(--muted); }
+.diss-stats strong { color: var(--ink); font-weight: 600; }
+.diss-stats-link { padding: 0; border: 0; background: none; font: inherit; color: var(--green-700); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }

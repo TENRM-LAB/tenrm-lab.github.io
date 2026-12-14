@@ -22,6 +22,7 @@
   font-size: .8rem;
   opacity: .65;
 }
+.footer-copy { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1.5rem; }
 .footer-copy p { margin: 0; }
 
 @media (max-width: 760px) {

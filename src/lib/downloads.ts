@@ -7,7 +7,7 @@ import type { Bi } from './lang';
  * The web app address from Google Apps Script (it ends in /exec).
  * While this is empty, the form is not shown and files download straight away.
  */
-export const downloadFormUrl = '';
+export const downloadFormUrl = 'https://script.google.com/macros/s/AKfycbw_C-mYHv8fvxHwjSVy20gwY_GAs9AeIOYpMJFbjKNP6XEtkIUY6QPzIFyTUAMhKBxMdg/exec';
 
 /** Who visitors email to see or delete their details. */
 export const privacyContact = 'pongchai.d@chula.ac.th';

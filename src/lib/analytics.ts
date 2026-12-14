@@ -49,6 +49,15 @@ export function countDownload(file: string, title?: string) {
   });
 }
 
+/** Count one click on a paper link that leads to another website (a journal, Google Scholar…). */
+export function countPaperOpen(id: string, title?: string) {
+  if (!goatcounterCode || import.meta.env.DEV) return;
+  void loadScript().then(() => {
+    window.goatcounter?.count?.({ path: `open-${id}`, title, event: true, no_session: true });
+    window.goatcounter?.count?.({ path: 'opens', title: 'All paper links opened', event: true, no_session: true });
+  });
+}
+
 /** The name of a file's download count, for useCounts. */
 export const downloadCount = (file: string) => `download-${file.split('/').pop() ?? file}`;
 

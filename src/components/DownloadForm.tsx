@@ -1,19 +1,21 @@
 import { useRef, useState, type FormEvent, type MouseEvent } from 'react';
 import { useLang } from '../lib/lang';
-import { countDownload } from '../lib/analytics';
+import { countDownload, countPaperOpen } from '../lib/analytics';
 import {
   downloadFormUrl, forgetDownloader, keepYears, logDownload, orgTypes, privacyContact, purposes,
   saveDownloader, savedDownloader, type Downloader,
 } from '../lib/downloads';
 import './DownloadForm.css';
 
-type Pending = { href: string; file: string; title: string };
+/** A file on this site (key = its path), or a link to a paper elsewhere (key = the entry's id). */
+export type PaperItem = { kind: 'file' | 'link'; key: string; title: string };
+type Pending = PaperItem & { href: string };
 
 const text = (f: FormData, key: string) => String(f.get(key) ?? '').trim();
 
 /**
- * Asks for the visitor's details before their first download, then sends one row per download
- * to the lab's Sheet. Use onDownload on each file link and render form once on the page.
+ * Asks for the visitor's details before they first download or open a paper, then sends one row
+ * per click to the lab's Sheet. Use onDownload on each paper link and render form once on the page.
  */
 export function useDownloadForm() {
   const { lang, tr } = useLang();
@@ -22,15 +24,21 @@ export function useDownloadForm() {
   const [who, setWho] = useState(savedDownloader);
   const active = Boolean(downloadFormUrl);
 
-  const onDownload = (e: MouseEvent<HTMLAnchorElement>, file: string, title: string) => {
+  const record = (d: Downloader | null, item: PaperItem, href: string) => {
+    // The Sheet's File column holds the file, or the address of the paper's page.
+    if (d) logDownload(d, item.kind === 'file' ? item.key : href, item.title, lang);
+    if (item.kind === 'file') countDownload(item.key, item.title); else countPaperOpen(item.key, item.title);
+  };
+
+  const onDownload = (e: MouseEvent<HTMLAnchorElement>, item: PaperItem) => {
+    const href = e.currentTarget.href;
     if (active && !who) {
       e.preventDefault();
-      setPending({ href: e.currentTarget.href, file, title });
+      setPending({ ...item, href });
       dialog.current?.showModal();
       return;
     }
-    if (who) logDownload(who, file, title, lang);
-    countDownload(file, title);
+    record(who, item, href);
   };
 
   const submit = (e: FormEvent<HTMLFormElement>) => {
@@ -49,9 +57,8 @@ export function useDownloadForm() {
     saveDownloader(d);
     setWho(d);
     if (!pending) return;
-    logDownload(d, pending.file, pending.title, lang);
-    countDownload(pending.file, pending.title);
-    // Still part of the click on Download, so the browser allows the new tab.
+    record(d, pending, pending.href);
+    // Still part of the click on the form's button, so the browser allows the new tab.
     const tab = window.open(pending.href, '_blank');
     if (tab) tab.opener = null; else window.location.href = pending.href;
   };
@@ -61,8 +68,8 @@ export function useDownloadForm() {
   const form = active ? (
     <dialog ref={dialog} className="dl-dialog" aria-labelledby="dl-title" onClose={() => setPending(null)}>
       <form className="dl-form" onSubmit={submit}>
-        <h2 id="dl-title">{tr('Before you download', 'ก่อนดาวน์โหลด')}</h2>
-        <p className="dl-lead">{tr('Please tell us who you are. We ask only once: later downloads on this device start straight away.', 'กรุณากรอกข้อมูลของท่าน เราจะถามเพียงครั้งเดียว การดาวน์โหลดครั้งต่อไปบนอุปกรณ์นี้จะเริ่มทันที')}</p>
+        <h2 id="dl-title">{pending?.kind === 'link' ? tr('Before you open this paper', 'ก่อนเปิดผลงานนี้') : tr('Before you download', 'ก่อนดาวน์โหลด')}</h2>
+        <p className="dl-lead">{tr('Please tell us who you are. We ask only once: after that, papers on this device open straight away.', 'กรุณากรอกข้อมูลของท่าน เราจะถามเพียงครั้งเดียว หลังจากนั้นผลงานจะเปิดได้ทันทีบนอุปกรณ์นี้')}</p>
         {pending && <p className="dl-file">{pending.title}</p>}
 
         <label className="dl-field">
@@ -104,8 +111,8 @@ export function useDownloadForm() {
 
         <p className="dl-privacy">
           {tr(
-            `TENRM Lab (Department of Biology, Faculty of Science, Chulalongkorn University) keeps these details, with the files you download, to understand who uses its work and, if you agree, to contact you. Only lab staff can see them. They are deleted after ${keepYears} years. To see or delete your details, email `,
-            `ห้องปฏิบัติการ TENRM (ภาควิชาชีววิทยา คณะวิทยาศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย) เก็บข้อมูลนี้พร้อมรายการไฟล์ที่ท่านดาวน์โหลด เพื่อทราบว่าใครใช้ผลงานของเรา และเพื่อติดต่อท่านหากท่านยินยอม เฉพาะบุคลากรของห้องปฏิบัติการเท่านั้นที่เข้าถึงข้อมูลได้ ข้อมูลจะถูกลบเมื่อครบ ${keepYears} ปี หากต้องการดูหรือลบข้อมูลของท่าน ติดต่อ `,
+            `TENRM Lab (Department of Biology, Faculty of Science, Chulalongkorn University) keeps these details, with the papers you open or download, to understand who uses its work and, if you agree, to contact you. Only lab staff can see them. They are deleted after ${keepYears} years. To see or delete your details, email `,
+            `ห้องปฏิบัติการ TENRM (ภาควิชาชีววิทยา คณะวิทยาศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย) เก็บข้อมูลนี้พร้อมรายการผลงานที่ท่านเปิดหรือดาวน์โหลด เพื่อทราบว่าใครใช้ผลงานของเรา และเพื่อติดต่อท่านหากท่านยินยอม เฉพาะบุคลากรของห้องปฏิบัติการเท่านั้นที่เข้าถึงข้อมูลได้ ข้อมูลจะถูกลบเมื่อครบ ${keepYears} ปี หากต้องการดูหรือลบข้อมูลของท่าน ติดต่อ `,
           )}
           <a href={`mailto:${privacyContact}`}>{privacyContact}</a>.
         </p>
@@ -113,7 +120,9 @@ export function useDownloadForm() {
         <input className="dl-trap" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
         <div className="dl-actions">
           <button type="button" className="btn btn-ghost" onClick={() => dialog.current?.close()}>{tr('Cancel', 'ยกเลิก')}</button>
-          <button type="submit" className="btn btn-primary">{tr('Download', 'ดาวน์โหลด')} <span aria-hidden="true">↓</span></button>
+          <button type="submit" className="btn btn-primary">{pending?.kind === 'link'
+            ? <>{tr('Open paper', 'เปิดผลงาน')} <span aria-hidden="true">↗</span></>
+            : <>{tr('Download', 'ดาวน์โหลด')} <span aria-hidden="true">↓</span></>}</button>
         </div>
       </form>
     </dialog>
